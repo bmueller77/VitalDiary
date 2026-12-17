@@ -1,11 +1,19 @@
 {
-  "version": "1.83.145.40",
-  "build": 249,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.83.145.40.apk",
-  "sha256": "8e66e5f6ccfefe6ef66f14bbd7a690d33e9702550c6e8ca9f68d1bc6bd90853b",
+  "version": "1.83.146.41",
+  "build": 250,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.83.146.41.apk",
+  "sha256": "a8a770601d900fae60ab6554fe12a9365b416425ee7abb470df43c3b39e59ea4",
   "date": "2026-12-17",
-  "commit": "561652513dff504e60e352c8592357267a975d4f",
+  "commit": "6b72b589ae795d3c6348c26b1f8c402ab206c9f4",
   "history": [
+    {
+      "build": 250,
+      "version": "1.83.146.41",
+      "neu": [
+        "Filterleiste wieder in der bisherigen Chip-Form",
+        "„Schlafdetails“ statt „Schlaf laut Health Connect“"
+      ]
+    },
     {
       "build": 249,
       "version": "1.83.145.40",
@@ -234,19 +242,6 @@
         "Fortschritt: Blutwerte aus Laborbefunden von Hand eintragen",
         "Messwerte: Hinweis oben in einer Karte statt auf dem Hintergrund",
         "Markenprodukte: mitgelieferte Datei auch ohne „.gz“-Endung lesen"
-      ]
-    },
-    {
-      "build": 219,
-      "version": "1.64.112.35",
-      "neu": [
-        "Medikamente: Feld „Wofür“",
-        "Medikamente: Uhrzeit des Abhakens anzeigen",
-        "Medikamente: grünes Häkchen beim Abhaken",
-        "Fortschritt: Tabellen getrennt, Abschnitte zuklappbar und gemerkt",
-        "Zeitleiste: Posten rechts neben dem Foto",
-        "Eintrag: Pyramide und Nährwerte nur dieser Mahlzeit",
-        "Fortschritt: „Messwert eintragen“ mit Auswahl der Werte"
       ]
     }
   ]
