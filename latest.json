@@ -1,11 +1,18 @@
 {
-  "version": "1.83.146.41",
-  "build": 250,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.83.146.41.apk",
-  "sha256": "a8a770601d900fae60ab6554fe12a9365b416425ee7abb470df43c3b39e59ea4",
+  "version": "1.83.147.41",
+  "build": 251,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.83.147.41.apk",
+  "sha256": "bb466049845aff86f2e9811ae5c35654ee65847af217eb4d57172f57dd9e757d",
   "date": "2026-12-17",
-  "commit": "6b72b589ae795d3c6348c26b1f8c402ab206c9f4",
+  "commit": "3523e53b023924506dbf4e8a2223616e7b90fbb3",
   "history": [
+    {
+      "build": 251,
+      "version": "1.83.147.41",
+      "neu": [
+        "Alle Knöpfe in der Form der Auswahl-Chips"
+      ]
+    },
     {
       "build": 250,
       "version": "1.83.146.41",
@@ -230,18 +237,6 @@
       "version": "1.68.113.37",
       "neu": [
         "Fortschritt: weitere Körperumfänge mit Messanleitung"
-      ]
-    },
-    {
-      "build": 220,
-      "version": "1.67.113.37",
-      "neu": [
-        "BLS-Suche findet Zutaten zum Selberkochen",
-        "Markenprodukte mitgeliefert, Import startet im Download-Ordner",
-        "Medikamentenplan: Plan der Arztpraxis als Foto oder PDF hinterlegen",
-        "Fortschritt: Blutwerte aus Laborbefunden von Hand eintragen",
-        "Messwerte: Hinweis oben in einer Karte statt auf dem Hintergrund",
-        "Markenprodukte: mitgelieferte Datei auch ohne „.gz“-Endung lesen"
       ]
     }
   ]
