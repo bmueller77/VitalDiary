@@ -1,11 +1,20 @@
 {
-  "version": "1.80.139.40",
-  "build": 246,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.80.139.40.apk",
-  "sha256": "f7def0fddb5cabf128ab5b7acff7fdf9266f73ddf55f541a4edc2745bd4933f2",
+  "version": "1.80.142.40",
+  "build": 247,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.80.142.40.apk",
+  "sha256": "651bf4cbba704af20d1597085a1cac3ad5ebe4a68247f7990bb261d1ca545dc1",
   "date": "2026-12-17",
-  "commit": "308500923f9e4f7fcd71b2f472f836de24d937ec",
+  "commit": "1b64b5ab2c5609940024229b40b2ed485d021460",
   "history": [
+    {
+      "build": 247,
+      "version": "1.80.142.40",
+      "neu": [
+        "Wertetabellen füllen die ganze Kartenbreite",
+        "Körperwerte ohne „Alle Messungen“",
+        "Runde Knöpfe nur mit Symbol und überall in Blattgrün"
+      ]
+    },
     {
       "build": 246,
       "version": "1.80.139.40",
@@ -234,15 +243,6 @@
       "version": "1.62.106.35",
       "neu": [
         "„Neu in dieser Version“ unter der installierten Version"
-      ]
-    },
-    {
-      "build": 216,
-      "version": "1.61.106.35",
-      "neu": [
-        "Blutdruck-Ziele als Wochenmittel benannt",
-        "ⓘ mit Quellen neben Funktionen, die sich auf Studien stützen",
-        "Körperfett nach Gallagher 2000 einordnen, Geburtsjahr im Profil"
       ]
     }
   ]
