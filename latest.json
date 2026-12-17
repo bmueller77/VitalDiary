@@ -1,11 +1,18 @@
 {
-  "version": "1.82.145.40",
-  "build": 248,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.82.145.40.apk",
-  "sha256": "bad854a375734179efdf99ed1d7c95260e13243034b3bf8a3d68ac907a079d51",
+  "version": "1.83.145.40",
+  "build": 249,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.83.145.40.apk",
+  "sha256": "8e66e5f6ccfefe6ef66f14bbd7a690d33e9702550c6e8ca9f68d1bc6bd90853b",
   "date": "2026-12-17",
-  "commit": "a7cd1dcc918b31b5b866c6f7f8bec1ef82aa84a3",
+  "commit": "561652513dff504e60e352c8592357267a975d4f",
   "history": [
+    {
+      "build": 249,
+      "version": "1.83.145.40",
+      "neu": [
+        "Muskelmasse aus Health Connect"
+      ]
+    },
     {
       "build": 248,
       "version": "1.82.145.40",
@@ -240,13 +247,6 @@
         "Zeitleiste: Posten rechts neben dem Foto",
         "Eintrag: Pyramide und Nährwerte nur dieser Mahlzeit",
         "Fortschritt: „Messwert eintragen“ mit Auswahl der Werte"
-      ]
-    },
-    {
-      "build": 218,
-      "version": "1.62.107.35",
-      "neu": [
-        "Geräte Schritt für Schritt einrichten, unten „Speichern“"
       ]
     }
   ]
