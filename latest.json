@@ -1,11 +1,21 @@
 {
-  "version": "1.76.132.39",
-  "build": 239,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.76.132.39.apk",
-  "sha256": "35e1ac6cfe0242b545bba877a6f413671e1937d9f91043fcf7c9b93bf59940be",
-  "date": "2026-12-16",
-  "commit": "53cd323055ac13bf9dc08c910bfecd0830d94816",
+  "version": "1.77.135.39",
+  "build": 240,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.77.135.39.apk",
+  "sha256": "7267fc7d3295462d20485b71fdd671853f64658d1106e59dabeb78c49aed2ac4",
+  "date": "2026-12-17",
+  "commit": "9114ec0baa2a401934f640f71cd72969b1cc5329",
   "history": [
+    {
+      "build": 240,
+      "version": "1.77.135.39",
+      "neu": [
+        "HbA1c nur noch bei den Blutwerten",
+        "Blutwerte: Liste unter dem Verlauf zuklappbar",
+        "Schalter „Trainings“ unter Schnittstellen klarer benannt",
+        "Messwerte auf Wunsch in Health Connect schreiben"
+      ]
+    },
     {
       "build": 239,
       "version": "1.76.132.39",
@@ -237,16 +247,6 @@
       "version": "1.59.94.35",
       "neu": [
         "Ziele für BMI und Messwerte mit Warnungen"
-      ]
-    },
-    {
-      "build": 209,
-      "version": "1.58.94.35",
-      "neu": [
-        "Bugfix: Erinnerung verschwindet nach dem Abhaken",
-        "Bugfix: Nach Mitternacht zeigt das Tagebuch den neuen Tag",
-        "Bugfix: Käse mit 30 g statt Becher 150 g",
-        "Bugfix: Unmögliche Körperwerte werden abgewiesen"
       ]
     }
   ]
