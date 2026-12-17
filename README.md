@@ -1,0 +1,155 @@
+# VitalDiary
+
+<p align="center"><img src="qr/vitaldiary-qr.png" width="220" alt="QR-Code zu dieser Seite"></p>
+<p align="center">Zum Weitergeben: QR-Code mit der Kamera des Smartphones scannen, dann öffnet sich diese Seite.</p>
+
+Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundheit“ (bis Dezember 2026
+„Ernährungstagebuch“, danach kurz „Vitalbuch“) zum Herunterladen.
+
+## Aktuelle Version
+
+| Version | Build | Datei | SHA-256 |
+|---|---|---|---|
+| 1.76.132.39 | 239 | [VitalDiary-1.76.132.39.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.76.132.39.apk) | `35e1ac6cfe0242b545bba877a6f413671e1937d9f91043fcf7c9b93bf59940be` |
+
+Stand: 16.12.2026
+
+**Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
+Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
+Update-Prüfung meldet die App neue Versionen selbst.
+
+### Was ist neu
+
+- Neue Adressen: Download, Updates und Feedback in VitalDiary
+- Name wieder VitalDiary: erste Version im neuen Repository
+
+## Installieren
+
+Die APK auf dem Smartphone herunterladen und öffnen. Fragt das System nach, die Installation aus dieser Quelle erlauben.
+Eine ältere Version wird dabei ersetzt, die eingetragenen Daten bleiben erhalten.
+
+## Prüfen
+
+Alle Versionen sind mit demselben Schlüssel signiert. SHA-256 des Zertifikats:
+`e66aa839343780b27a6a3efc3e55ad083948ff8b23b15eeb99ae9c6730b33b94`
+
+Alle Daten bleiben verschlüsselt auf dem Gerät. Internet nutzt die App nur, wenn unter Mehr › Updates die
+Update-Prüfung eingeschaltet ist: Dann lädt sie einmal am Tag die Datei `latest.json` aus diesem Repository und
+sendet keine Tagebuchdaten.
+
+## Lebensmitteltabelle
+
+Zum Prüfen durch die Ernährungsberatung: alle Lebensmittel der App mit Nährwerten, üblicher Einheit
+(Auswahlliste) mit Gewicht und Portionen je Gruppe der Ernährungspyramide.
+[Lebensmitteltabelle.xlsx herunterladen](lebensmittel/Lebensmitteltabelle.xlsx), Anleitung in
+[lebensmittel/README.md](lebensmittel/README.md).
+
+## Markenprodukte
+
+[vitaldiary-markenprodukte.tsv.gz](https://github.com/bmueller77/VitalDiary/raw/main/lebensmittel/vitaldiary-markenprodukte.tsv.gz)
+enthält rund 30.000 in Deutschland verkaufte Produkte mit Nährwerten je 100 g und der Gruppe der Ernährungspyramide.
+In der App unter Mehr › Lebensmittel › Markenprodukte erst „Herunterladen“, dann „Importieren“ und diese Datei wählen.
+
+Daten: [Open Food Facts](https://world.openfoodfacts.org), lizenziert unter der
+[Open Database License](https://opendatacommons.org/licenses/odbl/1-0/) (ODbL), einzelne Inhalte unter der
+[Database Contents License](https://opendatacommons.org/licenses/dbcl/1-0/). Dieser Auszug steht ebenfalls unter
+der ODbL. Erzeugt mit `tools/openfoodfacts/kandidaten.py` und `auszug.py` aus dem täglichen Gesamtexport;
+die Gruppen sind aus den Angaben von Open Food Facts abgeleitet und nicht amtlich geprüft.
+
+## Frühere Versionen
+
+Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der Geschichte dieses Repositorys.
+
+| Version | Build | SHA-256 |
+|---|---|---|
+| 1.76.129.39 | 237 | `e6e640a5309535c06d1c22d6b323b3cff0740a5462e158db32fe0fae62eafa64` |
+| 1.76.128.39 | 236 | `925bb31dc083c8b7f6da5b4d1678a916e459ce0c2460bf3cd06a71faecfaa278` |
+| 1.76.123.39 | 235 | `00bd0420a0fb29efd51646c7352c1e77e57d04c8e507743cee8730c1ef838fdc` |
+| 1.75.121.39 | 234 | `2017ac6ddf08cb8ac285f0d971ab579ccf10bc01aa882ddaa6a5fbfe015b1e43` |
+| 1.74.120.39 | 233 | `656ce4d63b35286c64634c163c08ddb6388bf2f29c6ba40eb23cede95e9517e2` |
+| 1.73.120.39 | 232 | `01db716c740b8c369ab6458806fa4776d263f93a7c34d66069cf2ab63d97cb9b` |
+| 1.72.120.39 | 231 | `84fa0637fc3bd9ffb4371758576181e7f6435b9af1beafeef6322583107d1f06` |
+| 1.71.118.39 | 230 | `712010dfdc4b220161eae8d9bd57ce0f456c3b96097e1919ffe7d237fe567192` |
+| 1.70.118.39 | 229 | `805663f42b768140eecbd2138a3fc1ae568644392e23ffe898fba1eb61d4c46a` |
+| 1.69.118.39 | 228 | `fe211852b9412ed178004066b7c9aacb4cbf223d93dbcd8827d99ef8b2838565` |
+| 1.69.117.39 | 227 | `357d88353ea504f2f75f62203cbf9276b95c3213802617b2502534daca59bab1` |
+| 1.69.116.39 | 226 | `114c43d16d964c8d344f3976de5feef1fca27ab05c6022650c25533cad3b75de` |
+| 1.69.115.39 | 225 | `18ceb27f7b456a85d171cfdef81a94fa57acdf86a83276952ea88acedb1b824e` |
+| 1.68.115.39 | 224 | `30f8c1b8ce84494717173fd62a84003e5c957690f11fe9a70d1c6e0945145d59` |
+| 1.68.115.38 | 223 | `91328a550c5b476475f155929e277d7a4a74d148e334e8b7537308e864da50bd` |
+| 1.68.115.37 | 222 | `fa866681d7c454e80558679ceb4c0f58fe7e41c9a4e5bc8cbc4d1f2776f66427` |
+| 1.68.113.37 | 221 | `1a57b47e0824eb461139bae56d68d0e4423eb23ff2df16b07315ad8f321cf7d5` |
+| 1.67.113.37 | 220 | `ad7e063401cf2a854ede5118df1279eb10d84f4e120a068cbf6e042623973afa` |
+| 1.64.112.35 | 219 | `f7c0f8c6888469af87b6c764b2ad612b8381c3d94c2a1c4460268b0fe09c01b4` |
+| 1.62.107.35 | 218 | `856c8813878f02e59d9f63a7565b9eb185faefb85054f9619e1005748a7e69d6` |
+| 1.62.106.35 | 217 | `0015eab1b48731587bea8684dd09b31cbaaf9c78a87f96fa7e0ab90e39ff8100` |
+| 1.61.106.35 | 216 | `ec127018cebe947c88509251a84c6077abada8f6949a75cd5463ac46d0969acb` |
+| 1.59.105.35 | 215 | `358133df71b07dcb3f47ab8e101b0cdc94d95b08df9f2e660927dc8c1793d5b0` |
+| 1.59.104.35 | 214 | `3f0f856ac5cb7426d8db22c2c7d6d375a450a4312c1ef892949d8d1495e18424` |
+| 1.59.102.35 | 213 | `9ad338ad34b2e91540f5b9c757a9180115f55de731e81ba15a9b73a97af128a2` |
+| 1.59.101.35 | 212 | `bde6bcd417c7622450cd558826338bb6c0195b9ce65111ad19a87fcac961ac8b` |
+| 1.59.99.35 | 211 | `4927ffceddc55f056fd70ea106ba1f90007bca8e86882ababab77d3a8bf54721` |
+| 1.59.94.35 | 210 | `6f7f6e1a98d7a0125a5b1bc03a311fd5cb929a70747383821c28dbc861093a35` |
+| 1.58.94.35 | 209 | `70b59013144f0fa0a63b1b6a8b1de40be82b7bc68d8d501da36cd3e9c144380a` |
+| 1.58.94.31 | 208 | `a630d9ac43e124923bc0fc195e639c7f3d46a50efdea94c8979456f07c2c1073` |
+| 1.57.94.31 | 207 | `d4f6eb6551ae73454663aa7e4e9bd9e845bbbbe7a0a40c7b8d31bf260db2a659` |
+| 1.56.94.30 | 206 | `5ff24354d5103ce65c508212b2463605dc3c11d0193e8b26c881647c03097e03` |
+| 1.56.93.29 | 205 | `8076ce2f31d6709178db45eab83e43162ce223d22ecc74974121fe938e105093` |
+| 1.56.92.29 | 204 | `e6da04d030b764ce5d7572b75c79ee1bd35562bd0fd921ca4aa607b0d922e437` |
+| 1.56.91.29 | 203 | `681fddb40a3753fbaea9705706c7ce69aac58657fd233a2095913661020e61db` |
+| 1.56.87.29 | 202 | `da613b83c3a72dbc2f7ae713814d89b83a51b123137aa464831187910e2c01f3` |
+| 1.55.85.29 | 201 | `8c91f26f12954a74f2df99c52afda141429df3cee9d871f8a760107ed156c96d` |
+| 1.54.84.29 | 200 | `c979d4bf2e6609697a47444995e1898433996d4679fd03c3d84bfa5e34abc603` |
+| 1.53.84.29 | 199 | `117878e3366480be3a2f3fa03ecf8398b709d366089af29425cf94a80946b049` |
+| 1.53.83.29 | 198 | `b68689199d47348ee77f4644a0e8f8201da610a64fcffebd84ae621e2d0c5a70` |
+| 1.53.83.26 | 197 | `1bd1c931a86fa95c8004f6815956748ae93cf931b5e0d94cf18c027aa8aabd90` |
+| 1.51.82.26 | 196 | `750033e7e1a7b3a2ad4603adf8cf38ed3317dbc658afb988aa34b2cf7d1f027e` |
+| 1.49.82.26 | 195 | `64e74b3ea9858fd8bcb7ce7f6ff950e48a1ce302e83eefbb2b99aed09da3a353` |
+| 1.48.82.26 | 194 | `58a6489501ce3c9d018408bdc6671c34d07aa85243a0bfd1ccd2c56124f2823a` |
+| 1.47.81.26 | 193 | `fc8935eca0701213ed3078cd477963626ee59c38e6f7afe7fea5bc9538f66155` |
+| 1.46.69.26 | 192 | `d02d671103f3d92562bd289a8c02b1b959f166ec8cfba2ed105c1a523379a68f` |
+| 1.45.65.24 | 191 | `b066ed1c9b7ec23a2b9fe2b20015afdae0b97b3cc36786b9187bdfad2b86c05b` |
+| 1.44.59.24 | 190 | `3e652594e329abe701182abe753a443c7f2bd72dbddd2851cad54de890f9f1c8` |
+| 1.44.58.24 | 189 | `52ebcf9442d0f0f78d94e7e0f8c6073f591f97d1e8645f73682c39c7d999fe6e` |
+| 1.43.55.24 | 188 | `25284f240865daa6ea4389c3026bf101804c6aa2c0f305710c20d3f858956931` |
+| 1.43.52.24 | 187 | `40ee18f2c0705975c325c462b35b38504a2d34252af86b6b6edda9852012dfc3` |
+| 1.42.50.23 | 186 | `4c7cc3b95c51d2f6dae265fc0b67be3a48b9655da6122088ce21f1b87a421105` |
+| 1.41.50.23 | 185 | `92c7882791f19657e737020d52f3b34f6226d139409c4740870cfede206a0f0b` |
+| 1.39.49.22 | 184 | `27b0f193567f626fe9e9fc4532e6d85329ca2d9eb05a8783544ad025f15a5e68` |
+| 1.38.48.22 | 183 | `8c54447ac6a59d82609e77dcfcafc2176f9ab330189de969be9a2d95b8ffeb18` |
+| 1.38.46.22 | 182 | `655bb25f91ec5ec9a5d97739bebc6aa9559b348a978a7ae396b48ff4b67e5457` |
+| 1.38.45.22 | 181 | `7f61b83482626cbbb64fc7d5e4e1d9e318fae60ae4e11a1b244818c69dbd7d8a` |
+| 1.38.44.22 | 180 | `27e814e28a89c4a0c8eb34dff2d408332d7669cd1d25f73427befbac13ffc970` |
+| 1.38.43.22 | 179 | `c1b5e5ec2afff65d24d14620cb05edf907ce75327fe6021412cee628b8c1b4ec` |
+| 1.38.42.22 | 178 | `2f415adad7d243f80af071b47e61134c58267c3cc8969f0d20fa94e9328df7b1` |
+| 1.38.41.22 | 177 | `c40435029a0acded6246cbd77c4bc48b30f3660abf01ca71442395e2deac578a` |
+| 1.38.39.22 | 176 | `f14fa27771f018a8e9fa27c9eab27337df6f1ebf6dec1ea90b705f917a3ed539` |
+| 1.38.36.20 | 175 | `a567ca63ec1979468065a82dae3453ffb9f414c6e57c7778181fe30e78061ea1` |
+| 1.38.36.19 | 174 | `1fbd2ea9ec821d3150c7f07245403f56e8e02a0d3a819d46d586fc649ddb5b0d` |
+| 1.38.36.18 | 173 | `63abc707521c4cc1cf9ae4a03634f0e88f159e306002919a503d9d352fe789eb` |
+| 1.36.34.18 | 172 | `85474d760e2d0fe4449af8de83dacc3639e4e28356bb806e7c78f69866ee1ced` |
+| 1.33.34.18 | 171 | `359489a02ee34d6365e2a1a6ee46e21adc9cc9e85e97d4ffee0e83f2a13b361f` |
+| 1.32.33.18 | 170 | `3f7a53c468f8401600ae8eefc48c3663d4a1ea3f0981d706de0c0b01742a908b` |
+| 1.31.33.17 | 169 | `b61f91821e4054dc8626f7cb815d5ebc6c28521e9964d181acaa4d4e3bfe9208` |
+| 1.31.33.16 | 168 | `a0b9ddf0348b7518e6546932bf7fb587c62ba7ca9ee24ed70ebb8ee73a6d0b35` |
+| 1.30.32.14 | 167 | `7d050e1341e47e863f996ee9c7971929eade0a92dede4868abadcf26c3385073` |
+| 1.30.32.13 | 166 | `af23f0dcd03ae3b8c260a507f131af4712249aa4f95d4979e709e22e0f437c2a` |
+| 1.29.32.13 | 165 | `bc233320e0d76157123cde6b0390c5f5f0624f9820817e95a707fc369d0c10ff` |
+| 1.26.32.13 | 164 | `3bc3228441151e1d243ed6115a06af2c64b660fa9fac014068f1f01cda937935` |
+| 1.26.30.13 | 163 | `7e78920f2a28c25ee4ddd162e3f99f5ddc8065021bae138e0f86cd780c4b2ad8` |
+| 1.25.30.13 | 162 | `e650c146c4219e00e44fb57dfab7905f87b85838842db59be21a266ca4fa9568` |
+| 1.25.29.13 | 161 | `0b7d2df02aae98028c5719fd8e7d60efd16dd7ed9c6dd8cb4d76e67ace419d13` |
+| 1.25.28.12 | 160 | `bc2343c49c3b4837bf3fd0eab59defa71d96eaa390e3abfd447b85e7f593db43` |
+| 1.23.28.12 | 159 | `773cb1aede10388910a330d21c6639cd11579dd9a4bbe7d74633bb9015dfcfe3` |
+| 1.22.28.12 | 158 | `ccea4593a56dd2febeb3863d077ff30f62a3a35f74b676b67ff62a632fd93a92` |
+| 1.21.28.12 | 157 | `b8717c5dbab790de7dbfbf7b9f6da3164de2210876edfd0e0d47b6180f2ea52c` |
+| 1.21.28.11 | 156 | `01907798c07679dd02c7c86dbf2d138ef4dba80b075c9f0cfb267ecec598eee2` |
+| 1.20.28.11 | 155 | `8c009f9dc11d0c4b3388bc014b3e305a4833608f673148e57a9195f4b227e418` |
+| 1.20.27.10 | 154 | `543965d06a7c2228bd6e16c93dc6f224f9bec47b056defc87fca5e0c30f5c8b5` |
+| 1.17.26.10 | 153 | `217caa065c068ee99cf7912d09d256a0ec717a9ac71cb0399dfafbfb216e0ef9` |
+| 1.17.25.10 | 152 | `970dac0ff04dbd7c9500323883a02e0dac49cede9c2fa33087eb0b043a2f22c3` |
+| 1.15.23.9 | 151 | `b313f505dc287650fc5513222715daf8e07b53b769a47303094bf62f36eceafc` |
+| 1.15.22.9 | 150 | `4e09af985a4ea3d5910a4e3e3788ceffb249e1c8fe3c00763a2e5e49411284b4` |
+| 1.15.21.9 | 149 | `12ef298ef734f3b8c754aa7df66601d75ffab0728b0f042b81b6bec40495b0a9` |
+| 1.14.21.8 | 148 | `45aa7c2f02a8936ed21131bfac46125fa69bcc7bb749d6b82a5b0912c440d30b` |
+| 1.14.20.8 | 147 | `dcbec1724bceef2755a7200e4c512fc6e81cb1573af89a9a45f566cf95bc3eef` |

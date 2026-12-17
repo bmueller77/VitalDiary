@@ -1,0 +1,253 @@
+{
+  "version": "1.76.132.39",
+  "build": 239,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.76.132.39.apk",
+  "sha256": "35e1ac6cfe0242b545bba877a6f413671e1937d9f91043fcf7c9b93bf59940be",
+  "date": "2026-12-16",
+  "commit": "53cd323055ac13bf9dc08c910bfecd0830d94816",
+  "history": [
+    {
+      "build": 239,
+      "version": "1.76.132.39",
+      "neu": [
+        "Neue Adressen: Download, Updates und Feedback in VitalDiary",
+        "Name wieder VitalDiary: erste Version im neuen Repository"
+      ]
+    },
+    {
+      "build": 237,
+      "version": "1.76.129.39",
+      "neu": [
+        "App heißt jetzt VitalDiary"
+      ]
+    },
+    {
+      "build": 236,
+      "version": "1.76.128.39",
+      "neu": [
+        "Schreibstil: Regeln festgehalten, Smartphone statt Handy",
+        "Schreibstil: Texte im Tagebuch überarbeitet",
+        "Schreibstil: Texte im Fortschritt überarbeitet",
+        "Schreibstil: Texte unter Mehr, bei Geräten und in der Hilfe",
+        "Schreibstil: Hinweise im PDF-Bericht"
+      ]
+    },
+    {
+      "build": 235,
+      "version": "1.76.123.39",
+      "neu": [
+        "Menge auch in ml oder g eintragen",
+        "Hilfe und häufige Fragen unter Mehr",
+        "Werte ausblenden: Erklärung im Wortlaut von Björn"
+      ]
+    },
+    {
+      "build": 234,
+      "version": "1.75.121.39",
+      "neu": [
+        "Laborbefunde optional als Anhang im PDF-Bericht",
+        "Ein Knopf „Eintragen“ im Fortschritt mit eigenen Reitern"
+      ]
+    },
+    {
+      "build": 233,
+      "version": "1.74.120.39",
+      "neu": [
+        "Laborbefunde als Foto oder PDF bei den Blutwerten"
+      ]
+    },
+    {
+      "build": 232,
+      "version": "1.73.120.39",
+      "neu": [
+        "Blutwerte als Verlauf und im PDF-Bericht"
+      ]
+    },
+    {
+      "build": 231,
+      "version": "1.72.120.39",
+      "neu": [
+        "Trainings aus Health Connect in der Zeitleiste übernehmen",
+        "Werte ausblenden als eigene Seite unter Mehr",
+        "Ausblenden-Band schmal: Entsperren und Erklärung hinter dem Fragezeichen"
+      ]
+    },
+    {
+      "build": 230,
+      "version": "1.71.118.39",
+      "neu": [
+        "Werte ausblenden: Vorzeigemodus mit Auswahl wie beim Bericht"
+      ]
+    },
+    {
+      "build": 229,
+      "version": "1.70.118.39",
+      "neu": [
+        "Verlauf: mehrere Werte zugleich mit Legende, alle Chips sichtbar"
+      ]
+    },
+    {
+      "build": 228,
+      "version": "1.69.118.39",
+      "neu": [
+        "Ergänzungen: rioca Kokosdrink zählt auch zu den Getränken"
+      ]
+    },
+    {
+      "build": 227,
+      "version": "1.69.117.39",
+      "neu": [
+        "Mengen: ml bis 1 Liter in 50er-, darüber in 100er-Schritten"
+      ]
+    },
+    {
+      "build": 226,
+      "version": "1.69.116.39",
+      "neu": [
+        "Ergänzungen: rioca Coconut Matcha Kokosdrink"
+      ]
+    },
+    {
+      "build": 225,
+      "version": "1.69.115.39",
+      "neu": [
+        "Blutwerte: Abschnitte, Suche, Bereich wie auf dem Befund, hoch und niedrig"
+      ]
+    },
+    {
+      "build": 224,
+      "version": "1.68.115.39",
+      "neu": [
+        "Bericht: „Vitalbuch“ statt „Ernährungstagebuch“ in Betreff, Titel und Dateiname"
+      ]
+    },
+    {
+      "build": 223,
+      "version": "1.68.115.38",
+      "neu": [
+        "Updates: vor dem Herunterladen neu prüfen statt alten Link öffnen"
+      ]
+    },
+    {
+      "build": 222,
+      "version": "1.68.115.37",
+      "neu": [
+        "PDF-Bericht: Körperumfänge als eigene Tabelle",
+        "Messung: Schaubild der Messstellen von vorn und von der Seite"
+      ]
+    },
+    {
+      "build": 221,
+      "version": "1.68.113.37",
+      "neu": [
+        "Fortschritt: weitere Körperumfänge mit Messanleitung"
+      ]
+    },
+    {
+      "build": 220,
+      "version": "1.67.113.37",
+      "neu": [
+        "BLS-Suche findet Zutaten zum Selberkochen",
+        "Markenprodukte mitgeliefert, Import startet im Download-Ordner",
+        "Medikamentenplan: Plan der Arztpraxis als Foto oder PDF hinterlegen",
+        "Fortschritt: Blutwerte aus Laborbefunden von Hand eintragen",
+        "Messwerte: Hinweis oben in einer Karte statt auf dem Hintergrund",
+        "Markenprodukte: mitgelieferte Datei auch ohne „.gz“-Endung lesen"
+      ]
+    },
+    {
+      "build": 219,
+      "version": "1.64.112.35",
+      "neu": [
+        "Medikamente: Feld „Wofür“",
+        "Medikamente: Uhrzeit des Abhakens anzeigen",
+        "Medikamente: grünes Häkchen beim Abhaken",
+        "Fortschritt: Tabellen getrennt, Abschnitte zuklappbar und gemerkt",
+        "Zeitleiste: Posten rechts neben dem Foto",
+        "Eintrag: Pyramide und Nährwerte nur dieser Mahlzeit",
+        "Fortschritt: „Messwert eintragen“ mit Auswahl der Werte"
+      ]
+    },
+    {
+      "build": 218,
+      "version": "1.62.107.35",
+      "neu": [
+        "Geräte Schritt für Schritt einrichten, unten „Speichern“"
+      ]
+    },
+    {
+      "build": 217,
+      "version": "1.62.106.35",
+      "neu": [
+        "„Neu in dieser Version“ unter der installierten Version"
+      ]
+    },
+    {
+      "build": 216,
+      "version": "1.61.106.35",
+      "neu": [
+        "Blutdruck-Ziele als Wochenmittel benannt",
+        "ⓘ mit Quellen neben Funktionen, die sich auf Studien stützen",
+        "Körperfett nach Gallagher 2000 einordnen, Geburtsjahr im Profil"
+      ]
+    },
+    {
+      "build": 215,
+      "version": "1.59.105.35",
+      "neu": [
+        "Puls (optional) statt (freiwillig)"
+      ]
+    },
+    {
+      "build": 214,
+      "version": "1.59.104.35",
+      "neu": [
+        "Gesundheitshinweise hängen an einem Schalter im Code",
+        "Blutdruck systolisch und diastolisch statt oben und unten"
+      ]
+    },
+    {
+      "build": 213,
+      "version": "1.59.102.35",
+      "neu": [
+        "BMI-Regel nach der Lancet-Kommission, mit Quellenhinweis"
+      ]
+    },
+    {
+      "build": 212,
+      "version": "1.59.101.35",
+      "neu": [
+        "Bauchumfang ohne Einordnung und ohne Grenzlinien",
+        "BMI-Hinweise mit Körperfett und Muskelmasse nur fürs Untergewicht"
+      ]
+    },
+    {
+      "build": 211,
+      "version": "1.59.99.35",
+      "neu": [
+        "Warnungen mit den offiziellen Fachbegriffen",
+        "Blutzucker nüchtern nicht mehr als Ziel",
+        "Hinweise in drei Stufen: Info, Warnung, Gefahr",
+        "Grenzwerte als rot gestrichelte Linien in den Verläufen",
+        "Ziel im Verlauf grün gestrichelt"
+      ]
+    },
+    {
+      "build": 210,
+      "version": "1.59.94.35",
+      "neu": [
+        "Ziele für BMI und Messwerte mit Warnungen"
+      ]
+    },
+    {
+      "build": 209,
+      "version": "1.58.94.35",
+      "neu": [
+        "Bugfix: Erinnerung verschwindet nach dem Abhaken",
+        "Bugfix: Nach Mitternacht zeigt das Tagebuch den neuen Tag",
+        "Bugfix: Käse mit 30 g statt Becher 150 g",
+        "Bugfix: Unmögliche Körperwerte werden abgewiesen"
+      ]
+    }
+  ]
+}
