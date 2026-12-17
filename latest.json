@@ -1,11 +1,19 @@
 {
-  "version": "1.78.135.39",
-  "build": 241,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.78.135.39.apk",
-  "sha256": "7989889a97d58b1727e842cdf243ec7a5299b3455543093a5e645c36fd76adf4",
+  "version": "1.79.136.39",
+  "build": 242,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.79.136.39.apk",
+  "sha256": "4cdbb1e65ae1359a9ecbe40d440348836cdc827389eea9a2450470dbc6070afa",
   "date": "2026-12-17",
-  "commit": "4f77146086762ce8674bff9a01c45560838ba09e",
+  "commit": "74c771d274d6f05d711b1a97a8e158d229c72af6",
   "history": [
+    {
+      "build": 242,
+      "version": "1.79.136.39",
+      "neu": [
+        "„Gesundheit“ statt „Fortschritt“",
+        "Dokumente unter Gesundheit, mit Titel und Kurzbeschreibung"
+      ]
+    },
     {
       "build": 241,
       "version": "1.78.135.39",
@@ -236,17 +244,6 @@
       "neu": [
         "Bauchumfang ohne Einordnung und ohne Grenzlinien",
         "BMI-Hinweise mit Körperfett und Muskelmasse nur fürs Untergewicht"
-      ]
-    },
-    {
-      "build": 211,
-      "version": "1.59.99.35",
-      "neu": [
-        "Warnungen mit den offiziellen Fachbegriffen",
-        "Blutzucker nüchtern nicht mehr als Ziel",
-        "Hinweise in drei Stufen: Info, Warnung, Gefahr",
-        "Grenzwerte als rot gestrichelte Linien in den Verläufen",
-        "Ziel im Verlauf grün gestrichelt"
       ]
     }
   ]
