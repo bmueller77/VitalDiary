@@ -1,11 +1,19 @@
 {
-  "version": "1.79.136.39",
-  "build": 242,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.79.136.39.apk",
-  "sha256": "4cdbb1e65ae1359a9ecbe40d440348836cdc827389eea9a2450470dbc6070afa",
+  "version": "1.79.137.40",
+  "build": 243,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.79.137.40.apk",
+  "sha256": "453aefd8372edcc1eec1d91c1f2fa6907cc66fe1456371dd8bee107a5d80d05b",
   "date": "2026-12-17",
-  "commit": "74c771d274d6f05d711b1a97a8e158d229c72af6",
+  "commit": "c385922ad264622713bba602286507471ee0e49c",
   "history": [
+    {
+      "build": 243,
+      "version": "1.79.137.40",
+      "neu": [
+        "Gewicht pro Einheit folgt einer Einheit mit Menge",
+        "Dokumente im Vorzeigemodus"
+      ]
+    },
     {
       "build": 242,
       "version": "1.79.136.39",
@@ -236,14 +244,6 @@
       "version": "1.59.102.35",
       "neu": [
         "BMI-Regel nach der Lancet-Kommission, mit Quellenhinweis"
-      ]
-    },
-    {
-      "build": 212,
-      "version": "1.59.101.35",
-      "neu": [
-        "Bauchumfang ohne Einordnung und ohne Grenzlinien",
-        "BMI-Hinweise mit Körperfett und Muskelmasse nur fürs Untergewicht"
       ]
     }
   ]
