@@ -1,11 +1,18 @@
 {
-  "version": "1.79.138.40",
-  "build": 244,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.79.138.40.apk",
-  "sha256": "3a06e100cbbfa5b5becdc7b3c88508bab9c8379bc602249370adae365fdcb274",
+  "version": "1.79.139.40",
+  "build": 245,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.79.139.40.apk",
+  "sha256": "5dc83949f8050e5659f7e0080753c1c6266eb3611fee583dfcf7896cc137c99b",
   "date": "2026-12-17",
-  "commit": "43b36fb0bf47861f4204a4fd3dcf663cbc193a71",
+  "commit": "348c1455136116746f97f9a8e02c82c06b062035",
   "history": [
+    {
+      "build": 245,
+      "version": "1.79.139.40",
+      "neu": [
+        "Jetzt-Leiste im Tagebuch"
+      ]
+    },
     {
       "build": 244,
       "version": "1.79.138.40",
@@ -236,14 +243,6 @@
       "version": "1.59.105.35",
       "neu": [
         "Puls (optional) statt (freiwillig)"
-      ]
-    },
-    {
-      "build": 214,
-      "version": "1.59.104.35",
-      "neu": [
-        "Gesundheitshinweise hängen an einem Schalter im Code",
-        "Blutdruck systolisch und diastolisch statt oben und unten"
       ]
     }
   ]
