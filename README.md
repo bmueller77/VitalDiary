@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.77.135.39 | 240 | [VitalDiary-1.77.135.39.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.77.135.39.apk) | `7267fc7d3295462d20485b71fdd671853f64658d1106e59dabeb78c49aed2ac4` |
+| 1.78.135.39 | 241 | [VitalDiary-1.78.135.39.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.78.135.39.apk) | `7989889a97d58b1727e842cdf243ec7a5299b3455543093a5e645c36fd76adf4` |
 
 Stand: 17.12.2026
 
@@ -20,10 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- HbA1c nur noch bei den Blutwerten
-- Blutwerte: Liste unter dem Verlauf zuklappbar
-- Schalter „Trainings“ unter Schnittstellen klarer benannt
-- Messwerte auf Wunsch in Health Connect schreiben
+- Aktivitätskalorien aus Health Connect in der Karte Bewegung
 
 ## Installieren
 
@@ -64,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.77.135.39 | 240 | `7267fc7d3295462d20485b71fdd671853f64658d1106e59dabeb78c49aed2ac4` |
 | 1.76.132.39 | 239 | `35e1ac6cfe0242b545bba877a6f413671e1937d9f91043fcf7c9b93bf59940be` |
 | 1.76.129.39 | 237 | `e6e640a5309535c06d1c22d6b323b3cff0740a5462e158db32fe0fae62eafa64` |
 | 1.76.128.39 | 236 | `925bb31dc083c8b7f6da5b4d1678a916e459ce0c2460bf3cd06a71faecfaa278` |

@@ -1,11 +1,18 @@
 {
-  "version": "1.77.135.39",
-  "build": 240,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.77.135.39.apk",
-  "sha256": "7267fc7d3295462d20485b71fdd671853f64658d1106e59dabeb78c49aed2ac4",
+  "version": "1.78.135.39",
+  "build": 241,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.78.135.39.apk",
+  "sha256": "7989889a97d58b1727e842cdf243ec7a5299b3455543093a5e645c36fd76adf4",
   "date": "2026-12-17",
-  "commit": "9114ec0baa2a401934f640f71cd72969b1cc5329",
+  "commit": "4f77146086762ce8674bff9a01c45560838ba09e",
   "history": [
+    {
+      "build": 241,
+      "version": "1.78.135.39",
+      "neu": [
+        "Aktivitätskalorien aus Health Connect in der Karte Bewegung"
+      ]
+    },
     {
       "build": 240,
       "version": "1.77.135.39",
@@ -240,13 +247,6 @@
         "Hinweise in drei Stufen: Info, Warnung, Gefahr",
         "Grenzwerte als rot gestrichelte Linien in den Verläufen",
         "Ziel im Verlauf grün gestrichelt"
-      ]
-    },
-    {
-      "build": 210,
-      "version": "1.59.94.35",
-      "neu": [
-        "Ziele für BMI und Messwerte mit Warnungen"
       ]
     }
   ]
