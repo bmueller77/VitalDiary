@@ -1,11 +1,18 @@
 {
-  "version": "1.84.149.41",
-  "build": 252,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.84.149.41.apk",
-  "sha256": "3b4cbce3683721a7e5a3d3bfcf53bb7eda748ff5dc4816763561c3ac308a61a7",
+  "version": "1.84.149.42",
+  "build": 253,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.84.149.42.apk",
+  "sha256": "56545d14ce6b37234141d3a1acab026d753a29a668a7b9ddc65b607737445b03",
   "date": "2026-12-18",
-  "commit": "f8a20a50179bf8df9cdf9702aa2930c8b6088fb9",
+  "commit": "749f21dc4eb370a2a75b2bc4fb95596083f96de8",
   "history": [
+    {
+      "build": 253,
+      "version": "1.84.149.42",
+      "neu": [
+        "Absturz beim Antippen eines Körperumfangs behoben"
+      ]
+    },
     {
       "build": 252,
       "version": "1.84.149.41",
@@ -231,14 +238,6 @@
       "version": "1.68.115.38",
       "neu": [
         "Updates: vor dem Herunterladen neu prüfen statt alten Link öffnen"
-      ]
-    },
-    {
-      "build": 222,
-      "version": "1.68.115.37",
-      "neu": [
-        "PDF-Bericht: Körperumfänge als eigene Tabelle",
-        "Messung: Schaubild der Messstellen von vorn und von der Seite"
       ]
     }
   ]
