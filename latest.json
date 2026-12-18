@@ -1,11 +1,20 @@
 {
-  "version": "1.83.147.41",
-  "build": 251,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.83.147.41.apk",
-  "sha256": "bb466049845aff86f2e9811ae5c35654ee65847af217eb4d57172f57dd9e757d",
-  "date": "2026-12-17",
-  "commit": "3523e53b023924506dbf4e8a2223616e7b90fbb3",
+  "version": "1.84.149.41",
+  "build": 252,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.84.149.41.apk",
+  "sha256": "3b4cbce3683721a7e5a3d3bfcf53bb7eda748ff5dc4816763561c3ac308a61a7",
+  "date": "2026-12-18",
+  "commit": "f8a20a50179bf8df9cdf9702aa2930c8b6088fb9",
   "history": [
+    {
+      "build": 252,
+      "version": "1.84.149.41",
+      "neu": [
+        "Tagebuch: Ansichten „Tagesplan“ und „Heft“ unter Mehr › Darstellung wählbar",
+        "Einrichtung: Ansicht des Tagebuchs mit Beispielbildern auswählen",
+        "Einrichtung fragt das ganze Profil ab, mit Körpergröße und Geburtsjahr"
+      ]
+    },
     {
       "build": 251,
       "version": "1.83.147.41",
@@ -230,13 +239,6 @@
       "neu": [
         "PDF-Bericht: Körperumfänge als eigene Tabelle",
         "Messung: Schaubild der Messstellen von vorn und von der Seite"
-      ]
-    },
-    {
-      "build": 221,
-      "version": "1.68.113.37",
-      "neu": [
-        "Fortschritt: weitere Körperumfänge mit Messanleitung"
       ]
     }
   ]

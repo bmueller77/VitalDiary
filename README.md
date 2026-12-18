@@ -10,9 +10,9 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.83.147.41 | 251 | [VitalDiary-1.83.147.41.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.83.147.41.apk) | `bb466049845aff86f2e9811ae5c35654ee65847af217eb4d57172f57dd9e757d` |
+| 1.84.149.41 | 252 | [VitalDiary-1.84.149.41.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.84.149.41.apk) | `3b4cbce3683721a7e5a3d3bfcf53bb7eda748ff5dc4816763561c3ac308a61a7` |
 
-Stand: 17.12.2026
+Stand: 18.12.2026
 
 **Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
 Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
@@ -20,7 +20,9 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Alle Knöpfe in der Form der Auswahl-Chips
+- Tagebuch: Ansichten „Tagesplan“ und „Heft“ unter Mehr › Darstellung wählbar
+- Einrichtung: Ansicht des Tagebuchs mit Beispielbildern auswählen
+- Einrichtung fragt das ganze Profil ab, mit Körpergröße und Geburtsjahr
 
 ## Installieren
 
@@ -61,6 +63,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.83.147.41 | 251 | `bb466049845aff86f2e9811ae5c35654ee65847af217eb4d57172f57dd9e757d` |
 | 1.83.146.41 | 250 | `a8a770601d900fae60ab6554fe12a9365b416425ee7abb470df43c3b39e59ea4` |
 | 1.83.145.40 | 249 | `8e66e5f6ccfefe6ef66f14bbd7a690d33e9702550c6e8ca9f68d1bc6bd90853b` |
 | 1.82.145.40 | 248 | `bad854a375734179efdf99ed1d7c95260e13243034b3bf8a3d68ac907a079d51` |
