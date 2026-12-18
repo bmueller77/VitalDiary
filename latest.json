@@ -1,11 +1,18 @@
 {
-  "version": "1.87.150.48",
-  "build": 258,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.87.150.48.apk",
-  "sha256": "dba450c3e6ec1c38294c919d3ef0d54ecab9955a5a61b5c5d84f90731b71f24e",
+  "version": "1.87.151.48",
+  "build": 259,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.87.151.48.apk",
+  "sha256": "915f3ac2aa4d26a2bfc59643341be1708dadab427f1166157134c71c912d384a",
   "date": "2026-12-18",
-  "commit": "6d615c7e05b5ec1bf9c496cfe2157b9701c4fdac",
+  "commit": "8e38da1cc05a30a1d4b40d5982f23d35c69375a1",
   "history": [
+    {
+      "build": 259,
+      "version": "1.87.151.48",
+      "neu": [
+        "Tagesplan und Heft: weniger Leerraum, mehr vom Tag auf einen Blick"
+      ]
+    },
     {
       "build": 258,
       "version": "1.87.150.48",
@@ -236,13 +243,6 @@
       "version": "1.70.118.39",
       "neu": [
         "Verlauf: mehrere Werte zugleich mit Legende, alle Chips sichtbar"
-      ]
-    },
-    {
-      "build": 228,
-      "version": "1.69.118.39",
-      "neu": [
-        "Ergänzungen: rioca Kokosdrink zählt auch zu den Getränken"
       ]
     }
   ]
