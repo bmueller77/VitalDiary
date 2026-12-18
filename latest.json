@@ -1,11 +1,18 @@
 {
-  "version": "1.86.150.47",
-  "build": 256,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.86.150.47.apk",
-  "sha256": "f352594505351eef0fb6be87176b78249f351824cd4334705e27bd0e488a23c4",
+  "version": "1.86.150.48",
+  "build": 257,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.86.150.48.apk",
+  "sha256": "b1b5d237d0231555f866c5012e7ef0a90adae36043c1ed4b54289938e5bb3630",
   "date": "2026-12-18",
-  "commit": "bc1554052f4baa5e2db50d7664b9ba5dea9de49e",
+  "commit": "a2d5ed4fcb09f1e521f683666ef7cb808a8043e9",
   "history": [
+    {
+      "build": 257,
+      "version": "1.86.150.48",
+      "neu": [
+        "Blutzucker: Warnungen des Messgeräts übernehmen, ungültige Messungen nur auf Wunsch"
+      ]
+    },
     {
       "build": 256,
       "version": "1.86.150.47",
@@ -236,13 +243,6 @@
       "version": "1.69.117.39",
       "neu": [
         "Mengen: ml bis 1 Liter in 50er-, darüber in 100er-Schritten"
-      ]
-    },
-    {
-      "build": 226,
-      "version": "1.69.116.39",
-      "neu": [
-        "Ergänzungen: rioca Coconut Matcha Kokosdrink"
       ]
     }
   ]

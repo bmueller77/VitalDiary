@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.86.150.47 | 256 | [VitalDiary-1.86.150.47.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.86.150.47.apk) | `f352594505351eef0fb6be87176b78249f351824cd4334705e27bd0e488a23c4` |
+| 1.86.150.48 | 257 | [VitalDiary-1.86.150.48.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.86.150.48.apk) | `b1b5d237d0231555f866c5012e7ef0a90adae36043c1ed4b54289938e5bb3630` |
 
 Stand: 18.12.2026
 
@@ -20,10 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Foto löschen nur mit Rückfrage, „Verwerfen“ bringt es zurück
-- Einrichtung: ungültige Körpergröße und ungültiges Gewicht werden angezeigt
-- Messwerte: Grund und mögliche Werte nennen, wenn Speichern nicht geht
-- Löschen von Körperwerten, Blutwerten und Empfängern nur mit Rückfrage
+- Blutzucker: Warnungen des Messgeräts übernehmen, ungültige Messungen nur auf Wunsch
 
 ## Installieren
 
@@ -64,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.86.150.47 | 256 | `f352594505351eef0fb6be87176b78249f351824cd4334705e27bd0e488a23c4` |
 | 1.86.150.43 | 255 | `1637216b6dba1351dde95dbe14be9b051533dcc43d0780f8d54db7284c2a8777` |
 | 1.85.150.43 | 254 | `f6a06b9088b874c23e1612187c885d986b9789b1aaccff1c887c454a9fe8357b` |
 | 1.84.149.42 | 253 | `56545d14ce6b37234141d3a1acab026d753a29a668a7b9ddc65b607737445b03` |
