@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.85.150.43 | 254 | [VitalDiary-1.85.150.43.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.85.150.43.apk) | `f6a06b9088b874c23e1612187c885d986b9789b1aaccff1c887c454a9fe8357b` |
+| 1.86.150.43 | 255 | [VitalDiary-1.86.150.43.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.86.150.43.apk) | `1637216b6dba1351dde95dbe14be9b051533dcc43d0780f8d54db7284c2a8777` |
 
 Stand: 18.12.2026
 
@@ -20,9 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Tagesplan und Heft: Medikament auch als „nicht genommen“ markieren
-- Medikamente in Tagesplan und Heft per Wischen abhaken
-- Viszeralfett als Körperwert unter Gesundheit
+- Feedback direkt aus der App senden, ohne Browser und ohne Konto
 
 ## Installieren
 
@@ -63,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.85.150.43 | 254 | `f6a06b9088b874c23e1612187c885d986b9789b1aaccff1c887c454a9fe8357b` |
 | 1.84.149.42 | 253 | `56545d14ce6b37234141d3a1acab026d753a29a668a7b9ddc65b607737445b03` |
 | 1.84.149.41 | 252 | `3b4cbce3683721a7e5a3d3bfcf53bb7eda748ff5dc4816763561c3ac308a61a7` |
 | 1.83.147.41 | 251 | `bb466049845aff86f2e9811ae5c35654ee65847af217eb4d57172f57dd9e757d` |
