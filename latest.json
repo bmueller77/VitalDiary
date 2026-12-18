@@ -1,11 +1,18 @@
 {
-  "version": "1.89.152.49",
-  "build": 261,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.89.152.49.apk",
-  "sha256": "2e8283c4d5a9d28ff0c6d066b0708178122ae531f21eb53649988dda7ea7c050",
+  "version": "1.90.152.49",
+  "build": 262,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.90.152.49.apk",
+  "sha256": "919133c4cbb2b29ce7a0264d93572fe75a56506fd3cf9b9af8965e094e616a27",
   "date": "2026-12-18",
-  "commit": "23d358cbe01f9eb8e03e3f6ebb6dbb5dd01c6a2b",
+  "commit": "565e869bb5b83b273bbb674d733f821ec1ef0bc2",
   "history": [
+    {
+      "build": 262,
+      "version": "1.90.152.49",
+      "neu": [
+        "Gesundheit: Übersicht des Befindens"
+      ]
+    },
     {
       "build": 261,
       "version": "1.89.152.49",
@@ -236,15 +243,6 @@
       "version": "1.73.120.39",
       "neu": [
         "Blutwerte als Verlauf und im PDF-Bericht"
-      ]
-    },
-    {
-      "build": 231,
-      "version": "1.72.120.39",
-      "neu": [
-        "Trainings aus Health Connect in der Zeitleiste übernehmen",
-        "Werte ausblenden als eigene Seite unter Mehr",
-        "Ausblenden-Band schmal: Entsperren und Erklärung hinter dem Fragezeichen"
       ]
     }
   ]
