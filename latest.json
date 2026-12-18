@@ -1,11 +1,18 @@
 {
-  "version": "1.86.150.48",
-  "build": 257,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.86.150.48.apk",
-  "sha256": "b1b5d237d0231555f866c5012e7ef0a90adae36043c1ed4b54289938e5bb3630",
+  "version": "1.87.150.48",
+  "build": 258,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.87.150.48.apk",
+  "sha256": "dba450c3e6ec1c38294c919d3ef0d54ecab9955a5a61b5c5d84f90731b71f24e",
   "date": "2026-12-18",
-  "commit": "a2d5ed4fcb09f1e521f683666ef7cb808a8043e9",
+  "commit": "6d615c7e05b5ec1bf9c496cfe2157b9701c4fdac",
   "history": [
+    {
+      "build": 258,
+      "version": "1.87.150.48",
+      "neu": [
+        "Medikamente: variable Dosierung mit Zähler zum Aufklappen"
+      ]
+    },
     {
       "build": 257,
       "version": "1.86.150.48",
@@ -236,13 +243,6 @@
       "version": "1.69.118.39",
       "neu": [
         "Ergänzungen: rioca Kokosdrink zählt auch zu den Getränken"
-      ]
-    },
-    {
-      "build": 227,
-      "version": "1.69.117.39",
-      "neu": [
-        "Mengen: ml bis 1 Liter in 50er-, darüber in 100er-Schritten"
       ]
     }
   ]
