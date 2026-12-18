@@ -1,11 +1,19 @@
 {
-  "version": "1.87.151.48",
-  "build": 259,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.87.151.48.apk",
-  "sha256": "915f3ac2aa4d26a2bfc59643341be1708dadab427f1166157134c71c912d384a",
+  "version": "1.87.152.49",
+  "build": 260,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.87.152.49.apk",
+  "sha256": "85fe6244c1d9fe4146ef1529bef025c1ff0fdbd3ad3807d5fdeb75e4ecb0f2c3",
   "date": "2026-12-18",
-  "commit": "8e38da1cc05a30a1d4b40d5982f23d35c69375a1",
+  "commit": "d9ca6c04c8a9e1771f82a5986d85babafd4d29e0",
   "history": [
+    {
+      "build": 260,
+      "version": "1.87.152.49",
+      "neu": [
+        "Medikamente: „nicht genommen“ nicht mehr als „nicht nötig“ zählen",
+        "Medikamente: variable Dosierung bei einer Spanne wie „1-2“ automatisch"
+      ]
+    },
     {
       "build": 259,
       "version": "1.87.151.48",
@@ -236,13 +244,6 @@
       "version": "1.71.118.39",
       "neu": [
         "Werte ausblenden: Vorzeigemodus mit Auswahl wie beim Bericht"
-      ]
-    },
-    {
-      "build": 229,
-      "version": "1.70.118.39",
-      "neu": [
-        "Verlauf: mehrere Werte zugleich mit Legende, alle Chips sichtbar"
       ]
     }
   ]
