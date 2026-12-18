@@ -1,11 +1,19 @@
 {
-  "version": "1.87.152.49",
-  "build": 260,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.87.152.49.apk",
-  "sha256": "85fe6244c1d9fe4146ef1529bef025c1ff0fdbd3ad3807d5fdeb75e4ecb0f2c3",
+  "version": "1.89.152.49",
+  "build": 261,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.89.152.49.apk",
+  "sha256": "2e8283c4d5a9d28ff0c6d066b0708178122ae531f21eb53649988dda7ea7c050",
   "date": "2026-12-18",
-  "commit": "d9ca6c04c8a9e1771f82a5986d85babafd4d29e0",
+  "commit": "23d358cbe01f9eb8e03e3f6ebb6dbb5dd01c6a2b",
   "history": [
+    {
+      "build": 261,
+      "version": "1.89.152.49",
+      "neu": [
+        "Medikamente: Historie als Kalender unter Gesundheit, Raster im PDF-Bericht",
+        "Tagebuch: Befinden mit Beschwerden, Stärke und Uhrzeit"
+      ]
+    },
     {
       "build": 260,
       "version": "1.87.152.49",
@@ -237,13 +245,6 @@
         "Trainings aus Health Connect in der Zeitleiste übernehmen",
         "Werte ausblenden als eigene Seite unter Mehr",
         "Ausblenden-Band schmal: Entsperren und Erklärung hinter dem Fragezeichen"
-      ]
-    },
-    {
-      "build": 230,
-      "version": "1.71.118.39",
-      "neu": [
-        "Werte ausblenden: Vorzeigemodus mit Auswahl wie beim Bericht"
       ]
     }
   ]
