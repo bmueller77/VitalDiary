@@ -1,11 +1,21 @@
 {
-  "version": "1.86.150.43",
-  "build": 255,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.86.150.43.apk",
-  "sha256": "1637216b6dba1351dde95dbe14be9b051533dcc43d0780f8d54db7284c2a8777",
+  "version": "1.86.150.47",
+  "build": 256,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.86.150.47.apk",
+  "sha256": "f352594505351eef0fb6be87176b78249f351824cd4334705e27bd0e488a23c4",
   "date": "2026-12-18",
-  "commit": "d8b968ac41d81977624ac8e13c8146f04370236a",
+  "commit": "bc1554052f4baa5e2db50d7664b9ba5dea9de49e",
   "history": [
+    {
+      "build": 256,
+      "version": "1.86.150.47",
+      "neu": [
+        "Foto löschen nur mit Rückfrage, „Verwerfen“ bringt es zurück",
+        "Einrichtung: ungültige Körpergröße und ungültiges Gewicht werden angezeigt",
+        "Messwerte: Grund und mögliche Werte nennen, wenn Speichern nicht geht",
+        "Löschen von Körperwerten, Blutwerten und Empfängern nur mit Rückfrage"
+      ]
+    },
     {
       "build": 255,
       "version": "1.86.150.43",
@@ -233,13 +243,6 @@
       "version": "1.69.116.39",
       "neu": [
         "Ergänzungen: rioca Coconut Matcha Kokosdrink"
-      ]
-    },
-    {
-      "build": 225,
-      "version": "1.69.115.39",
-      "neu": [
-        "Blutwerte: Abschnitte, Suche, Bereich wie auf dem Befund, hoch und niedrig"
       ]
     }
   ]
