@@ -1,11 +1,18 @@
 {
-  "version": "1.93.171.49",
-  "build": 269,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.93.171.49.apk",
-  "sha256": "cf59c72290a2d650d1e6d6f992d64a489d04a22cdab20e0774f3113f97f769b8",
+  "version": "1.94.171.49",
+  "build": 270,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.94.171.49.apk",
+  "sha256": "d1ded413d616d2730f94df3bb5099eee0c4e62d509f4b69e0eb97da0ea03fe13",
   "date": "2026-12-19",
-  "commit": "b6e9fda710901bf14d9a2805ceded2ddb87709f9",
+  "commit": "c23fd40b535e8af4d43a23a41409973d4388964d",
   "history": [
+    {
+      "build": 270,
+      "version": "1.94.171.49",
+      "neu": [
+        "Demo-Modus mit erfundenen Daten der letzten 90 Tage"
+      ]
+    },
     {
       "build": 269,
       "version": "1.93.171.49",
@@ -240,16 +247,6 @@
       "version": "1.78.135.39",
       "neu": [
         "Aktivitätskalorien aus Health Connect in der Karte Bewegung"
-      ]
-    },
-    {
-      "build": 240,
-      "version": "1.77.135.39",
-      "neu": [
-        "HbA1c nur noch bei den Blutwerten",
-        "Blutwerte: Liste unter dem Verlauf zuklappbar",
-        "Schalter „Trainings“ unter Schnittstellen klarer benannt",
-        "Messwerte auf Wunsch in Health Connect schreiben"
       ]
     }
   ]
