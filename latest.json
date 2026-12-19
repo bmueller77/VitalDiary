@@ -1,11 +1,22 @@
 {
-  "version": "1.98.174.65",
-  "build": 275,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.98.174.65.apk",
-  "sha256": "b659d388570cc4e17e8299bbff1d89b8a4559bdffbf2c3fa52f27b4f5b01bdea",
+  "version": "1.99.176.67",
+  "build": 276,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.99.176.67.apk",
+  "sha256": "25b081323273559def40e0a44ca7654a918498a8dfa46b84c03de18bd14c4ad0",
   "date": "2026-12-19",
-  "commit": "9830d29d8a756bf7646427cb6e2f4c89b5f3b0ff",
+  "commit": "0c94395eba65d409428ed7ed3613d7033ab0255d",
   "history": [
+    {
+      "build": 276,
+      "version": "1.99.176.67",
+      "neu": [
+        "Lebensmittelgruppen: Tipp auf eine Gruppe zeigt, was dazu zählt (1.99.174.65)",
+        "Feedback: Issue 14 wie Issue 7 nachträglich zuordnen (1.99.175.65)",
+        "Ratgeber Gehstützen: Belastung ärztlich, zweite Stütze auf der Treppe (1.99.176.65)",
+        "Glocke: Zahl bei sehr großer Schrift nicht mehr abgeschnitten (1.99.176.66)",
+        "Feedback-Stand: verständliche Meldung bei älterem Vermittler (1.99.176.67)"
+      ]
+    },
     {
       "build": 275,
       "version": "1.98.174.65",
@@ -256,13 +267,6 @@
         "Wertetabellen füllen die ganze Kartenbreite",
         "Körperwerte ohne „Alle Messungen“",
         "Runde Knöpfe nur mit Symbol und überall in Blattgrün"
-      ]
-    },
-    {
-      "build": 246,
-      "version": "1.80.139.40",
-      "neu": [
-        "Gesundheit als Übersichtsliste mit eigener Seite je Wert"
       ]
     }
   ]
