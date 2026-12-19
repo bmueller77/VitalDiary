@@ -1,11 +1,18 @@
 {
-  "version": "1.99.176.67",
-  "build": 276,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.99.176.67.apk",
-  "sha256": "25b081323273559def40e0a44ca7654a918498a8dfa46b84c03de18bd14c4ad0",
+  "version": "1.99.177.67",
+  "build": 277,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.99.177.67.apk",
+  "sha256": "2c80189071964badfbf4d40778c0e68232b4a8dadda35fd5fad0829c76633d6c",
   "date": "2026-12-19",
-  "commit": "0c94395eba65d409428ed7ed3613d7033ab0255d",
+  "commit": "be6856487025807ff6ceffa6bd6230819f96d458",
   "history": [
+    {
+      "build": 277,
+      "version": "1.99.177.67",
+      "neu": [
+        "Ratgeber Gehstützen: Bild zur Treppe mit Handlauf (1.99.177.67)"
+      ]
+    },
     {
       "build": 276,
       "version": "1.99.176.67",
@@ -258,15 +265,6 @@
         "Bearbeiten-Stift im blattgrünen Knopf",
         "Reiter „Aktivitäten“ mit Tageszielen",
         "Hilfe mit allen Sprachbefehlen, FAQ zur Datensicherheit"
-      ]
-    },
-    {
-      "build": 247,
-      "version": "1.80.142.40",
-      "neu": [
-        "Wertetabellen füllen die ganze Kartenbreite",
-        "Körperwerte ohne „Alle Messungen“",
-        "Runde Knöpfe nur mit Symbol und überall in Blattgrün"
       ]
     }
   ]
