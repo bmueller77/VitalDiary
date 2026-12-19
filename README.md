@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.96.172.49 | 272 | [VitalDiary-1.96.172.49.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.96.172.49.apk) | `f86e0d2eb8d2c060b0aa1edb2dd8388e2b85c110cb1cd0d635daed914294b526` |
+| 1.96.173.49 | 273 | [VitalDiary-1.96.173.49.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.96.173.49.apk) | `76158a4d2b26855fa850e527b4717b5ff9d46d3b122c41bc3ba2a03880c61637` |
 
 Stand: 19.12.2026
 
@@ -20,8 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Einrichtung: Darstellung gleich am Anfang, Überblick vor den Zielen
-- Ratgeber Unterarmgehstützen: Dreipunkt- und Vierpunktgang
+- Gehstützen: Gangarten als Draufsicht mit Haltungsbild (1.96.173.49)
 
 ## Installieren
 
@@ -62,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.96.172.49 | 272 | `f86e0d2eb8d2c060b0aa1edb2dd8388e2b85c110cb1cd0d635daed914294b526` |
 | 1.95.171.49 | 271 | `117c93b45000dd01a04383954e59a815453fec9f29344eaecd5f97104e1778f1` |
 | 1.94.171.49 | 270 | `d1ded413d616d2730f94df3bb5099eee0c4e62d509f4b69e0eb97da0ea03fe13` |
 | 1.93.171.49 | 269 | `cf59c72290a2d650d1e6d6f992d64a489d04a22cdab20e0774f3113f97f769b8` |
