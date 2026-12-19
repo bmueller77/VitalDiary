@@ -1,11 +1,19 @@
 {
-  "version": "1.95.171.49",
-  "build": 271,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.95.171.49.apk",
-  "sha256": "117c93b45000dd01a04383954e59a815453fec9f29344eaecd5f97104e1778f1",
+  "version": "1.96.172.49",
+  "build": 272,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.96.172.49.apk",
+  "sha256": "f86e0d2eb8d2c060b0aa1edb2dd8388e2b85c110cb1cd0d635daed914294b526",
   "date": "2026-12-19",
-  "commit": "20c1f407392598ddf5cd593cc3ec07da0e3a7fb5",
+  "commit": "550eef2953e9e0fbce879043717382f3a55f1f93",
   "history": [
+    {
+      "build": 272,
+      "version": "1.96.172.49",
+      "neu": [
+        "Einrichtung: Darstellung gleich am Anfang, Überblick vor den Zielen",
+        "Ratgeber Unterarmgehstützen: Dreipunkt- und Vierpunktgang"
+      ]
+    },
     {
       "build": 271,
       "version": "1.95.171.49",
@@ -239,14 +247,6 @@
       "neu": [
         "Gewicht pro Einheit folgt einer Einheit mit Menge",
         "Dokumente im Vorzeigemodus"
-      ]
-    },
-    {
-      "build": 242,
-      "version": "1.79.136.39",
-      "neu": [
-        "„Gesundheit“ statt „Fortschritt“",
-        "Dokumente unter Gesundheit, mit Titel und Kurzbeschreibung"
       ]
     }
   ]
