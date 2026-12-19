@@ -1,11 +1,18 @@
 {
-  "version": "1.91.157.49",
-  "build": 263,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.91.157.49.apk",
-  "sha256": "b58d2a74188dde9888ccf2ea7bb66b046232d17fa5d969585c6e0f3abdc4d17e",
+  "version": "1.91.158.49",
+  "build": 264,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.91.158.49.apk",
+  "sha256": "b172645928c71072b10c4adc0dcdc1da0bcce5fe070f3164e53b7a73994d68b8",
   "date": "2026-12-19",
-  "commit": "82212cd72afa5e7d91e0fe69fe482259b39ba0ca",
+  "commit": "43b922b490cc56a807ed69798a479af187c97d8f",
   "history": [
+    {
+      "build": 264,
+      "version": "1.91.158.49",
+      "neu": [
+        "Gesundheit: Schaubild der Messstellen in der Karte Körperumfänge"
+      ]
+    },
     {
       "build": 263,
       "version": "1.91.157.49",
@@ -241,13 +248,6 @@
       "neu": [
         "Laborbefunde optional als Anhang im PDF-Bericht",
         "Ein Knopf „Eintragen“ im Fortschritt mit eigenen Reitern"
-      ]
-    },
-    {
-      "build": 233,
-      "version": "1.74.120.39",
-      "neu": [
-        "Laborbefunde als Foto oder PDF bei den Blutwerten"
       ]
     }
   ]
