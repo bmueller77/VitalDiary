@@ -1,11 +1,23 @@
 {
-  "version": "1.93.165.49",
-  "build": 268,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.93.165.49.apk",
-  "sha256": "ab881d0c68a94d9ea764cd17fda6c27e205a1cb0e6c3d9a008b9eac78e7d61d5",
+  "version": "1.93.171.49",
+  "build": 269,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.93.171.49.apk",
+  "sha256": "cf59c72290a2d650d1e6d6f992d64a489d04a22cdab20e0774f3113f97f769b8",
   "date": "2026-12-19",
-  "commit": "5ee925ac54e6a290b2e63b2c707e962298cf6226",
+  "commit": "b6e9fda710901bf14d9a2805ceded2ddb87709f9",
   "history": [
+    {
+      "build": 269,
+      "version": "1.93.171.49",
+      "neu": [
+        "Ratgeber: Stress",
+        "Ratgeber: Ziele und Gewohnheiten",
+        "Ratgeber: Am Arbeitsplatz, neue Gruppe „Arbeit und Reha“",
+        "Ratgeber: Nach der Reha",
+        "Ratgeber Ernährung: Saft als Schorle, Mehrkorn ist nicht Vollkorn",
+        "Ratgeber Sitzen: kurze Pausen und Fußstütze"
+      ]
+    },
     {
       "build": 268,
       "version": "1.93.165.49",
@@ -238,14 +250,6 @@
         "Blutwerte: Liste unter dem Verlauf zuklappbar",
         "Schalter „Trainings“ unter Schnittstellen klarer benannt",
         "Messwerte auf Wunsch in Health Connect schreiben"
-      ]
-    },
-    {
-      "build": 239,
-      "version": "1.76.132.39",
-      "neu": [
-        "Neue Adressen: Download, Updates und Feedback in VitalDiary",
-        "Name wieder VitalDiary: erste Version im neuen Repository"
       ]
     }
   ]
