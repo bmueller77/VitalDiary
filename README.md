@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.99.178.68 | 279 | [VitalDiary-1.99.178.68.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.99.178.68.apk) | `bcbb93d984531e06b33aee51d89ba4fdca7204457f1985696334d29b19840099` |
+| 1.100.178.68 | 280 | [VitalDiary-1.100.178.68.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.100.178.68.apk) | `aa58a18ee233b72a793dbc1eed8ffcbebaff7fc00f1aeb5e9b5d604411e75b37` |
 
 Stand: 19.12.2026
 
@@ -20,7 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Erinnerungen kommen auch im Ruhezustand des Smartphones (1.99.178.68)
+- Im Hintergrund erlauben: Abfrage beim Start und Hinweis unter Erinnerungen (1.100.178.68)
 
 ## Installieren
 
@@ -61,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.99.178.68 | 279 | `bcbb93d984531e06b33aee51d89ba4fdca7204457f1985696334d29b19840099` |
 | 1.99.178.67 | 278 | `0d146349da95161e18e6246ed1cb0cf829c6790e836c82d777ebd425583f154b` |
 | 1.99.177.67 | 277 | `2c80189071964badfbf4d40778c0e68232b4a8dadda35fd5fad0829c76633d6c` |
 | 1.99.176.67 | 276 | `25b081323273559def40e0a44ca7654a918498a8dfa46b84c03de18bd14c4ad0` |

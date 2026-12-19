@@ -1,11 +1,18 @@
 {
-  "version": "1.99.178.68",
-  "build": 279,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.99.178.68.apk",
-  "sha256": "bcbb93d984531e06b33aee51d89ba4fdca7204457f1985696334d29b19840099",
+  "version": "1.100.178.68",
+  "build": 280,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.100.178.68.apk",
+  "sha256": "aa58a18ee233b72a793dbc1eed8ffcbebaff7fc00f1aeb5e9b5d604411e75b37",
   "date": "2026-12-19",
-  "commit": "6b3851f0d01cdf8dc5ee1fe61760fae57825966b",
+  "commit": "5e85d43a512bb634506d7a90cb4e652ee286c5dd",
   "history": [
+    {
+      "build": 280,
+      "version": "1.100.178.68",
+      "neu": [
+        "Im Hintergrund erlauben: Abfrage beim Start und Hinweis unter Erinnerungen (1.100.178.68)"
+      ]
+    },
     {
       "build": 279,
       "version": "1.99.178.68",
@@ -253,14 +260,6 @@
       "version": "1.83.147.41",
       "neu": [
         "Alle Knöpfe in der Form der Auswahl-Chips"
-      ]
-    },
-    {
-      "build": 250,
-      "version": "1.83.146.41",
-      "neu": [
-        "Filterleiste wieder in der bisherigen Chip-Form",
-        "„Schlafdetails“ statt „Schlaf laut Health Connect“"
       ]
     }
   ]
