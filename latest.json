@@ -1,11 +1,19 @@
 {
-  "version": "1.93.162.49",
-  "build": 266,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.93.162.49.apk",
-  "sha256": "7a39b856919e4bec608c4ac8a69de9f0f38c07fffe2219fe2ca36fec0da1572d",
+  "version": "1.93.164.49",
+  "build": 267,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.93.164.49.apk",
+  "sha256": "68bedf1330b3edcf6ec6ec6c38f7ee8e147b4f8cd370ad5b20343869b2bcf8a4",
   "date": "2026-12-19",
-  "commit": "7de2c4478741084133d1330a3fba074dab902bbc",
+  "commit": "5e62e038997031741dc4a963fdc0e821912388a6",
   "history": [
+    {
+      "build": 267,
+      "version": "1.93.164.49",
+      "neu": [
+        "Ratgeber genauer nach erneuter Prüfung der Quellen",
+        "Ratgeber: Bild zum Rollator mit Griffhöhe und Ellenbogenwinkel"
+      ]
+    },
     {
       "build": 266,
       "version": "1.93.162.49",
@@ -238,17 +246,6 @@
       "version": "1.76.129.39",
       "neu": [
         "App heißt jetzt VitalDiary"
-      ]
-    },
-    {
-      "build": 236,
-      "version": "1.76.128.39",
-      "neu": [
-        "Schreibstil: Regeln festgehalten, Smartphone statt Handy",
-        "Schreibstil: Texte im Tagebuch überarbeitet",
-        "Schreibstil: Texte im Fortschritt überarbeitet",
-        "Schreibstil: Texte unter Mehr, bei Geräten und in der Hilfe",
-        "Schreibstil: Hinweise im PDF-Bericht"
       ]
     }
   ]
