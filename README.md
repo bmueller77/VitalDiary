@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.97.173.50 | 274 | [VitalDiary-1.97.173.50.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.97.173.50.apk) | `e7476ffafaee579945404e78a6a8e9590d27e79495a05df07606e039ab734ce3` |
+| 1.98.174.65 | 275 | [VitalDiary-1.98.174.65.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.98.174.65.apk) | `b659d388570cc4e17e8299bbff1d89b8a4559bdffbf2c3fa52f27b4f5b01bdea` |
 
 Stand: 19.12.2026
 
@@ -20,8 +20,23 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Strichcode lesen für Markenprodukte (1.97.173.49)
-- Bilder: kein Name eines KI-Dienstes mehr (1.97.173.50)
+- Feedback: Stand der eigenen Rückmeldungen (1.98.173.50)
+- Spracheingabe: Uhrzeit nicht als Messwert nehmen (1.98.173.51)
+- Spracheingabe: gesprochenes Gewicht überschreibt nichts mehr (1.98.173.52)
+- Wiederherstellen: eingerichteten Sicherungsordner behalten (1.98.173.53)
+- Erinnerung „Sicherung überfällig“ stimmt wieder (1.98.173.54)
+- „PIN vergessen“: vollständiger Weg zur Sicherung (1.98.173.55)
+- Neues Smartphone: Fotoordner nennen, nur angekommene Fotos zählen (1.98.173.56)
+- HbA1c: kein Richtwert bei „Diabetes ärztlich festgestellt“ (1.98.173.57)
+- Blutzucker vom Gerätesymbol: keine ungültigen Messungen (1.98.173.58)
+- Neues Lebensmittel: Rückfrage vor dem Verwerfen (1.98.173.59)
+- Zeitauswahl: „Abbrechen“ immer da, „Uhrzeit löschen“ eigener Knopf (1.98.173.60)
+- Medikamente: „nicht genommen“ nicht mehr durchgestrichen (1.98.173.61)
+- Spracheingabe: Blutzucker in mmol/l richtig umrechnen (1.98.173.62)
+- Ziele: Mittel der letzten 7 Tage statt „Jetzt“ (1.98.173.63)
+- Hilfe: Eintragen auch ohne runden Knopf „+“ beschrieben (1.98.173.64)
+- Bewegung: Quelle zur WHO-Empfehlung und Hinweis nach einer Operation (1.98.173.65)
+- Feedback: Issue 7 für moto g23 und Galaxy Z Fold8 zuordnen (1.98.174.65)
 
 ## Installieren
 
@@ -62,6 +77,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.97.173.50 | 274 | `e7476ffafaee579945404e78a6a8e9590d27e79495a05df07606e039ab734ce3` |
 | 1.96.173.49 | 273 | `76158a4d2b26855fa850e527b4717b5ff9d46d3b122c41bc3ba2a03880c61637` |
 | 1.96.172.49 | 272 | `f86e0d2eb8d2c060b0aa1edb2dd8388e2b85c110cb1cd0d635daed914294b526` |
 | 1.95.171.49 | 271 | `117c93b45000dd01a04383954e59a815453fec9f29344eaecd5f97104e1778f1` |

@@ -1,11 +1,34 @@
 {
-  "version": "1.97.173.50",
-  "build": 274,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.97.173.50.apk",
-  "sha256": "e7476ffafaee579945404e78a6a8e9590d27e79495a05df07606e039ab734ce3",
+  "version": "1.98.174.65",
+  "build": 275,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.98.174.65.apk",
+  "sha256": "b659d388570cc4e17e8299bbff1d89b8a4559bdffbf2c3fa52f27b4f5b01bdea",
   "date": "2026-12-19",
-  "commit": "385f7d1ea205daecde93c01687213b4356bf8787",
+  "commit": "9830d29d8a756bf7646427cb6e2f4c89b5f3b0ff",
   "history": [
+    {
+      "build": 275,
+      "version": "1.98.174.65",
+      "neu": [
+        "Feedback: Stand der eigenen Rückmeldungen (1.98.173.50)",
+        "Spracheingabe: Uhrzeit nicht als Messwert nehmen (1.98.173.51)",
+        "Spracheingabe: gesprochenes Gewicht überschreibt nichts mehr (1.98.173.52)",
+        "Wiederherstellen: eingerichteten Sicherungsordner behalten (1.98.173.53)",
+        "Erinnerung „Sicherung überfällig“ stimmt wieder (1.98.173.54)",
+        "„PIN vergessen“: vollständiger Weg zur Sicherung (1.98.173.55)",
+        "Neues Smartphone: Fotoordner nennen, nur angekommene Fotos zählen (1.98.173.56)",
+        "HbA1c: kein Richtwert bei „Diabetes ärztlich festgestellt“ (1.98.173.57)",
+        "Blutzucker vom Gerätesymbol: keine ungültigen Messungen (1.98.173.58)",
+        "Neues Lebensmittel: Rückfrage vor dem Verwerfen (1.98.173.59)",
+        "Zeitauswahl: „Abbrechen“ immer da, „Uhrzeit löschen“ eigener Knopf (1.98.173.60)",
+        "Medikamente: „nicht genommen“ nicht mehr durchgestrichen (1.98.173.61)",
+        "Spracheingabe: Blutzucker in mmol/l richtig umrechnen (1.98.173.62)",
+        "Ziele: Mittel der letzten 7 Tage statt „Jetzt“ (1.98.173.63)",
+        "Hilfe: Eintragen auch ohne runden Knopf „+“ beschrieben (1.98.173.64)",
+        "Bewegung: Quelle zur WHO-Empfehlung und Hinweis nach einer Operation (1.98.173.65)",
+        "Feedback: Issue 7 für moto g23 und Galaxy Z Fold8 zuordnen (1.98.174.65)"
+      ]
+    },
     {
       "build": 274,
       "version": "1.97.173.50",
@@ -240,13 +263,6 @@
       "version": "1.80.139.40",
       "neu": [
         "Gesundheit als Übersichtsliste mit eigener Seite je Wert"
-      ]
-    },
-    {
-      "build": 245,
-      "version": "1.79.139.40",
-      "neu": [
-        "Jetzt-Leiste im Tagebuch"
       ]
     }
   ]
