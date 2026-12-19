@@ -10,9 +10,9 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.90.152.49 | 262 | [VitalDiary-1.90.152.49.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.90.152.49.apk) | `919133c4cbb2b29ce7a0264d93572fe75a56506fd3cf9b9af8965e094e616a27` |
+| 1.91.157.49 | 263 | [VitalDiary-1.91.157.49.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.91.157.49.apk) | `b58d2a74188dde9888ccf2ea7bb66b046232d17fa5d969585c6e0f3abdc4d17e` |
 
-Stand: 18.12.2026
+Stand: 19.12.2026
 
 **Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
 Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
@@ -20,7 +20,12 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Gesundheit: Übersicht des Befindens
+- Halsumfang: Hinweis zum Ertasten des Kehlkopfs, Quelle als archiviert gekennzeichnet
+- Oberarm und Oberschenkel getrennt nach rechts und links
+- Schaubild der Messstellen: Figur als Bild, letzte Werte unter den Namen
+- Schaubild der Messstellen: Figur in Orange, Maßbänder dicker im Grün des Designs
+- Schaubild der Messstellen: Figur von Björn in Orange, Werte links und rechts, mehr Abstand
+- Neue Messung: Körperumfänge einzeln wählen und nacheinander eintragen
 
 ## Installieren
 
@@ -61,6 +66,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.90.152.49 | 262 | `919133c4cbb2b29ce7a0264d93572fe75a56506fd3cf9b9af8965e094e616a27` |
 | 1.89.152.49 | 261 | `2e8283c4d5a9d28ff0c6d066b0708178122ae531f21eb53649988dda7ea7c050` |
 | 1.87.152.49 | 260 | `85fe6244c1d9fe4146ef1529bef025c1ff0fdbd3ad3807d5fdeb75e4ecb0f2c3` |
 | 1.87.151.48 | 259 | `915f3ac2aa4d26a2bfc59643341be1708dadab427f1166157134c71c912d384a` |

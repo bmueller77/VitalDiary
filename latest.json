@@ -1,11 +1,23 @@
 {
-  "version": "1.90.152.49",
-  "build": 262,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.90.152.49.apk",
-  "sha256": "919133c4cbb2b29ce7a0264d93572fe75a56506fd3cf9b9af8965e094e616a27",
-  "date": "2026-12-18",
-  "commit": "565e869bb5b83b273bbb674d733f821ec1ef0bc2",
+  "version": "1.91.157.49",
+  "build": 263,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.91.157.49.apk",
+  "sha256": "b58d2a74188dde9888ccf2ea7bb66b046232d17fa5d969585c6e0f3abdc4d17e",
+  "date": "2026-12-19",
+  "commit": "82212cd72afa5e7d91e0fe69fe482259b39ba0ca",
   "history": [
+    {
+      "build": 263,
+      "version": "1.91.157.49",
+      "neu": [
+        "Halsumfang: Hinweis zum Ertasten des Kehlkopfs, Quelle als archiviert gekennzeichnet",
+        "Oberarm und Oberschenkel getrennt nach rechts und links",
+        "Schaubild der Messstellen: Figur als Bild, letzte Werte unter den Namen",
+        "Schaubild der Messstellen: Figur in Orange, Maßbänder dicker im Grün des Designs",
+        "Schaubild der Messstellen: Figur von Björn in Orange, Werte links und rechts, mehr Abstand",
+        "Neue Messung: Körperumfänge einzeln wählen und nacheinander eintragen"
+      ]
+    },
     {
       "build": 262,
       "version": "1.90.152.49",
@@ -236,13 +248,6 @@
       "version": "1.74.120.39",
       "neu": [
         "Laborbefunde als Foto oder PDF bei den Blutwerten"
-      ]
-    },
-    {
-      "build": 232,
-      "version": "1.73.120.39",
-      "neu": [
-        "Blutwerte als Verlauf und im PDF-Bericht"
       ]
     }
   ]
