@@ -1,11 +1,21 @@
 {
-  "version": "1.91.158.49",
-  "build": 264,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.91.158.49.apk",
-  "sha256": "b172645928c71072b10c4adc0dcdc1da0bcce5fe070f3164e53b7a73994d68b8",
+  "version": "1.92.161.49",
+  "build": 265,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.92.161.49.apk",
+  "sha256": "041c204eb58d16a5c0e5ca80edc37d9e705d39e4fec7976b4e2fafc87f640dd0",
   "date": "2026-12-19",
-  "commit": "43b922b490cc56a807ed69798a479af187c97d8f",
+  "commit": "cd2204ce5dcf5c9f765161895f09b21722f6f3c1",
   "history": [
+    {
+      "build": 265,
+      "version": "1.92.161.49",
+      "neu": [
+        "Körperumfänge in der Reihenfolge des Schaubilds",
+        "Arm und Bein: links steht links, wie im Schaubild",
+        "Neue Messung von der Seite eines Werts: nur dieser Wert gewählt",
+        "Körperumfänge: Wade rechts und links"
+      ]
+    },
     {
       "build": 264,
       "version": "1.91.158.49",
@@ -240,14 +250,6 @@
         "Menge auch in ml oder g eintragen",
         "Hilfe und häufige Fragen unter Mehr",
         "Werte ausblenden: Erklärung im Wortlaut von Björn"
-      ]
-    },
-    {
-      "build": 234,
-      "version": "1.75.121.39",
-      "neu": [
-        "Laborbefunde optional als Anhang im PDF-Bericht",
-        "Ein Knopf „Eintragen“ im Fortschritt mit eigenen Reitern"
       ]
     }
   ]
