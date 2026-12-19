@@ -1,11 +1,18 @@
 {
-  "version": "1.94.171.49",
-  "build": 270,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.94.171.49.apk",
-  "sha256": "d1ded413d616d2730f94df3bb5099eee0c4e62d509f4b69e0eb97da0ea03fe13",
+  "version": "1.95.171.49",
+  "build": 271,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.95.171.49.apk",
+  "sha256": "117c93b45000dd01a04383954e59a815453fec9f29344eaecd5f97104e1778f1",
   "date": "2026-12-19",
-  "commit": "c23fd40b535e8af4d43a23a41409973d4388964d",
+  "commit": "20c1f407392598ddf5cd593cc3ec07da0e3a7fb5",
   "history": [
+    {
+      "build": 271,
+      "version": "1.95.171.49",
+      "neu": [
+        "Reste abziehen: übrig Gebliebenes nachwiegen"
+      ]
+    },
     {
       "build": 270,
       "version": "1.94.171.49",
@@ -240,13 +247,6 @@
       "neu": [
         "„Gesundheit“ statt „Fortschritt“",
         "Dokumente unter Gesundheit, mit Titel und Kurzbeschreibung"
-      ]
-    },
-    {
-      "build": 241,
-      "version": "1.78.135.39",
-      "neu": [
-        "Aktivitätskalorien aus Health Connect in der Karte Bewegung"
       ]
     }
   ]
