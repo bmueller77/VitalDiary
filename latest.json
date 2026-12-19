@@ -1,11 +1,19 @@
 {
-  "version": "1.92.161.49",
-  "build": 265,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.92.161.49.apk",
-  "sha256": "041c204eb58d16a5c0e5ca80edc37d9e705d39e4fec7976b4e2fafc87f640dd0",
+  "version": "1.93.162.49",
+  "build": 266,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.93.162.49.apk",
+  "sha256": "7a39b856919e4bec608c4ac8a69de9f0f38c07fffe2219fe2ca36fec0da1572d",
   "date": "2026-12-19",
-  "commit": "cd2204ce5dcf5c9f765161895f09b21722f6f3c1",
+  "commit": "7de2c4478741084133d1330a3fba074dab902bbc",
   "history": [
+    {
+      "build": 266,
+      "version": "1.93.162.49",
+      "neu": [
+        "Mehr: Ratgeber für Alltag und Gehhilfen",
+        "Hinweis: Alle Bilder der App mit KI erstellt"
+      ]
+    },
     {
       "build": 265,
       "version": "1.92.161.49",
@@ -241,15 +249,6 @@
         "Schreibstil: Texte im Fortschritt überarbeitet",
         "Schreibstil: Texte unter Mehr, bei Geräten und in der Hilfe",
         "Schreibstil: Hinweise im PDF-Bericht"
-      ]
-    },
-    {
-      "build": 235,
-      "version": "1.76.123.39",
-      "neu": [
-        "Menge auch in ml oder g eintragen",
-        "Hilfe und häufige Fragen unter Mehr",
-        "Werte ausblenden: Erklärung im Wortlaut von Björn"
       ]
     }
   ]
