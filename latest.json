@@ -1,11 +1,19 @@
 {
-  "version": "1.96.173.49",
-  "build": 273,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.96.173.49.apk",
-  "sha256": "76158a4d2b26855fa850e527b4717b5ff9d46d3b122c41bc3ba2a03880c61637",
+  "version": "1.97.173.50",
+  "build": 274,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.97.173.50.apk",
+  "sha256": "e7476ffafaee579945404e78a6a8e9590d27e79495a05df07606e039ab734ce3",
   "date": "2026-12-19",
-  "commit": "7c006af3092ff6bd9b4e998474bb57c91bc9a404",
+  "commit": "385f7d1ea205daecde93c01687213b4356bf8787",
   "history": [
+    {
+      "build": 274,
+      "version": "1.97.173.50",
+      "neu": [
+        "Strichcode lesen für Markenprodukte (1.97.173.49)",
+        "Bilder: kein Name eines KI-Dienstes mehr (1.97.173.50)"
+      ]
+    },
     {
       "build": 273,
       "version": "1.96.173.49",
@@ -239,13 +247,6 @@
       "version": "1.79.139.40",
       "neu": [
         "Jetzt-Leiste im Tagebuch"
-      ]
-    },
-    {
-      "build": 244,
-      "version": "1.79.138.40",
-      "neu": [
-        "Wertetabellen unter allen Verläufen, Sprungleiste unter Gesundheit"
       ]
     }
   ]
