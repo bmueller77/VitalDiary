@@ -1,11 +1,18 @@
 {
-  "version": "1.99.177.67",
-  "build": 277,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.99.177.67.apk",
-  "sha256": "2c80189071964badfbf4d40778c0e68232b4a8dadda35fd5fad0829c76633d6c",
+  "version": "1.99.178.67",
+  "build": 278,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.99.178.67.apk",
+  "sha256": "0d146349da95161e18e6246ed1cb0cf829c6790e836c82d777ebd425583f154b",
   "date": "2026-12-19",
-  "commit": "be6856487025807ff6ceffa6bd6230819f96d458",
+  "commit": "6f43deb74e5f70575489f75b219f387dfd34e67a",
   "history": [
+    {
+      "build": 278,
+      "version": "1.99.178.67",
+      "neu": [
+        "Lebensmittelgruppen: Liste mit Kästchen, Empfehlung und größtem Beitrag zuerst (1.99.178.67)"
+      ]
+    },
     {
       "build": 277,
       "version": "1.99.177.67",
@@ -254,17 +261,6 @@
       "version": "1.83.145.40",
       "neu": [
         "Muskelmasse aus Health Connect"
-      ]
-    },
-    {
-      "build": 248,
-      "version": "1.82.145.40",
-      "neu": [
-        "Reiter „Schlaf“ unter Gesundheit",
-        "Filterleiste im Tagebuch wie die Reiter unter Gesundheit",
-        "Bearbeiten-Stift im blattgrünen Knopf",
-        "Reiter „Aktivitäten“ mit Tageszielen",
-        "Hilfe mit allen Sprachbefehlen, FAQ zur Datensicherheit"
       ]
     }
   ]
