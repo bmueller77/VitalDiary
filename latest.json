@@ -1,11 +1,18 @@
 {
-  "version": "1.93.164.49",
-  "build": 267,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.93.164.49.apk",
-  "sha256": "68bedf1330b3edcf6ec6ec6c38f7ee8e147b4f8cd370ad5b20343869b2bcf8a4",
+  "version": "1.93.165.49",
+  "build": 268,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.93.165.49.apk",
+  "sha256": "ab881d0c68a94d9ea764cd17fda6c27e205a1cb0e6c3d9a008b9eac78e7d61d5",
   "date": "2026-12-19",
-  "commit": "5e62e038997031741dc4a963fdc0e821912388a6",
+  "commit": "5ee925ac54e6a290b2e63b2c707e962298cf6226",
   "history": [
+    {
+      "build": 268,
+      "version": "1.93.165.49",
+      "neu": [
+        "Mehr: Zusammenarbeit mit Fachleuten in den App-Infos nennen"
+      ]
+    },
     {
       "build": 267,
       "version": "1.93.164.49",
@@ -239,13 +246,6 @@
       "neu": [
         "Neue Adressen: Download, Updates und Feedback in VitalDiary",
         "Name wieder VitalDiary: erste Version im neuen Repository"
-      ]
-    },
-    {
-      "build": 237,
-      "version": "1.76.129.39",
-      "neu": [
-        "App heißt jetzt VitalDiary"
       ]
     }
   ]
