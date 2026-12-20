@@ -1,11 +1,18 @@
 {
-  "version": "1.102.180.69",
-  "build": 284,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.102.180.69.apk",
-  "sha256": "2dd63d1772c0764feac02987e60de38b5d9319a5023fdc7352af03a3347fc63f",
+  "version": "1.102.181.69",
+  "build": 285,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.102.181.69.apk",
+  "sha256": "92ac1fcadb38661ac1860944b97633aa2642920a14d7f92bf07e03c419f1b207",
   "date": "2026-12-20",
-  "commit": "a99baada46ce5b75ecc0f45dab8f5c2c3af040fb",
+  "commit": "aa92edf18f34dac551442734318724d35ce5ac19",
   "history": [
+    {
+      "build": 285,
+      "version": "1.102.181.69",
+      "neu": [
+        "Ratgeber Heben und Tragen: Bildfolge als Raster 2 × 2 (1.102.181.69)"
+      ]
+    },
     {
       "build": 284,
       "version": "1.102.180.69",
@@ -254,13 +261,6 @@
         "Tagesplan und Heft: Medikament auch als „nicht genommen“ markieren",
         "Medikamente in Tagesplan und Heft per Wischen abhaken",
         "Viszeralfett als Körperwert unter Gesundheit"
-      ]
-    },
-    {
-      "build": 253,
-      "version": "1.84.149.42",
-      "neu": [
-        "Absturz beim Antippen eines Körperumfangs behoben"
       ]
     }
   ]
