@@ -1,11 +1,25 @@
 {
-  "version": "1.102.182.69",
-  "build": 286,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.102.182.69.apk",
-  "sha256": "2cef52be4a02084278aae5aad80e1872e73650693856ce77405dc5eafdd0bdbd",
+  "version": "1.106.184.71",
+  "build": 287,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.106.184.71.apk",
+  "sha256": "0548e7e0083ff4a5dcac52d434078007caeebfa89abd84c2a2ade3b5409bfef7",
   "date": "2026-12-20",
-  "commit": "d54bb878e20acc129a9a85e1f9e0f3a9c5e4e806",
+  "commit": "471326e68825c91ec5d05a315f0eb96753755544",
   "history": [
+    {
+      "build": 287,
+      "version": "1.106.184.71",
+      "neu": [
+        "Download-Version: Einladung zur Testphase bei Google Play (1.103.182.69)",
+        "Einladung zur Testphase ruht, bis Google Play freigibt (1.103.182.70)",
+        "Medikamente mit Einnahmeschema wie auf dem Medikationsplan (1.104.182.70)",
+        "Medikamente heute: eintragen statt abhaken, Knopf mit Tablette (1.105.182.70)",
+        "Erinnerung an Medikamente je Tageszeit mit Knopf „Eintragen“ (1.105.183.70)",
+        "Kalender und PDF: „nicht eingetragen“ und Höchstmenge (1.105.184.70)",
+        "Alte „nicht nötig“ bei Bedarf nicht als „nicht genommen“ zählen (1.105.184.71)",
+        "Dokumente nach Kategorien (1.106.184.71)"
+      ]
+    },
     {
       "build": 286,
       "version": "1.102.182.69",
@@ -252,13 +266,6 @@
         "Einrichtung: ungültige Körpergröße und ungültiges Gewicht werden angezeigt",
         "Messwerte: Grund und mögliche Werte nennen, wenn Speichern nicht geht",
         "Löschen von Körperwerten, Blutwerten und Empfängern nur mit Rückfrage"
-      ]
-    },
-    {
-      "build": 255,
-      "version": "1.86.150.43",
-      "neu": [
-        "Feedback direkt aus der App senden, ohne Browser und ohne Konto"
       ]
     }
   ]
