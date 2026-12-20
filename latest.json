@@ -1,11 +1,18 @@
 {
-  "version": "1.102.181.69",
-  "build": 285,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.102.181.69.apk",
-  "sha256": "92ac1fcadb38661ac1860944b97633aa2642920a14d7f92bf07e03c419f1b207",
+  "version": "1.102.182.69",
+  "build": 286,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.102.182.69.apk",
+  "sha256": "2cef52be4a02084278aae5aad80e1872e73650693856ce77405dc5eafdd0bdbd",
   "date": "2026-12-20",
-  "commit": "aa92edf18f34dac551442734318724d35ce5ac19",
+  "commit": "d54bb878e20acc129a9a85e1f9e0f3a9c5e4e806",
   "history": [
+    {
+      "build": 286,
+      "version": "1.102.182.69",
+      "neu": [
+        "Demodaten: drei Medikamente, Erkältung, Orte, Empfänger (1.102.182.69)"
+      ]
+    },
     {
       "build": 285,
       "version": "1.102.181.69",
@@ -252,15 +259,6 @@
       "version": "1.86.150.43",
       "neu": [
         "Feedback direkt aus der App senden, ohne Browser und ohne Konto"
-      ]
-    },
-    {
-      "build": 254,
-      "version": "1.85.150.43",
-      "neu": [
-        "Tagesplan und Heft: Medikament auch als „nicht genommen“ markieren",
-        "Medikamente in Tagesplan und Heft per Wischen abhaken",
-        "Viszeralfett als Körperwert unter Gesundheit"
       ]
     }
   ]
