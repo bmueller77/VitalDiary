@@ -1,11 +1,19 @@
 {
-  "version": "1.102.178.69",
-  "build": 282,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.102.178.69.apk",
-  "sha256": "7582250fd77e29d020a6f1fe6bed52c2d9d51fab96d493e8181928003bd70677",
+  "version": "1.102.180.69",
+  "build": 284,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.102.180.69.apk",
+  "sha256": "2dd63d1772c0764feac02987e60de38b5d9319a5023fdc7352af03a3347fc63f",
   "date": "2026-12-20",
-  "commit": "cef5244138659420c35417d4b76c94b76d06143c",
+  "commit": "a99baada46ce5b75ecc0f45dab8f5c2c3af040fb",
   "history": [
+    {
+      "build": 284,
+      "version": "1.102.180.69",
+      "neu": [
+        "Ratgeber: Texte lassen sich markieren und kopieren (1.102.179.69)",
+        "Ratgeber Liegen und Aufstehen: zwei Arten mit allen Schritten (1.102.180.69)"
+      ]
+    },
     {
       "build": 282,
       "version": "1.102.178.69",
@@ -253,15 +261,6 @@
       "version": "1.84.149.42",
       "neu": [
         "Absturz beim Antippen eines Körperumfangs behoben"
-      ]
-    },
-    {
-      "build": 252,
-      "version": "1.84.149.41",
-      "neu": [
-        "Tagebuch: Ansichten „Tagesplan“ und „Heft“ unter Mehr › Darstellung wählbar",
-        "Einrichtung: Ansicht des Tagebuchs mit Beispielbildern auswählen",
-        "Einrichtung fragt das ganze Profil ab, mit Körpergröße und Geburtsjahr"
       ]
     }
   ]
