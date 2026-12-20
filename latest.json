@@ -1,11 +1,22 @@
 {
-  "version": "1.106.184.71",
-  "build": 287,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.106.184.71.apk",
-  "sha256": "0548e7e0083ff4a5dcac52d434078007caeebfa89abd84c2a2ade3b5409bfef7",
+  "version": "1.108.186.72",
+  "build": 288,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.108.186.72.apk",
+  "sha256": "92e9b6befd1858f2351b60ad851402399eddffd1f99f819028282eccf3b6d8f5",
   "date": "2026-12-20",
-  "commit": "471326e68825c91ec5d05a315f0eb96753755544",
+  "commit": "8807caeab4bf12a677f5e6938ab075a7ad76c090",
   "history": [
+    {
+      "build": 288,
+      "version": "1.108.186.72",
+      "neu": [
+        "Wiederherstellungsschlüssel mit den letzten vier Zeichen bestätigen (1.107.184.71)",
+        "Wiederherstellungsschlüssel im Passwortmanager speichern und holen (1.108.184.71)",
+        "Wiederherstellen: Dokumente beim Zählen fehlender Dateien mitrechnen (1.108.184.72)",
+        "Schlafkarte im Tagebuch kompakt: Dauer und Uhrzeiten in einer Zeile (1.108.185.72)",
+        "Salatbar der Reha-Klinik in den Ergänzungen (1.108.186.72)"
+      ]
+    },
     {
       "build": 287,
       "version": "1.106.184.71",
@@ -256,16 +267,6 @@
       "version": "1.86.150.48",
       "neu": [
         "Blutzucker: Warnungen des Messgeräts übernehmen, ungültige Messungen nur auf Wunsch"
-      ]
-    },
-    {
-      "build": 256,
-      "version": "1.86.150.47",
-      "neu": [
-        "Foto löschen nur mit Rückfrage, „Verwerfen“ bringt es zurück",
-        "Einrichtung: ungültige Körpergröße und ungültiges Gewicht werden angezeigt",
-        "Messwerte: Grund und mögliche Werte nennen, wenn Speichern nicht geht",
-        "Löschen von Körperwerten, Blutwerten und Empfängern nur mit Rückfrage"
       ]
     }
   ]

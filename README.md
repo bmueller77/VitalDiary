@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.106.184.71 | 287 | [VitalDiary-1.106.184.71.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.106.184.71.apk) | `0548e7e0083ff4a5dcac52d434078007caeebfa89abd84c2a2ade3b5409bfef7` |
+| 1.108.186.72 | 288 | [VitalDiary-1.108.186.72.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.108.186.72.apk) | `92e9b6befd1858f2351b60ad851402399eddffd1f99f819028282eccf3b6d8f5` |
 
 Stand: 20.12.2026
 
@@ -20,14 +20,11 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Download-Version: Einladung zur Testphase bei Google Play (1.103.182.69)
-- Einladung zur Testphase ruht, bis Google Play freigibt (1.103.182.70)
-- Medikamente mit Einnahmeschema wie auf dem Medikationsplan (1.104.182.70)
-- Medikamente heute: eintragen statt abhaken, Knopf mit Tablette (1.105.182.70)
-- Erinnerung an Medikamente je Tageszeit mit Knopf „Eintragen“ (1.105.183.70)
-- Kalender und PDF: „nicht eingetragen“ und Höchstmenge (1.105.184.70)
-- Alte „nicht nötig“ bei Bedarf nicht als „nicht genommen“ zählen (1.105.184.71)
-- Dokumente nach Kategorien (1.106.184.71)
+- Wiederherstellungsschlüssel mit den letzten vier Zeichen bestätigen (1.107.184.71)
+- Wiederherstellungsschlüssel im Passwortmanager speichern und holen (1.108.184.71)
+- Wiederherstellen: Dokumente beim Zählen fehlender Dateien mitrechnen (1.108.184.72)
+- Schlafkarte im Tagebuch kompakt: Dauer und Uhrzeiten in einer Zeile (1.108.185.72)
+- Salatbar der Reha-Klinik in den Ergänzungen (1.108.186.72)
 
 ## Installieren
 
@@ -68,6 +65,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.106.184.71 | 287 | `0548e7e0083ff4a5dcac52d434078007caeebfa89abd84c2a2ade3b5409bfef7` |
 | 1.102.182.69 | 286 | `2cef52be4a02084278aae5aad80e1872e73650693856ce77405dc5eafdd0bdbd` |
 | 1.102.181.69 | 285 | `92ac1fcadb38661ac1860944b97633aa2642920a14d7f92bf07e03c419f1b207` |
 | 1.102.180.69 | 284 | `2dd63d1772c0764feac02987e60de38b5d9319a5023fdc7352af03a3347fc63f` |
