@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung für VitalDiary</title>
+<style>
+:root { --text: #1f2a24; --bg: #ffffff; --accent: #2e6b4f; --muted: #4a5a51; }
+@media (prefers-color-scheme: dark) {
+  :root { --text: #e4ece7; --bg: #121815; --accent: #8fd1ad; --muted: #b5c4bb; }
+}
+html { background: var(--bg); }
+body { margin: 0 auto; max-width: 46rem; padding: 1.5rem 1rem 3rem; color: var(--text); background: var(--bg);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1 { color: var(--accent); font-size: 1.7rem; line-height: 1.25; margin: 0.5rem 0 1rem; }
+h2 { color: var(--accent); font-size: 1.2rem; margin: 2rem 0 0.5rem; }
+ul { padding-left: 1.3rem; }
+li { margin: 0.35rem 0; }
+a { color: var(--accent); }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<h1>Datenschutzerklärung für VitalDiary</h1>
+<p>Stand: 20. Dezember 2026</p>
+<p>VitalDiary ist ein Tagebuch für Ernährung und Gesundheit. Die App ist so gebaut, dass die Einträge das Smartphone nicht verlassen. Diese Erklärung beschreibt, welche Daten die App verarbeitet, wo sie liegen und in welchen Fällen doch etwas das Gerät verlässt.</p>
+<h2>1. Verantwortlich</h2>
+<p>Björn Müller<br>
+Im Schlüssel 11<br>
+67806 Rockenhausen<br>
+Deutschland<br>
+E-Mail: <a href="mailto:vitaldiary@pm.me">vitaldiary@pm.me</a></p>
+<h2>2. Kurz gesagt</h2>
+<ul>
+<li>Alle Einträge liegen verschlüsselt auf dem Smartphone. Der Entwickler hat keinen Zugriff darauf.</li>
+<li>Es gibt kein Konto, keine Cloud der App, keine Werbung und keine Analyse- oder Tracking-Dienste.</li>
+<li>Ins Internet geht die App nur, wenn eine Rückmeldung an die Entwicklung abgeschickt oder deren Stand abgefragt wird (Abschnitt 5).</li>
+<li>Tagebuchdaten werden nie über das Internet gesendet.</li>
+</ul>
+<h2>3. Daten auf dem Smartphone</h2>
+<p>Die App speichert, was in ihr eingetragen wird. Dazu gehören je nach Nutzung:</p>
+<ul>
+<li>Einträge zu Essen und Trinken, Mengen, Mahlzeiten, Orten und Notizen</li>
+<li>Aktivitäten, Schlaf, Befinden, auf Wunsch Verdauung, Sättigung und Urinfarbe</li>
+<li>Körperwerte wie Gewicht, Körperfett, Muskelmasse und Körperumfänge</li>
+<li>Messwerte wie Blutdruck, Blutzucker, Puls und Temperatur, Blutwerte wie HbA1c</li>
+<li>Medikamentenplan und Einnahmen</li>
+<li>Fotos von Mahlzeiten sowie abgelegte Dokumente wie Befunde und Berichte (Foto oder PDF)</li>
+<li>Profilangaben wie Körpergröße, Geburtsjahr, Geschlecht und eigene Ziele</li>
+<li>Empfänger für Berichte, also Name, E-Mail-Adresse und auf Wunsch ein vereinbartes PDF-Passwort</li>
+<li>Einstellungen der App, etwa Erinnerungszeiten und Darstellung</li>
+</ul>
+<p>Die Einträge liegen in einer verschlüsselten Datenbank (SQLCipher). Fotos und Dokumente liegen als verschlüsselte Dateien im Speicherbereich der App. Der Schlüssel dazu liegt nie im Klartext auf dem Gerät. Er ist mit der PIN und dem geschützten Schlüsselspeicher von Android verschlüsselt, auf Wunsch zusätzlich mit einem Schlüssel, den nur der Fingerabdruck oder, je nach Smartphone, die Gesichtserkennung freigibt. Die biometrische Prüfung übernimmt Android. Die App erhält dabei keine biometrischen Daten.</p>
+<p>Nicht geheime Einstellungen wie Erinnerungszeiten oder die Darstellung liegen unverschlüsselt in den Einstellungen der App auf dem Gerät.</p>
+<p>Die Daten bleiben gespeichert, bis sie in der App gelöscht werden oder die App deinstalliert wird. Mit der Deinstallation entfernt Android alle Daten der App vom Gerät.</p>
+<p>Da diese Daten das Gerät nicht verlassen, verarbeitet der Entwickler sie nicht.</p>
+<h2>4. Berechtigungen und wofür sie dienen</h2>
+<ul>
+<li><strong>Kamera:</strong> Fotos von Mahlzeiten und Dokumenten sowie das Lesen von Strichcodes. Der Strichcode wird auf dem Gerät erkannt und nicht übertragen.</li>
+<li><strong>Bluetooth:</strong> Verbindung mit unterstützten Geräten wie Küchenwaage, Maßband und Blutzuckermessgerät. Die Werte gehen direkt vom Gerät in die App. Auf Android 11 und älter verlangt Android für die Bluetooth-Suche die Standortberechtigung. Die App nutzt den Standort nicht.</li>
+<li><strong>Benachrichtigungen:</strong> Erinnerungen, etwa an Trinken, Messen oder Medikamente, und Hinweise zur Sicherung. Sie entstehen auf dem Gerät.</li>
+<li><strong>Start nach dem Einschalten und Ausnahme von der Akku-Optimierung:</strong> Damit Erinnerungen auch bei geschlossener App pünktlich kommen. Dabei werden keine Daten übertragen.</li>
+<li><strong>Biometrie:</strong> Entsperren der App, siehe Abschnitt 3.</li>
+<li><strong>Health Connect:</strong> siehe Abschnitt 6.</li>
+<li><strong>Internet:</strong> nur für Rückmeldungen, siehe Abschnitt 5.</li>
+</ul>
+<p>Die Spracheingabe nutzt den Spracherkennungsdienst des Systems, etwa von Google. Die App erhält nur den erkannten Text. Ob die Sprache dabei auf dem Gerät oder beim Anbieter des Dienstes verarbeitet wird, hängt von dessen Einstellungen ab. Dafür gilt die Datenschutzerklärung dieses Anbieters.</p>
+<h2>5. Rückmeldungen an die Entwicklung</h2>
+<p>Unter Mehr › Feedback geben lässt sich eine Rückmeldung schicken, etwa ein Fehler, ein Wunsch oder eine Frage.</p>
+<ul>
+<li><strong>Was gesendet wird:</strong> die gewählte Art der Rückmeldung, die Zusammenfassung und der Text aus dem Formular. Ist „Technische Angaben anhängen“ gewählt, kommen App-Version, Android-Version sowie Hersteller und Modell des Smartphones dazu. Tagebuchdaten, Name oder E-Mail-Adresse werden nicht gesendet. Bitte keine Gesundheitsdaten oder andere persönliche Angaben in das Formular schreiben.</li>
+<li><strong>Wann:</strong> nur beim Tipp auf „Absenden“.</li>
+<li><strong>Wohin:</strong> an einen Vermittlungsdienst bei Cloudflare, Inc. (Cloudflare Workers). Er legt daraus einen Eintrag (Issue) in einem nicht öffentlichen Projekt bei GitHub, Inc. an. Dort liest der Entwickler die Rückmeldung. Wie bei jeder Verbindung im Internet sieht Cloudflare dabei die IP-Adresse des Smartphones. Der Vermittlungsdienst nutzt sie kurz im Arbeitsspeicher, um zu viele Anfragen in kurzer Zeit abzuwehren, und speichert sie nicht.</li>
+<li><strong>Stand abrufen:</strong> Die App merkt sich Nummer und Prüfschlüssel der eigenen Rückmeldungen. Mit „Stand abrufen“ fragt sie beim Vermittlungsdienst ab, ob die Rückmeldung bearbeitet wurde, und lädt die Antwort der Entwicklung. Dabei gehen nur Nummer und Prüfschlüssel hinaus.</li>
+<li><strong>Rechtsgrundlage:</strong> Einwilligung durch das Absenden (Art. 6 Abs. 1 lit. a DSGVO). Sie lässt sich jederzeit widerrufen, eine kurze Nachricht an die oben genannte Adresse genügt.</li>
+<li><strong>Speicherdauer:</strong> Rückmeldungen bleiben gespeichert, solange sie für die Weiterentwicklung gebraucht werden, und werden auf Wunsch gelöscht.</li>
+<li><strong>Übermittlung in die USA:</strong> Cloudflare und GitHub haben ihren Sitz in den USA. Beide sind nach dem EU-US Data Privacy Framework zertifiziert, das nach dem Beschluss der EU-Kommission ein angemessenes Schutzniveau sichert.</li>
+</ul>
+<h2>6. Health Connect</h2>
+<p>Auf Wunsch liest die App Daten aus Health Connect, der Gesundheitsplattform von Android. Jede Art wird nur gelesen, wenn sie unter Mehr › Schnittstellen eingeschaltet und in Health Connect freigegeben ist.</p>
+<ul>
+<li><strong>Gelesen werden können:</strong> Schritte, Trainings, aktiv verbrauchte Kalorien, Schlaf, Herzfrequenz und Ruhepuls, Blutdruck, Blutzucker, Körpertemperatur, Gewicht, Körperfett, magere Körpermasse und Knochenmasse.</li>
+<li><strong>Geschrieben werden können:</strong> eigene Messwerte zu Blutzucker, Blutdruck und Körpertemperatur. Das ist je Art einzeln einschaltbar und anfangs aus.</li>
+<li><strong>Zweck:</strong> Anzeige im Tagebuch und unter Gesundheit, Übernahme in die eigenen Einträge und Verläufe.</li>
+<li>Daten aus Health Connect verlassen das Gerät nicht. Sie werden nicht an Dritte weitergegeben, nicht für Werbung genutzt und nicht verkauft.</li>
+</ul>
+<p>Die Nutzung der aus Health Connect erhaltenen Daten erfolgt gemäß der Richtlinie zu Health-Connect-Berechtigungen, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+<p><em>The use of information received from Health Connect will adhere to the Health Connect Permissions policy, including the Limited Use requirements.</em></p>
+<p>Die Freigaben lassen sich jederzeit in Health Connect oder in den Einstellungen von Android zurücknehmen.</p>
+<h2>7. Sicherungen</h2>
+<p>Sicherungen schreibt die App als verschlüsselte Datei in einen selbst gewählten Ordner. Geöffnet werden kann sie nur mit dem Wiederherstellungsschlüssel, den nur die Person kennt, die die App nutzt. Liegt der gewählte Ordner in einem Cloud-Speicher, lädt die Cloud-App die verschlüsselte Datei hoch. Dafür gilt die Datenschutzerklärung dieses Anbieters. Ohne den Wiederherstellungsschlüssel kann er den Inhalt nicht lesen.</p>
+<h2>8. Berichte als PDF</h2>
+<p>Berichte entstehen auf dem Smartphone. Auf Wunsch sind sie mit einem Passwort verschlüsselt. Zum Versenden übergibt die App einen fertigen Entwurf an die E-Mail-App oder eine andere gewählte App auf dem Smartphone. Den Versand übernimmt diese App, dafür gelten deren Bedingungen und die des E-Mail-Anbieters. Der Entwickler erhält keine Berichte. Unverschlüsselte Zwischendateien entfernt die App beim nächsten Start.</p>
+<h2>9. Markenprodukte</h2>
+<p>Die Liste der Markenprodukte (Daten aus Open Food Facts, Open Database License) ist in der App enthalten. Eine aktuellere Liste lässt sich auf Wunsch im Browser herunterladen und in die App importieren. Dabei gilt die Datenschutzerklärung der Seite, von der heruntergeladen wird. Die App selbst ruft dafür nichts aus dem Internet ab.</p>
+<h2>10. Google Play</h2>
+<p>Die App wird über Google Play verteilt. Dabei verarbeitet Google Daten nach der eigenen Datenschutzerklärung. Haben Nutzerinnen und Nutzer in Android der Weitergabe von Nutzungs- und Diagnosedaten zugestimmt, stellt Google dem Entwickler zusammengefasste Statistiken und Absturzberichte bereit. Sie enthalten keine Einträge aus dem Tagebuch.</p>
+<p>Die Version aus dem Download-Repository fragt zusätzlich, wenn das unter Mehr › Updates eingeschaltet ist, einmal am Tag bei GitHub nach einer neuen Version. Dabei wird nur eine Datei mit der Versionsnummer abgerufen.</p>
+<h2>11. Keine Werbung, keine Weitergabe</h2>
+<p>Die App zeigt keine Werbung, erstellt keine Profile und gibt keine Daten an Dritte weiter. Daten werden nicht verkauft.</p>
+<h2>12. Kinder</h2>
+<p>Die App richtet sich nicht an Kinder unter 16 Jahren.</p>
+<h2>13. Rechte</h2>
+<p>Nach der DSGVO besteht das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, eine Einwilligung zu widerrufen. Für Daten auf dem Smartphone lässt sich das direkt in der App erledigen, denn nur dort liegen sie. Für Rückmeldungen genügt eine Nachricht an die oben genannte Adresse.</p>
+<p>Außerdem besteht das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, etwa bei der des eigenen Bundeslands.</p>
+<h2>14. Änderungen</h2>
+<p>Ändert sich die App so, dass andere Daten verarbeitet werden, wird diese Erklärung angepasst. Es gilt die jeweils aktuelle Fassung unter dieser Adresse.</p>
+</body>
+</html>
