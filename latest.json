@@ -1,11 +1,20 @@
 {
-  "version": "1.100.178.68",
-  "build": 280,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.100.178.68.apk",
-  "sha256": "aa58a18ee233b72a793dbc1eed8ffcbebaff7fc00f1aeb5e9b5d604411e75b37",
-  "date": "2026-12-19",
-  "commit": "5e85d43a512bb634506d7a90cb4e652ee286c5dd",
+  "version": "1.102.178.69",
+  "build": 282,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.102.178.69.apk",
+  "sha256": "7582250fd77e29d020a6f1fe6bed52c2d9d51fab96d493e8181928003bd70677",
+  "date": "2026-12-20",
+  "commit": "cef5244138659420c35417d4b76c94b76d06143c",
   "history": [
+    {
+      "build": 282,
+      "version": "1.102.178.69",
+      "neu": [
+        "Play-Version: ohne Update-Prüfung, QR-Code zu Google Play (1.101.178.68)",
+        "Datenschutzerklärung in der App unter Mehr (1.102.178.68)",
+        "Datenschutzerklärung fehlte in der APK (1.102.178.69)"
+      ]
+    },
     {
       "build": 280,
       "version": "1.100.178.68",
@@ -253,13 +262,6 @@
         "Tagebuch: Ansichten „Tagesplan“ und „Heft“ unter Mehr › Darstellung wählbar",
         "Einrichtung: Ansicht des Tagebuchs mit Beispielbildern auswählen",
         "Einrichtung fragt das ganze Profil ab, mit Körpergröße und Geburtsjahr"
-      ]
-    },
-    {
-      "build": 251,
-      "version": "1.83.147.41",
-      "neu": [
-        "Alle Knöpfe in der Form der Auswahl-Chips"
       ]
     }
   ]
