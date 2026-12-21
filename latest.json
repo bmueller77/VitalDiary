@@ -1,11 +1,18 @@
 {
-  "version": "1.112.197.73",
-  "build": 294,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.197.73.apk",
-  "sha256": "3738b073f6ff68471226e4ea165b873bc72f66c740a90033626e85664b0d8bb7",
+  "version": "1.112.198.73",
+  "build": 295,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.198.73.apk",
+  "sha256": "e61faa6c11fe60a792e57bd304a6f1079ac5a843b5a97438aeacef11f457f165",
   "date": "2026-12-21",
-  "commit": "c5ae7cc9924715b4e6f909444d67fa7e20fc53a0",
+  "commit": "0151b0576edc57965ad8bcad5e7428b5b675594a",
   "history": [
+    {
+      "build": 295,
+      "version": "1.112.198.73",
+      "neu": [
+        "Demodaten: Diagnosen und Vitamin D nur sonntags (1.112.198.73, Issue #209)"
+      ]
+    },
     {
       "build": 294,
       "version": "1.112.197.73",
@@ -263,18 +270,6 @@
       "version": "1.91.158.49",
       "neu": [
         "Gesundheit: Schaubild der Messstellen in der Karte Körperumfänge"
-      ]
-    },
-    {
-      "build": 263,
-      "version": "1.91.157.49",
-      "neu": [
-        "Halsumfang: Hinweis zum Ertasten des Kehlkopfs, Quelle als archiviert gekennzeichnet",
-        "Oberarm und Oberschenkel getrennt nach rechts und links",
-        "Schaubild der Messstellen: Figur als Bild, letzte Werte unter den Namen",
-        "Schaubild der Messstellen: Figur in Orange, Maßbänder dicker im Grün des Designs",
-        "Schaubild der Messstellen: Figur von Björn in Orange, Werte links und rechts, mehr Abstand",
-        "Neue Messung: Körperumfänge einzeln wählen und nacheinander eintragen"
       ]
     }
   ]
