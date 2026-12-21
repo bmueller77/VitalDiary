@@ -1,11 +1,19 @@
 {
-  "version": "1.114.201.76",
-  "build": 299,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.114.201.76.apk",
-  "sha256": "40e1a0e5a757fa713492b286475b6878bb9f853c53bc0e7d7101a89e7649bba1",
+  "version": "1.115.202.76",
+  "build": 300,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.115.202.76.apk",
+  "sha256": "4db585b1f6d6189efbd28e15ce03944e821c42c6518aafd02a964184253a51cc",
   "date": "2026-12-21",
-  "commit": "6c3adf841243231a0e4f5e2c508c2f3d8bb7157a",
+  "commit": "da530fa420794b704410777fbbcfa4959f7836f2",
   "history": [
+    {
+      "build": 300,
+      "version": "1.115.202.76",
+      "neu": [
+        "Medikamente: Wirkstärke bei Tropfen je ml, ohne Umrechnung (1.114.202.76, Issue #221)",
+        "Gerichte unter Mehr: eigene Gerichte aus Zutaten und Kantinengerichte (1.115.202.76, Issue #208 Teil 2)"
+      ]
+    },
     {
       "build": 299,
       "version": "1.114.201.76",
@@ -262,13 +270,6 @@
         "Ratgeber: Nach der Reha",
         "Ratgeber Ernährung: Saft als Schorle, Mehrkorn ist nicht Vollkorn",
         "Ratgeber Sitzen: kurze Pausen und Fußstütze"
-      ]
-    },
-    {
-      "build": 268,
-      "version": "1.93.165.49",
-      "neu": [
-        "Mehr: Zusammenarbeit mit Fachleuten in den App-Infos nennen"
       ]
     }
   ]
