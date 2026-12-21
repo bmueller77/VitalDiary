@@ -1,11 +1,18 @@
 {
-  "version": "1.112.193.73",
-  "build": 291,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.193.73.apk",
-  "sha256": "b06da2b38c4ae26e6ae25255d3711f41e96510296030d18758130ba35ba0d591",
+  "version": "1.112.194.73",
+  "build": 292,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.194.73.apk",
+  "sha256": "2e1df4b49d59db5c1624d3437c3796c7fc7c3a05adfeb2e83dace25cbb76c6e6",
   "date": "2026-12-21",
-  "commit": "902c702a9693601924a504f6cb9e8adebc0254ee",
+  "commit": "02f2870a6ea0d49b07c4e13a81e94bca70ee2693",
   "history": [
+    {
+      "build": 292,
+      "version": "1.112.194.73",
+      "neu": [
+        "Medikamenteneinnahme: weitere Medikamente aufklappbar, „Medikament hinzufügen“ (1.112.194.73, Issue #204)"
+      ]
+    },
     {
       "build": 291,
       "version": "1.112.193.73",
@@ -268,14 +275,6 @@
       "neu": [
         "Medikamente: Historie als Kalender unter Gesundheit, Raster im PDF-Bericht",
         "Tagebuch: Befinden mit Beschwerden, Stärke und Uhrzeit"
-      ]
-    },
-    {
-      "build": 260,
-      "version": "1.87.152.49",
-      "neu": [
-        "Medikamente: „nicht genommen“ nicht mehr als „nicht nötig“ zählen",
-        "Medikamente: variable Dosierung bei einer Spanne wie „1-2“ automatisch"
       ]
     }
   ]
