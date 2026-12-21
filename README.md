@@ -10,9 +10,9 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.108.186.72 | 288 | [VitalDiary-1.108.186.72.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.108.186.72.apk) | `92e9b6befd1858f2351b60ad851402399eddffd1f99f819028282eccf3b6d8f5` |
+| 1.111.190.73 | 289 | [VitalDiary-1.111.190.73.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.111.190.73.apk) | `e5cc6fa3175a1bdd45cba6b288dd3ef850d2ec878598823dc3664c6bbdd5d316` |
 
-Stand: 20.12.2026
+Stand: 21.12.2026
 
 **Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
 Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
@@ -20,11 +20,14 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Wiederherstellungsschlüssel mit den letzten vier Zeichen bestätigen (1.107.184.71)
-- Wiederherstellungsschlüssel im Passwortmanager speichern und holen (1.108.184.71)
-- Wiederherstellen: Dokumente beim Zählen fehlender Dateien mitrechnen (1.108.184.72)
-- Schlafkarte im Tagebuch kompakt: Dauer und Uhrzeiten in einer Zeile (1.108.185.72)
-- Salatbar der Reha-Klinik in den Ergänzungen (1.108.186.72)
+- Medikamente: „Anwendung bei“ statt „Wofür“ (1.108.187.72)
+- Texte: „optional“ statt „freiwillig“ (1.108.188.72)
+- Gesundheit › Diagnosen mit Grad der Behinderung und Pflegegrad (1.109.188.72)
+- Gesundheit und Mehr ohne Titelleiste auf der Übersicht (1.109.189.72)
+- Ratgeber „Grad der Behinderung“ und „Pflegegrad“ (1.109.190.72)
+- Insulin spritzen: Anwendungsart, Menge in I.E., letzter Blutzucker (1.110.190.72)
+- Packungsbeilagen je Medikament: Lupe und Zettel im Plan (1.111.190.72)
+- Sicherung läuft auch ohne Unterordner „fotos“ (1.111.190.73, Issue #26)
 
 ## Installieren
 
@@ -65,6 +68,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.108.186.72 | 288 | `92e9b6befd1858f2351b60ad851402399eddffd1f99f819028282eccf3b6d8f5` |
 | 1.106.184.71 | 287 | `0548e7e0083ff4a5dcac52d434078007caeebfa89abd84c2a2ade3b5409bfef7` |
 | 1.102.182.69 | 286 | `2cef52be4a02084278aae5aad80e1872e73650693856ce77405dc5eafdd0bdbd` |
 | 1.102.181.69 | 285 | `92ac1fcadb38661ac1860944b97633aa2642920a14d7f92bf07e03c419f1b207` |
