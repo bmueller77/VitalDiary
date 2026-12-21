@@ -1,11 +1,20 @@
 {
-  "version": "1.112.190.73",
-  "build": 290,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.190.73.apk",
-  "sha256": "bb98d5b1d361e7a108858566ce667fda19220097fc57a947fa211c1875f3d7c4",
+  "version": "1.112.193.73",
+  "build": 291,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.193.73.apk",
+  "sha256": "b06da2b38c4ae26e6ae25255d3711f41e96510296030d18758130ba35ba0d591",
   "date": "2026-12-21",
-  "commit": "2fbdf432f988e02cd51baeddee5e19e3b4113175",
+  "commit": "902c702a9693601924a504f6cb9e8adebc0254ee",
   "history": [
+    {
+      "build": 291,
+      "version": "1.112.193.73",
+      "neu": [
+        "Hinweis „Medikamente“ nennt nicht mehr, was entfernt wurde (1.112.191.73, Issue #201)",
+        "Texte: „Button“ statt „Knopf“ (1.112.192.73, Issue #202)",
+        "Medikamente: Kapsel (💊) statt Dose als Symbol (1.112.193.73, Issue #203)"
+      ]
+    },
     {
       "build": 290,
       "version": "1.112.190.73",
@@ -267,13 +276,6 @@
       "neu": [
         "Medikamente: „nicht genommen“ nicht mehr als „nicht nötig“ zählen",
         "Medikamente: variable Dosierung bei einer Spanne wie „1-2“ automatisch"
-      ]
-    },
-    {
-      "build": 259,
-      "version": "1.87.151.48",
-      "neu": [
-        "Tagesplan und Heft: weniger Leerraum, mehr vom Tag auf einen Blick"
       ]
     }
   ]
