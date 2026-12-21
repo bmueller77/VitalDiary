@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.117.212.76 | 303 | [VitalDiary-1.117.212.76.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.117.212.76.apk) | `ee08e6b0198f9ff209a28fcf8408e298c67c555651ea2fb31406a36001a55e6c` |
+| 1.117.216.76 | 304 | [VitalDiary-1.117.216.76.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.117.216.76.apk) | `a1f20155951f1dff4d9409dc3b039f9329c19a283f9b0b98aaa5ce009d190e4a` |
 
 Stand: 21.12.2026
 
@@ -20,9 +20,10 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Ratgeber-Bilder: Winkel und Linien kräftiger (1.116.211.76, Issue #238)
-- Sicherung: Einstellungen mitsichern (1.117.211.76, Issue #243)
-- Karten: farbiger Kopf mit der Überschrift (1.117.212.76, Issue #242)
+- Ratgeber: Hinweis für alle, Sitzen und Rollstuhl genauer (1.117.213.76, Issue #229)
+- Ratgeber gegliedert mit Bildern: Ernährung, Bewegung, Ziele, Stress (1.117.214.76, Issue #235)
+- Ratgeber Liegen: Bildfolge über die Seite (1.117.215.76, Issue #244)
+- Ratgeber Liegen: Bildfolge aus der Rückenlage (1.117.216.76, Issue #244)
 
 ## Installieren
 
@@ -63,6 +64,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.117.212.76 | 303 | `ee08e6b0198f9ff209a28fcf8408e298c67c555651ea2fb31406a36001a55e6c` |
 | 1.116.210.76 | 302 | `f11d8558746821ed6b3e0fb30c96134984f571da240d061c6a39192180f9c608` |
 | 1.116.205.76 | 301 | `d2e779b0035798e58d79a82f2e15fb1d78a5a9c140f8c3b25d11013a2d0e4611` |
 | 1.115.202.76 | 300 | `4db585b1f6d6189efbd28e15ce03944e821c42c6518aafd02a964184253a51cc` |

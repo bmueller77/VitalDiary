@@ -1,11 +1,21 @@
 {
-  "version": "1.117.212.76",
-  "build": 303,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.117.212.76.apk",
-  "sha256": "ee08e6b0198f9ff209a28fcf8408e298c67c555651ea2fb31406a36001a55e6c",
+  "version": "1.117.216.76",
+  "build": 304,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.117.216.76.apk",
+  "sha256": "a1f20155951f1dff4d9409dc3b039f9329c19a283f9b0b98aaa5ce009d190e4a",
   "date": "2026-12-21",
-  "commit": "98edfb5b9a5bcd91f9a2b085a5f64be50fc59900",
+  "commit": "a65a7cdc169e4d271d0428060c76e8fa23cfd812",
   "history": [
+    {
+      "build": 304,
+      "version": "1.117.216.76",
+      "neu": [
+        "Ratgeber: Hinweis für alle, Sitzen und Rollstuhl genauer (1.117.213.76, Issue #229)",
+        "Ratgeber gegliedert mit Bildern: Ernährung, Bewegung, Ziele, Stress (1.117.214.76, Issue #235)",
+        "Ratgeber Liegen: Bildfolge über die Seite (1.117.215.76, Issue #244)",
+        "Ratgeber Liegen: Bildfolge aus der Rückenlage (1.117.216.76, Issue #244)"
+      ]
+    },
     {
       "build": 303,
       "version": "1.117.212.76",
@@ -266,14 +276,6 @@
       "version": "1.96.173.49",
       "neu": [
         "Gehstützen: Gangarten als Draufsicht mit Haltungsbild (1.96.173.49)"
-      ]
-    },
-    {
-      "build": 272,
-      "version": "1.96.172.49",
-      "neu": [
-        "Einrichtung: Darstellung gleich am Anfang, Überblick vor den Zielen",
-        "Ratgeber Unterarmgehstützen: Dreipunkt- und Vierpunktgang"
       ]
     }
   ]
