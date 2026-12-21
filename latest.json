@@ -1,11 +1,19 @@
 {
-  "version": "1.112.195.73",
-  "build": 293,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.195.73.apk",
-  "sha256": "7d2bcad3dc65314ba30880da0d810db3093c05796e29271d55ca9b5ed5960bf5",
+  "version": "1.112.197.73",
+  "build": 294,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.197.73.apk",
+  "sha256": "3738b073f6ff68471226e4ea165b873bc72f66c740a90033626e85664b0d8bb7",
   "date": "2026-12-21",
-  "commit": "fc4961c049167d7163758a494653e2fd5cf9e626",
+  "commit": "c5ae7cc9924715b4e6f909444d67fa7e20fc53a0",
   "history": [
+    {
+      "build": 294,
+      "version": "1.112.197.73",
+      "neu": [
+        "Tagebuch: Tabletten-Button links entfernt, Medikamente über das + (1.112.196.73, Issue #206)",
+        "Lebensmittel: frischli Mousse au Chocolat ergänzt (1.112.197.73, Issue #207)"
+      ]
+    },
     {
       "build": 293,
       "version": "1.112.195.73",
@@ -267,13 +275,6 @@
         "Schaubild der Messstellen: Figur in Orange, Maßbänder dicker im Grün des Designs",
         "Schaubild der Messstellen: Figur von Björn in Orange, Werte links und rechts, mehr Abstand",
         "Neue Messung: Körperumfänge einzeln wählen und nacheinander eintragen"
-      ]
-    },
-    {
-      "build": 262,
-      "version": "1.90.152.49",
-      "neu": [
-        "Gesundheit: Übersicht des Befindens"
       ]
     }
   ]

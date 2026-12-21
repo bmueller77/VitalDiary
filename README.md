@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.112.195.73 | 293 | [VitalDiary-1.112.195.73.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.195.73.apk) | `7d2bcad3dc65314ba30880da0d810db3093c05796e29271d55ca9b5ed5960bf5` |
+| 1.112.197.73 | 294 | [VitalDiary-1.112.197.73.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.197.73.apk) | `3738b073f6ff68471226e4ea165b873bc72f66c740a90033626e85664b0d8bb7` |
 
 Stand: 21.12.2026
 
@@ -20,7 +20,8 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Tagebuch: + klappt auf mit den eingeschalteten Eintragsarten (1.112.195.73, Issue #205)
+- Tagebuch: Tabletten-Button links entfernt, Medikamente über das + (1.112.196.73, Issue #206)
+- Lebensmittel: frischli Mousse au Chocolat ergänzt (1.112.197.73, Issue #207)
 
 ## Installieren
 
@@ -61,6 +62,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.112.195.73 | 293 | `7d2bcad3dc65314ba30880da0d810db3093c05796e29271d55ca9b5ed5960bf5` |
 | 1.112.194.73 | 292 | `2e1df4b49d59db5c1624d3437c3796c7fc7c3a05adfeb2e83dace25cbb76c6e6` |
 | 1.112.193.73 | 291 | `b06da2b38c4ae26e6ae25255d3711f41e96510296030d18758130ba35ba0d591` |
 | 1.112.190.73 | 290 | `bb98d5b1d361e7a108858566ce667fda19220097fc57a947fa211c1875f3d7c4` |
