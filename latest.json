@@ -1,11 +1,20 @@
 {
-  "version": "1.116.210.76",
-  "build": 302,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.116.210.76.apk",
-  "sha256": "f11d8558746821ed6b3e0fb30c96134984f571da240d061c6a39192180f9c608",
+  "version": "1.117.212.76",
+  "build": 303,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.117.212.76.apk",
+  "sha256": "ee08e6b0198f9ff209a28fcf8408e298c67c555651ea2fb31406a36001a55e6c",
   "date": "2026-12-21",
-  "commit": "7355b1d5b86a4e9f62e0cc0845f8d6db13906b58",
+  "commit": "98edfb5b9a5bcd91f9a2b085a5f64be50fc59900",
   "history": [
+    {
+      "build": 303,
+      "version": "1.117.212.76",
+      "neu": [
+        "Ratgeber-Bilder: Winkel und Linien kräftiger (1.116.211.76, Issue #238)",
+        "Sicherung: Einstellungen mitsichern (1.117.211.76, Issue #243)",
+        "Karten: farbiger Kopf mit der Überschrift (1.117.212.76, Issue #242)"
+      ]
+    },
     {
       "build": 302,
       "version": "1.116.210.76",
@@ -265,13 +274,6 @@
       "neu": [
         "Einrichtung: Darstellung gleich am Anfang, Überblick vor den Zielen",
         "Ratgeber Unterarmgehstützen: Dreipunkt- und Vierpunktgang"
-      ]
-    },
-    {
-      "build": 271,
-      "version": "1.95.171.49",
-      "neu": [
-        "Reste abziehen: übrig Gebliebenes nachwiegen"
       ]
     }
   ]
