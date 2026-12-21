@@ -1,11 +1,18 @@
 {
-  "version": "1.114.199.75",
-  "build": 297,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.114.199.75.apk",
-  "sha256": "4e330f7c54a65d73c99583e5b532fbf75db3cdffc4719be6732d54f95beaf8a9",
+  "version": "1.114.200.75",
+  "build": 298,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.114.200.75.apk",
+  "sha256": "683565f16cf1a6c412dc926b7a4f45a73f078211a52b49f41f4b4891498d3c13",
   "date": "2026-12-21",
-  "commit": "7c652637bf447516e4acc99647aa1cf2d75273e0",
+  "commit": "4b84add297ca994e4cfcd4dec551d911f281cbfe",
   "history": [
+    {
+      "build": 298,
+      "version": "1.114.200.75",
+      "neu": [
+        "Mehr: „Ernährungspyramide“ mit „Sollwerte je Gruppe“ (1.114.200.75, Issue #218)"
+      ]
+    },
     {
       "build": 297,
       "version": "1.114.199.75",
@@ -262,14 +269,6 @@
       "neu": [
         "Ratgeber genauer nach erneuter Prüfung der Quellen",
         "Ratgeber: Bild zum Rollator mit Griffhöhe und Ellenbogenwinkel"
-      ]
-    },
-    {
-      "build": 266,
-      "version": "1.93.162.49",
-      "neu": [
-        "Mehr: Ratgeber für Alltag und Gehhilfen",
-        "Hinweis: Alle Bilder der App mit KI erstellt"
       ]
     }
   ]
