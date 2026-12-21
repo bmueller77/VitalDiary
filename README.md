@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.111.190.73 | 289 | [VitalDiary-1.111.190.73.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.111.190.73.apk) | `e5cc6fa3175a1bdd45cba6b288dd3ef850d2ec878598823dc3664c6bbdd5d316` |
+| 1.112.190.73 | 290 | [VitalDiary-1.112.190.73.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.190.73.apk) | `bb98d5b1d361e7a108858566ce667fda19220097fc57a947fa211c1875f3d7c4` |
 
 Stand: 21.12.2026
 
@@ -20,14 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Medikamente: „Anwendung bei“ statt „Wofür“ (1.108.187.72)
-- Texte: „optional“ statt „freiwillig“ (1.108.188.72)
-- Gesundheit › Diagnosen mit Grad der Behinderung und Pflegegrad (1.109.188.72)
-- Gesundheit und Mehr ohne Titelleiste auf der Übersicht (1.109.189.72)
-- Ratgeber „Grad der Behinderung“ und „Pflegegrad“ (1.109.190.72)
-- Insulin spritzen: Anwendungsart, Menge in I.E., letzter Blutzucker (1.110.190.72)
-- Packungsbeilagen je Medikament: Lupe und Zettel im Plan (1.111.190.72)
-- Sicherung läuft auch ohne Unterordner „fotos“ (1.111.190.73, Issue #26)
+- Foto je Medikament, Dialog „Medikamenteneinnahme“ (1.112.190.73, Issue #85)
 
 ## Installieren
 
@@ -68,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.111.190.73 | 289 | `e5cc6fa3175a1bdd45cba6b288dd3ef850d2ec878598823dc3664c6bbdd5d316` |
 | 1.108.186.72 | 288 | `92e9b6befd1858f2351b60ad851402399eddffd1f99f819028282eccf3b6d8f5` |
 | 1.106.184.71 | 287 | `0548e7e0083ff4a5dcac52d434078007caeebfa89abd84c2a2ade3b5409bfef7` |
 | 1.102.182.69 | 286 | `2cef52be4a02084278aae5aad80e1872e73650693856ce77405dc5eafdd0bdbd` |

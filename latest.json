@@ -1,11 +1,18 @@
 {
-  "version": "1.111.190.73",
-  "build": 289,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.111.190.73.apk",
-  "sha256": "e5cc6fa3175a1bdd45cba6b288dd3ef850d2ec878598823dc3664c6bbdd5d316",
+  "version": "1.112.190.73",
+  "build": 290,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.190.73.apk",
+  "sha256": "bb98d5b1d361e7a108858566ce667fda19220097fc57a947fa211c1875f3d7c4",
   "date": "2026-12-21",
-  "commit": "91831bf5030b8fe8c07e966b537a4e5b5d99c1e8",
+  "commit": "2fbdf432f988e02cd51baeddee5e19e3b4113175",
   "history": [
+    {
+      "build": 290,
+      "version": "1.112.190.73",
+      "neu": [
+        "Foto je Medikament, Dialog „Medikamenteneinnahme“ (1.112.190.73, Issue #85)"
+      ]
+    },
     {
       "build": 289,
       "version": "1.111.190.73",
@@ -267,13 +274,6 @@
       "version": "1.87.151.48",
       "neu": [
         "Tagesplan und Heft: weniger Leerraum, mehr vom Tag auf einen Blick"
-      ]
-    },
-    {
-      "build": 258,
-      "version": "1.87.150.48",
-      "neu": [
-        "Medikamente: variable Dosierung mit Zähler zum Aufklappen"
       ]
     }
   ]
