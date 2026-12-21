@@ -1,11 +1,21 @@
 {
-  "version": "1.113.198.73",
-  "build": 296,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.113.198.73.apk",
-  "sha256": "14deb0a36aeb8b34c4c7f82801b3421b5cc39ef20344d4a707675a0dd71688b1",
+  "version": "1.114.199.75",
+  "build": 297,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.114.199.75.apk",
+  "sha256": "4e330f7c54a65d73c99583e5b532fbf75db3cdffc4719be6732d54f95beaf8a9",
   "date": "2026-12-21",
-  "commit": "799a4f755f8f8cbcc8e0c75aae0a7b23db8bf9f2",
+  "commit": "7c652637bf447516e4acc99647aa1cf2d75273e0",
   "history": [
+    {
+      "build": 297,
+      "version": "1.114.199.75",
+      "neu": [
+        "Energiebilanz je Tag, optional mit Hinweis beim Einschalten (1.114.198.73, Issue #214)",
+        "Suche: „Rote Bete“ und „Rote Beete“ finden dasselbe (1.114.198.74, Issue #215)",
+        "Rote-Bete-Menü: Nüsse und Fett aus der Panade zugeordnet (1.114.198.75, Issue #216)",
+        "Rote-Bete-Stick der Kantine als geschätzte Ergänzung (1.114.199.75, Issue #217)"
+      ]
+    },
     {
       "build": 296,
       "version": "1.113.198.73",
@@ -260,16 +270,6 @@
       "neu": [
         "Mehr: Ratgeber für Alltag und Gehhilfen",
         "Hinweis: Alle Bilder der App mit KI erstellt"
-      ]
-    },
-    {
-      "build": 265,
-      "version": "1.92.161.49",
-      "neu": [
-        "Körperumfänge in der Reihenfolge des Schaubilds",
-        "Arm und Bein: links steht links, wie im Schaubild",
-        "Neue Messung von der Seite eines Werts: nur dieser Wert gewählt",
-        "Körperumfänge: Wade rechts und links"
       ]
     }
   ]

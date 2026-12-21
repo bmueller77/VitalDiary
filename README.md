@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.113.198.73 | 296 | [VitalDiary-1.113.198.73.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.113.198.73.apk) | `14deb0a36aeb8b34c4c7f82801b3421b5cc39ef20344d4a707675a0dd71688b1` |
+| 1.114.199.75 | 297 | [VitalDiary-1.114.199.75.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.114.199.75.apk) | `4e330f7c54a65d73c99583e5b532fbf75db3cdffc4719be6732d54f95beaf8a9` |
 
 Stand: 21.12.2026
 
@@ -20,7 +20,10 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Gerichte mit Nährwerten je Portion, Kantinenmenüs (1.113.198.73, Issue #208)
+- Energiebilanz je Tag, optional mit Hinweis beim Einschalten (1.114.198.73, Issue #214)
+- Suche: „Rote Bete“ und „Rote Beete“ finden dasselbe (1.114.198.74, Issue #215)
+- Rote-Bete-Menü: Nüsse und Fett aus der Panade zugeordnet (1.114.198.75, Issue #216)
+- Rote-Bete-Stick der Kantine als geschätzte Ergänzung (1.114.199.75, Issue #217)
 
 ## Installieren
 
@@ -61,6 +64,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.113.198.73 | 296 | `14deb0a36aeb8b34c4c7f82801b3421b5cc39ef20344d4a707675a0dd71688b1` |
 | 1.112.198.73 | 295 | `e61faa6c11fe60a792e57bd304a6f1079ac5a843b5a97438aeacef11f457f165` |
 | 1.112.197.73 | 294 | `3738b073f6ff68471226e4ea165b873bc72f66c740a90033626e85664b0d8bb7` |
 | 1.112.195.73 | 293 | `7d2bcad3dc65314ba30880da0d810db3093c05796e29271d55ca9b5ed5960bf5` |
