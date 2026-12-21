@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.117.216.76 | 304 | [VitalDiary-1.117.216.76.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.117.216.76.apk) | `a1f20155951f1dff4d9409dc3b039f9329c19a283f9b0b98aaa5ce009d190e4a` |
+| 1.120.230.78 | 305 | [VitalDiary-1.120.230.78.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.120.230.78.apk) | `6ecc3a97c76e5893ec6b2fea4d1c3cf3bd5054761102dc1f6f6b67965d072236` |
 
 Stand: 21.12.2026
 
@@ -20,10 +20,25 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Ratgeber: Hinweis für alle, Sitzen und Rollstuhl genauer (1.117.213.76, Issue #229)
-- Ratgeber gegliedert mit Bildern: Ernährung, Bewegung, Ziele, Stress (1.117.214.76, Issue #235)
-- Ratgeber Liegen: Bildfolge über die Seite (1.117.215.76, Issue #244)
-- Ratgeber Liegen: Bildfolge aus der Rückenlage (1.117.216.76, Issue #244)
+- Health Connect: Bereich heißt „Health Connect“ statt „Schnittstellen“ (1.117.217.76, Issue #229)
+- Mehr: Health Connect statt Schnittstellen, Untertitel ohne Zusatz (1.117.218.76, Issue #229)
+- Health Connect: Texte der Seite überarbeitet (1.117.219.76, Issue #229)
+- Health Connect: jede Messung der Körperwaage übernehmen (1.117.220.76, Issue #233)
+- Health Connect: Schalter „Ältere Werte lesen“ (1.118.220.76, Issue #234)
+- Aktivitäten: Trainingsnamen aus Health Connect mit Art übernehmen (1.119.220.76, Issue #226)
+- Geräte: Liste mit Hersteller, Gerätetyp und Modell (1.119.221.76, Issue #229)
+- Geräte: Kopftext, Kurzanleitung je Gerät und Kontakt (1.119.222.76, Issue #229)
+- Mehr: Quellenblock gekürzt, Lizenz des BLS genannt (1.119.223.76, Issue #229)
+- Mehr: Mitwirkende mit Beruf in Klammern (1.119.224.76, Issue #229)
+- Lebensmittel: Hinweis über der Liste mit Link zur Pyramide (1.119.225.76, Issue #224)
+- Geräte: voller Name als Überschrift der Karte (1.119.226.76, Issue #229)
+- Migrationstests: Einstellungen beim Export übergeben (1.119.226.77, Issue #245)
+- Bildschirmfoto-Tests: Sitzung bereitstellen, Verlauf ohne Messpunkt (1.119.226.78, Issue #246)
+- Feedback: optionales Feld „Kontakt für Rückfragen“ (1.119.227.78, Issue #231)
+- Datenschutzerklärung: Suche nach der Packungsbeilage (Lupe) (1.119.228.78, Issue #237)
+- PDF: Zeile „Nachts“ nur mit Einträgen dort (1.119.229.78, Issue #232)
+- Gerichte: Rezept als Text einfügen (1.120.229.78, Issue #225)
+- Hilfe: Rezept als Text, Kontakt im Feedback, ältere Werte (1.120.230.78, Issue #247)
 
 ## Installieren
 
@@ -64,6 +79,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.117.216.76 | 304 | `a1f20155951f1dff4d9409dc3b039f9329c19a283f9b0b98aaa5ce009d190e4a` |
 | 1.117.212.76 | 303 | `ee08e6b0198f9ff209a28fcf8408e298c67c555651ea2fb31406a36001a55e6c` |
 | 1.116.210.76 | 302 | `f11d8558746821ed6b3e0fb30c96134984f571da240d061c6a39192180f9c608` |
 | 1.116.205.76 | 301 | `d2e779b0035798e58d79a82f2e15fb1d78a5a9c140f8c3b25d11013a2d0e4611` |
