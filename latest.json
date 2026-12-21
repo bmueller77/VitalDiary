@@ -1,11 +1,18 @@
 {
-  "version": "1.112.194.73",
-  "build": 292,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.194.73.apk",
-  "sha256": "2e1df4b49d59db5c1624d3437c3796c7fc7c3a05adfeb2e83dace25cbb76c6e6",
+  "version": "1.112.195.73",
+  "build": 293,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.112.195.73.apk",
+  "sha256": "7d2bcad3dc65314ba30880da0d810db3093c05796e29271d55ca9b5ed5960bf5",
   "date": "2026-12-21",
-  "commit": "02f2870a6ea0d49b07c4e13a81e94bca70ee2693",
+  "commit": "fc4961c049167d7163758a494653e2fd5cf9e626",
   "history": [
+    {
+      "build": 293,
+      "version": "1.112.195.73",
+      "neu": [
+        "Tagebuch: + klappt auf mit den eingeschalteten Eintragsarten (1.112.195.73, Issue #205)"
+      ]
+    },
     {
       "build": 292,
       "version": "1.112.194.73",
@@ -267,14 +274,6 @@
       "version": "1.90.152.49",
       "neu": [
         "Gesundheit: Übersicht des Befindens"
-      ]
-    },
-    {
-      "build": 261,
-      "version": "1.89.152.49",
-      "neu": [
-        "Medikamente: Historie als Kalender unter Gesundheit, Raster im PDF-Bericht",
-        "Tagebuch: Befinden mit Beschwerden, Stärke und Uhrzeit"
       ]
     }
   ]
