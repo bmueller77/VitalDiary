@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.115.202.76 | 300 | [VitalDiary-1.115.202.76.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.115.202.76.apk) | `4db585b1f6d6189efbd28e15ce03944e821c42c6518aafd02a964184253a51cc` |
+| 1.116.205.76 | 301 | [VitalDiary-1.116.205.76.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.116.205.76.apk) | `d2e779b0035798e58d79a82f2e15fb1d78a5a9c140f8c3b25d11013a2d0e4611` |
 
 Stand: 21.12.2026
 
@@ -20,8 +20,10 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Medikamente: Wirkstärke bei Tropfen je ml, ohne Umrechnung (1.114.202.76, Issue #221)
-- Gerichte unter Mehr: eigene Gerichte aus Zutaten und Kantinengerichte (1.115.202.76, Issue #208 Teil 2)
+- Mehr › Aktivitäten: Text mit Zweck vorneweg (1.115.203.76, Issue #227)
+- Mehr: Geschirr nach Gerichte, Texte zum Geschirr (1.115.204.76, Issue #228)
+- Mahlzeiten: „Zwischenmahlzeit“ statt „Snack“ (1.115.205.76, Issue #222)
+- Mahlzeiten: „Nachts“ und einstellbarer Beginn von Morgens (1.116.205.76, Issue #223)
 
 ## Installieren
 
@@ -62,6 +64,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.115.202.76 | 300 | `4db585b1f6d6189efbd28e15ce03944e821c42c6518aafd02a964184253a51cc` |
 | 1.114.201.76 | 299 | `40e1a0e5a757fa713492b286475b6878bb9f853c53bc0e7d7101a89e7649bba1` |
 | 1.114.200.75 | 298 | `683565f16cf1a6c412dc926b7a4f45a73f078211a52b49f41f4b4891498d3c13` |
 | 1.114.199.75 | 297 | `4e330f7c54a65d73c99583e5b532fbf75db3cdffc4719be6732d54f95beaf8a9` |

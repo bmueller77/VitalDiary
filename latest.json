@@ -1,11 +1,21 @@
 {
-  "version": "1.115.202.76",
-  "build": 300,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.115.202.76.apk",
-  "sha256": "4db585b1f6d6189efbd28e15ce03944e821c42c6518aafd02a964184253a51cc",
+  "version": "1.116.205.76",
+  "build": 301,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.116.205.76.apk",
+  "sha256": "d2e779b0035798e58d79a82f2e15fb1d78a5a9c140f8c3b25d11013a2d0e4611",
   "date": "2026-12-21",
-  "commit": "da530fa420794b704410777fbbcfa4959f7836f2",
+  "commit": "c203a26ab5f54af0cf79a04c57197d30adf7fb08",
   "history": [
+    {
+      "build": 301,
+      "version": "1.116.205.76",
+      "neu": [
+        "Mehr › Aktivitäten: Text mit Zweck vorneweg (1.115.203.76, Issue #227)",
+        "Mehr: Geschirr nach Gerichte, Texte zum Geschirr (1.115.204.76, Issue #228)",
+        "Mahlzeiten: „Zwischenmahlzeit“ statt „Snack“ (1.115.205.76, Issue #222)",
+        "Mahlzeiten: „Nachts“ und einstellbarer Beginn von Morgens (1.116.205.76, Issue #223)"
+      ]
+    },
     {
       "build": 300,
       "version": "1.115.202.76",
@@ -258,18 +268,6 @@
       "version": "1.94.171.49",
       "neu": [
         "Demo-Modus mit erfundenen Daten der letzten 90 Tage"
-      ]
-    },
-    {
-      "build": 269,
-      "version": "1.93.171.49",
-      "neu": [
-        "Ratgeber: Stress",
-        "Ratgeber: Ziele und Gewohnheiten",
-        "Ratgeber: Am Arbeitsplatz, neue Gruppe „Arbeit und Reha“",
-        "Ratgeber: Nach der Reha",
-        "Ratgeber Ernährung: Saft als Schorle, Mehrkorn ist nicht Vollkorn",
-        "Ratgeber Sitzen: kurze Pausen und Fußstütze"
       ]
     }
   ]
