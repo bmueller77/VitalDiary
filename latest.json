@@ -1,11 +1,22 @@
 {
-  "version": "1.116.205.76",
-  "build": 301,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.116.205.76.apk",
-  "sha256": "d2e779b0035798e58d79a82f2e15fb1d78a5a9c140f8c3b25d11013a2d0e4611",
+  "version": "1.116.210.76",
+  "build": 302,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.116.210.76.apk",
+  "sha256": "f11d8558746821ed6b3e0fb30c96134984f571da240d061c6a39192180f9c608",
   "date": "2026-12-21",
-  "commit": "c203a26ab5f54af0cf79a04c57197d30adf7fb08",
+  "commit": "7355b1d5b86a4e9f62e0cc0845f8d6db13906b58",
   "history": [
+    {
+      "build": 302,
+      "version": "1.116.210.76",
+      "neu": [
+        "Ratgeber Sitzen: Bild mit Winkeln (1.116.206.76, Issue #238)",
+        "Ratgeber Rollator: neues Bild (1.116.207.76, Issue #239)",
+        "Ratgeber Rollstuhl: Bild zur Sitzposition (1.116.208.76, Issue #240)",
+        "Mehr: Ratgeber ganz nach oben (1.116.209.76, Issue #241)",
+        "Ratgeber-Bilder: Winkel nur laut Text, heller Rand unter den Markierungen (1.116.210.76, Issue #238)"
+      ]
+    },
     {
       "build": 301,
       "version": "1.116.205.76",
@@ -261,13 +272,6 @@
       "version": "1.95.171.49",
       "neu": [
         "Reste abziehen: übrig Gebliebenes nachwiegen"
-      ]
-    },
-    {
-      "build": 270,
-      "version": "1.94.171.49",
-      "neu": [
-        "Demo-Modus mit erfundenen Daten der letzten 90 Tage"
       ]
     }
   ]
