@@ -1,11 +1,21 @@
 {
-  "version": "1.120.230.78",
-  "build": 305,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.120.230.78.apk",
-  "sha256": "6ecc3a97c76e5893ec6b2fea4d1c3cf3bd5054761102dc1f6f6b67965d072236",
-  "date": "2026-12-21",
-  "commit": "e24c660c99863449f0e373517d797af26e7bf0a1",
+  "version": "1.120.234.78",
+  "build": 306,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.120.234.78.apk",
+  "sha256": "fd4ceae35986a8573eafe1585ac4c9736392fb3f0c2e0a85581e6cfd3c64a963",
+  "date": "2026-12-22",
+  "commit": "2d89df78914f3b64c3cafb1f5b82f55b919a48b2",
   "history": [
+    {
+      "build": 306,
+      "version": "1.120.234.78",
+      "neu": [
+        "Sicherung: Sperrzeit mitsichern (1.120.231.78, Issue #253)",
+        "Feedback-Vermittler: E-Mail-Adresse bleibt ein Link (1.120.232.78, Issue #252)",
+        "Aktivitäten: Art eindeutiger Trainings aus Health Connect selbst zuordnen (1.120.233.78, Issue #248)",
+        "Zeitleiste: Art auch bei Trainings nur aus Health Connect (1.120.234.78, Issue #249)"
+      ]
+    },
     {
       "build": 305,
       "version": "1.120.230.78",
@@ -286,14 +296,6 @@
         "Hilfe: Eintragen auch ohne runden Knopf „+“ beschrieben (1.98.173.64)",
         "Bewegung: Quelle zur WHO-Empfehlung und Hinweis nach einer Operation (1.98.173.65)",
         "Feedback: Issue 7 für moto g23 und Galaxy Z Fold8 zuordnen (1.98.174.65)"
-      ]
-    },
-    {
-      "build": 274,
-      "version": "1.97.173.50",
-      "neu": [
-        "Strichcode lesen für Markenprodukte (1.97.173.49)",
-        "Bilder: kein Name eines KI-Dienstes mehr (1.97.173.50)"
       ]
     }
   ]
