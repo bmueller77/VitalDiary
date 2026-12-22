@@ -1,11 +1,19 @@
 {
-  "version": "1.121.236.78",
-  "build": 308,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.236.78.apk",
-  "sha256": "8de1daf36758d24b1e389140c9031e908defbd3b02495bf4eb91c6225139f4bb",
+  "version": "1.121.238.78",
+  "build": 309,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.238.78.apk",
+  "sha256": "b1c11979a87c4d62b96a804a15cb780ba1ffe737ae13f94fece11d557a4789a5",
   "date": "2026-12-22",
-  "commit": "cad2e192b1fa331ecfcc816bf635df163b7e5d8f",
+  "commit": "c2022c9dd6545162801d85d8fe82433c775e3492",
   "history": [
+    {
+      "build": 309,
+      "version": "1.121.238.78",
+      "neu": [
+        "Mehr: Mitwirkende als Diätassistentinnen (1.121.237.78, Issue #257)",
+        "Körperwaage: Grundumsatz nach Katch und McArdle in der Ergebniskarte (1.121.238.78, Issue #258)"
+      ]
+    },
     {
       "build": 308,
       "version": "1.121.236.78",
@@ -270,13 +278,6 @@
       "version": "1.99.178.67",
       "neu": [
         "Lebensmittelgruppen: Liste mit Kästchen, Empfehlung und größtem Beitrag zuerst (1.99.178.67)"
-      ]
-    },
-    {
-      "build": 277,
-      "version": "1.99.177.67",
-      "neu": [
-        "Ratgeber Gehstützen: Bild zur Treppe mit Handlauf (1.99.177.67)"
       ]
     }
   ]
