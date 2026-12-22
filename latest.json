@@ -1,11 +1,18 @@
 {
-  "version": "1.121.238.78",
-  "build": 309,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.238.78.apk",
-  "sha256": "b1c11979a87c4d62b96a804a15cb780ba1ffe737ae13f94fece11d557a4789a5",
+  "version": "1.121.239.78",
+  "build": 310,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.239.78.apk",
+  "sha256": "138f6daf257cdeff7a971a56f47f4164fb80a8e1b63d2bb994c4e9ee829867a8",
   "date": "2026-12-22",
-  "commit": "c2022c9dd6545162801d85d8fe82433c775e3492",
+  "commit": "16fa10f8a44343e03fdc1d08127d579f52d5bfd2",
   "history": [
+    {
+      "build": 310,
+      "version": "1.121.239.78",
+      "neu": [
+        "Körperwaage: Quelle des Grundumsatzes Cunningham 1991 (1.121.239.78, Issue #258)"
+      ]
+    },
     {
       "build": 309,
       "version": "1.121.238.78",
@@ -271,13 +278,6 @@
       "version": "1.99.178.68",
       "neu": [
         "Erinnerungen kommen auch im Ruhezustand des Smartphones (1.99.178.68)"
-      ]
-    },
-    {
-      "build": 278,
-      "version": "1.99.178.67",
-      "neu": [
-        "Lebensmittelgruppen: Liste mit Kästchen, Empfehlung und größtem Beitrag zuerst (1.99.178.67)"
       ]
     }
   ]
