@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.120.234.78 | 306 | [VitalDiary-1.120.234.78.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.120.234.78.apk) | `fd4ceae35986a8573eafe1585ac4c9736392fb3f0c2e0a85581e6cfd3c64a963` |
+| 1.121.235.78 | 307 | [VitalDiary-1.121.235.78.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.235.78.apk) | `9ce0dc45b70fcecb5d8dd820b97d00cc4419cac2bf30051ef67c654da324bc95` |
 
 Stand: 22.12.2026
 
@@ -20,10 +20,8 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Sicherung: Sperrzeit mitsichern (1.120.231.78, Issue #253)
-- Feedback-Vermittler: E-Mail-Adresse bleibt ein Link (1.120.232.78, Issue #252)
-- Aktivitäten: Art eindeutiger Trainings aus Health Connect selbst zuordnen (1.120.233.78, Issue #248)
-- Zeitleiste: Art auch bei Trainings nur aus Health Connect (1.120.234.78, Issue #249)
+- Rezept als Text: Löffelgewichte je Zutat (USDA) (1.120.235.78, Issue #250)
+- Körperwaage Arboleaf CS10P fest eingebaut (1.121.235.78, Issue #254)
 
 ## Installieren
 
@@ -64,6 +62,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.120.234.78 | 306 | `fd4ceae35986a8573eafe1585ac4c9736392fb3f0c2e0a85581e6cfd3c64a963` |
 | 1.120.230.78 | 305 | `6ecc3a97c76e5893ec6b2fea4d1c3cf3bd5054761102dc1f6f6b67965d072236` |
 | 1.117.216.76 | 304 | `a1f20155951f1dff4d9409dc3b039f9329c19a283f9b0b98aaa5ce009d190e4a` |
 | 1.117.212.76 | 303 | `ee08e6b0198f9ff209a28fcf8408e298c67c555651ea2fb31406a36001a55e6c` |
