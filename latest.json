@@ -1,11 +1,18 @@
 {
-  "version": "1.121.235.78",
-  "build": 307,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.235.78.apk",
-  "sha256": "9ce0dc45b70fcecb5d8dd820b97d00cc4419cac2bf30051ef67c654da324bc95",
+  "version": "1.121.236.78",
+  "build": 308,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.236.78.apk",
+  "sha256": "8de1daf36758d24b1e389140c9031e908defbd3b02495bf4eb91c6225139f4bb",
   "date": "2026-12-22",
-  "commit": "4a5a34f7733aab21b851f3dc612c060733e0cb52",
+  "commit": "cad2e192b1fa331ecfcc816bf635df163b7e5d8f",
   "history": [
+    {
+      "build": 308,
+      "version": "1.121.236.78",
+      "neu": [
+        "Kantine: Gerichte vom Aushang 22.12.2026 (1.121.236.78, Issue #255)"
+      ]
+    },
     {
       "build": 307,
       "version": "1.121.235.78",
@@ -270,17 +277,6 @@
       "version": "1.99.177.67",
       "neu": [
         "Ratgeber Gehstützen: Bild zur Treppe mit Handlauf (1.99.177.67)"
-      ]
-    },
-    {
-      "build": 276,
-      "version": "1.99.176.67",
-      "neu": [
-        "Lebensmittelgruppen: Tipp auf eine Gruppe zeigt, was dazu zählt (1.99.174.65)",
-        "Feedback: Issue 14 wie Issue 7 nachträglich zuordnen (1.99.175.65)",
-        "Ratgeber Gehstützen: Belastung ärztlich, zweite Stütze auf der Treppe (1.99.176.65)",
-        "Glocke: Zahl bei sehr großer Schrift nicht mehr abgeschnitten (1.99.176.66)",
-        "Feedback-Stand: verständliche Meldung bei älterem Vermittler (1.99.176.67)"
       ]
     }
   ]
