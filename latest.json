@@ -1,11 +1,18 @@
 {
-  "version": "1.121.239.78",
-  "build": 310,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.239.78.apk",
-  "sha256": "138f6daf257cdeff7a971a56f47f4164fb80a8e1b63d2bb994c4e9ee829867a8",
+  "version": "1.121.240.78",
+  "build": 311,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.240.78.apk",
+  "sha256": "86252d7cbd1ba71347d6aeea0c18317b27750c01ecfce5a609bac8be697a90b7",
   "date": "2026-12-22",
-  "commit": "16fa10f8a44343e03fdc1d08127d579f52d5bfd2",
+  "commit": "36a42a080b36133b0e6e9c042fb0fc22cf06c5d0",
   "history": [
+    {
+      "build": 311,
+      "version": "1.121.240.78",
+      "neu": [
+        "Körperwaage: Figur mit den Werten je Körperteil (1.121.240.78, Issue #259)"
+      ]
+    },
     {
       "build": 310,
       "version": "1.121.239.78",
@@ -271,13 +278,6 @@
       "version": "1.100.178.68",
       "neu": [
         "Im Hintergrund erlauben: Abfrage beim Start und Hinweis unter Erinnerungen (1.100.178.68)"
-      ]
-    },
-    {
-      "build": 279,
-      "version": "1.99.178.68",
-      "neu": [
-        "Erinnerungen kommen auch im Ruhezustand des Smartphones (1.99.178.68)"
       ]
     }
   ]

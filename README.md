@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.121.239.78 | 310 | [VitalDiary-1.121.239.78.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.239.78.apk) | `138f6daf257cdeff7a971a56f47f4164fb80a8e1b63d2bb994c4e9ee829867a8` |
+| 1.121.240.78 | 311 | [VitalDiary-1.121.240.78.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.240.78.apk) | `86252d7cbd1ba71347d6aeea0c18317b27750c01ecfce5a609bac8be697a90b7` |
 
 Stand: 22.12.2026
 
@@ -20,7 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Körperwaage: Quelle des Grundumsatzes Cunningham 1991 (1.121.239.78, Issue #258)
+- Körperwaage: Figur mit den Werten je Körperteil (1.121.240.78, Issue #259)
 
 ## Installieren
 
@@ -61,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.121.239.78 | 310 | `138f6daf257cdeff7a971a56f47f4164fb80a8e1b63d2bb994c4e9ee829867a8` |
 | 1.121.238.78 | 309 | `b1c11979a87c4d62b96a804a15cb780ba1ffe737ae13f94fece11d557a4789a5` |
 | 1.121.236.78 | 308 | `8de1daf36758d24b1e389140c9031e908defbd3b02495bf4eb91c6225139f4bb` |
 | 1.121.235.78 | 307 | `9ce0dc45b70fcecb5d8dd820b97d00cc4419cac2bf30051ef67c654da324bc95` |
