@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.126.257.80 | 314 | [VitalDiary-1.126.257.80.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.126.257.80.apk) | `c26223d1dde41b778ad71ab26200d2064febca3fa88f811d466cf8bdc4faa2d1` |
+| 1.127.259.86 | 315 | [VitalDiary-1.127.259.86.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.127.259.86.apk) | `047cd641c249eff885d3d60e3945815eea1ddecb2aeacf3f7702e4d032b85226` |
 
 Stand: 23.12.2026
 
@@ -20,22 +20,15 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Lebensmittelgruppen: Erklärung der Mengen im ⓘ, ⓘ oben neben dem Text (1.122.248.78, Issue #269)
-- Tagebuch: Erklärungen zu Nährwerten und Nachtruhe hinter Infolinks (1.122.249.78, Issue #270)
-- Tagebuch: Infolinks bei sehr großer Schrift ohne Umbruch mitten im Wort (1.122.249.79, Issue #270)
-- Gesundheit: Erklärungen zu Energiebilanz und Tageszielen hinter Infolinks (1.122.250.79, Issue #270)
-- Mehr: Erklärungen hinter Infolinks (1.122.251.79, Issue #270)
-- Viszeralfett nach Samouda 2013: Umschalten zwischen Wert laut Studie und Schätzwert (1.123.251.79, Issue #268)
-- Assistent: Erklärung zur Ansicht des Tagebuchs hinter dem ? (1.123.252.79, Issue #270)
-- Dialoge: Erklärungen zu Mahlzeit, Gruppen und Nährwerten hinter Infolinks (1.123.253.79, Issue #270)
-- Viszeralfett und Körperwaage: Erklärungen hinter Infolinks (1.123.254.79, Issue #270)
-- Körperwaage: alle Werte der Messung speichern (1.124.254.79, Issue #271)
-- Körperwaage: Figur im Fenster immer, fehlende Werte als k.A. (1.124.255.79, Issue #272)
-- Körperwaage: Ergebniskarte bei größter Schrift ohne Umbruch mitten im Wort (1.124.255.80, Issue #273)
-- Hilfe: Einführung in die App erneut ansehen (1.125.255.80, Issue #275)
-- Einführung und Einrichtung im Vollbild (1.125.256.80, Issue #276)
-- Gesundheit: Abschnitte Gewicht und Zusammensetzung mit Figur der Waage (1.126.256.80, Issue #274)
-- Einführung und Einrichtung auf heutigem Stand (1.126.257.80, Issue #277)
+- Größte Schrift: nichtlineare Skalierung auch mit dem Faktor der App (1.126.257.81, Issue #278)
+- Größte Schrift: Tagebuch ohne Umbruch mitten im Wort (1.126.257.82, Issue #278)
+- Größte Schrift: Dialoge mit dem Schriftfaktor der App (1.126.257.83, Issue #278)
+- Viszeralfett nach Samouda: Oberschenkelpaar von einem anderen Tag zählt im Verlauf (1.126.258.83, Issue #280)
+- PDF und Werte ausblenden: eigene Auswahl „Zusammensetzung“ (1.127.258.83, Issue #281)
+- Größte Schrift: Gesundheit ohne Schieben und Überlagern (1.127.258.84, Issue #278)
+- Größte Schrift: Mehr, Sperre und PIN ohne Umbruch mitten im Wort (1.127.258.85, Issue #278)
+- Sicherung einrichten nach dem ersten Start im Vollbild (1.127.259.85, Issue #279)
+- Viszeralfett nach Samouda: „Aktuell“ nach der Regel des Verlaufs (1.127.259.86, Issue #282)
 
 ## Installieren
 
@@ -76,6 +69,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.126.257.80 | 314 | `c26223d1dde41b778ad71ab26200d2064febca3fa88f811d466cf8bdc4faa2d1` |
 | 1.122.247.78 | 313 | `e0665f6044f69ab55c2d771696a466052aafd4164bdf04b3ed5a0bcc57d1536c` |
 | 1.122.246.78 | 312 | `db4334ce64e01ef8a17f8efdd1c3e9d8e64deec615b245cd7dbcc0747f7f36bf` |
 | 1.121.240.78 | 311 | `86252d7cbd1ba71347d6aeea0c18317b27750c01ecfce5a609bac8be697a90b7` |

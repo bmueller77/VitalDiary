@@ -1,11 +1,26 @@
 {
-  "version": "1.126.257.80",
-  "build": 314,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.126.257.80.apk",
-  "sha256": "c26223d1dde41b778ad71ab26200d2064febca3fa88f811d466cf8bdc4faa2d1",
+  "version": "1.127.259.86",
+  "build": 315,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.127.259.86.apk",
+  "sha256": "047cd641c249eff885d3d60e3945815eea1ddecb2aeacf3f7702e4d032b85226",
   "date": "2026-12-23",
-  "commit": "b2b0f0f8e30c1ffcc5a73c2625bc7c2628f4ede9",
+  "commit": "5df70b3592460b485a2fc7738ebd875b49093afc",
   "history": [
+    {
+      "build": 315,
+      "version": "1.127.259.86",
+      "neu": [
+        "Größte Schrift: nichtlineare Skalierung auch mit dem Faktor der App (1.126.257.81, Issue #278)",
+        "Größte Schrift: Tagebuch ohne Umbruch mitten im Wort (1.126.257.82, Issue #278)",
+        "Größte Schrift: Dialoge mit dem Schriftfaktor der App (1.126.257.83, Issue #278)",
+        "Viszeralfett nach Samouda: Oberschenkelpaar von einem anderen Tag zählt im Verlauf (1.126.258.83, Issue #280)",
+        "PDF und Werte ausblenden: eigene Auswahl „Zusammensetzung“ (1.127.258.83, Issue #281)",
+        "Größte Schrift: Gesundheit ohne Schieben und Überlagern (1.127.258.84, Issue #278)",
+        "Größte Schrift: Mehr, Sperre und PIN ohne Umbruch mitten im Wort (1.127.258.85, Issue #278)",
+        "Sicherung einrichten nach dem ersten Start im Vollbild (1.127.259.85, Issue #279)",
+        "Viszeralfett nach Samouda: „Aktuell“ nach der Regel des Verlaufs (1.127.259.86, Issue #282)"
+      ]
+    },
     {
       "build": 314,
       "version": "1.126.257.80",
@@ -289,13 +304,6 @@
       "version": "1.102.182.69",
       "neu": [
         "Demodaten: drei Medikamente, Erkältung, Orte, Empfänger (1.102.182.69)"
-      ]
-    },
-    {
-      "build": 285,
-      "version": "1.102.181.69",
-      "neu": [
-        "Ratgeber Heben und Tragen: Bildfolge als Raster 2 × 2 (1.102.181.69)"
       ]
     }
   ]
