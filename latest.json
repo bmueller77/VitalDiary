@@ -1,11 +1,33 @@
 {
-  "version": "1.122.247.78",
-  "build": 313,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.122.247.78.apk",
-  "sha256": "e0665f6044f69ab55c2d771696a466052aafd4164bdf04b3ed5a0bcc57d1536c",
+  "version": "1.126.257.80",
+  "build": 314,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.126.257.80.apk",
+  "sha256": "c26223d1dde41b778ad71ab26200d2064febca3fa88f811d466cf8bdc4faa2d1",
   "date": "2026-12-23",
-  "commit": "094341bd814029358431d6352cc59fa0eefc3a2c",
+  "commit": "b2b0f0f8e30c1ffcc5a73c2625bc7c2628f4ede9",
   "history": [
+    {
+      "build": 314,
+      "version": "1.126.257.80",
+      "neu": [
+        "Lebensmittelgruppen: Erklärung der Mengen im ⓘ, ⓘ oben neben dem Text (1.122.248.78, Issue #269)",
+        "Tagebuch: Erklärungen zu Nährwerten und Nachtruhe hinter Infolinks (1.122.249.78, Issue #270)",
+        "Tagebuch: Infolinks bei sehr großer Schrift ohne Umbruch mitten im Wort (1.122.249.79, Issue #270)",
+        "Gesundheit: Erklärungen zu Energiebilanz und Tageszielen hinter Infolinks (1.122.250.79, Issue #270)",
+        "Mehr: Erklärungen hinter Infolinks (1.122.251.79, Issue #270)",
+        "Viszeralfett nach Samouda 2013: Umschalten zwischen Wert laut Studie und Schätzwert (1.123.251.79, Issue #268)",
+        "Assistent: Erklärung zur Ansicht des Tagebuchs hinter dem ? (1.123.252.79, Issue #270)",
+        "Dialoge: Erklärungen zu Mahlzeit, Gruppen und Nährwerten hinter Infolinks (1.123.253.79, Issue #270)",
+        "Viszeralfett und Körperwaage: Erklärungen hinter Infolinks (1.123.254.79, Issue #270)",
+        "Körperwaage: alle Werte der Messung speichern (1.124.254.79, Issue #271)",
+        "Körperwaage: Figur im Fenster immer, fehlende Werte als k.A. (1.124.255.79, Issue #272)",
+        "Körperwaage: Ergebniskarte bei größter Schrift ohne Umbruch mitten im Wort (1.124.255.80, Issue #273)",
+        "Hilfe: Einführung in die App erneut ansehen (1.125.255.80, Issue #275)",
+        "Einführung und Einrichtung im Vollbild (1.125.256.80, Issue #276)",
+        "Gesundheit: Abschnitte Gewicht und Zusammensetzung mit Figur der Waage (1.126.256.80, Issue #274)",
+        "Einführung und Einrichtung auf heutigem Stand (1.126.257.80, Issue #277)"
+      ]
+    },
     {
       "build": 313,
       "version": "1.122.247.78",
@@ -274,14 +296,6 @@
       "version": "1.102.181.69",
       "neu": [
         "Ratgeber Heben und Tragen: Bildfolge als Raster 2 × 2 (1.102.181.69)"
-      ]
-    },
-    {
-      "build": 284,
-      "version": "1.102.180.69",
-      "neu": [
-        "Ratgeber: Texte lassen sich markieren und kopieren (1.102.179.69)",
-        "Ratgeber Liegen und Aufstehen: zwei Arten mit allen Schritten (1.102.180.69)"
       ]
     }
   ]
