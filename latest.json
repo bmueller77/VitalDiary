@@ -1,11 +1,18 @@
 {
-  "version": "1.122.246.78",
-  "build": 312,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.122.246.78.apk",
-  "sha256": "db4334ce64e01ef8a17f8efdd1c3e9d8e64deec615b245cd7dbcc0747f7f36bf",
+  "version": "1.122.247.78",
+  "build": 313,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.122.247.78.apk",
+  "sha256": "e0665f6044f69ab55c2d771696a466052aafd4164bdf04b3ed5a0bcc57d1536c",
   "date": "2026-12-23",
-  "commit": "bbb7c1ce84466b71144a1310503c76a147feb68b",
+  "commit": "094341bd814029358431d6352cc59fa0eefc3a2c",
   "history": [
+    {
+      "build": 313,
+      "version": "1.122.247.78",
+      "neu": [
+        "Gesundheit › Viszeralfett: Fläche nach Samouda 2013 mit Verlauf (1.122.247.78, Issue #265)"
+      ]
+    },
     {
       "build": 312,
       "version": "1.122.246.78",
@@ -275,15 +282,6 @@
       "neu": [
         "Ratgeber: Texte lassen sich markieren und kopieren (1.102.179.69)",
         "Ratgeber Liegen und Aufstehen: zwei Arten mit allen Schritten (1.102.180.69)"
-      ]
-    },
-    {
-      "build": 282,
-      "version": "1.102.178.69",
-      "neu": [
-        "Play-Version: ohne Update-Prüfung, QR-Code zu Google Play (1.101.178.68)",
-        "Datenschutzerklärung in der App unter Mehr (1.102.178.68)",
-        "Datenschutzerklärung fehlte in der APK (1.102.178.69)"
       ]
     }
   ]

@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.122.246.78 | 312 | [VitalDiary-1.122.246.78.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.122.246.78.apk) | `db4334ce64e01ef8a17f8efdd1c3e9d8e64deec615b245cd7dbcc0747f7f36bf` |
+| 1.122.247.78 | 313 | [VitalDiary-1.122.247.78.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.122.247.78.apk) | `e0665f6044f69ab55c2d771696a466052aafd4164bdf04b3ed5a0bcc57d1536c` |
 
 Stand: 23.12.2026
 
@@ -20,13 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Körperwaage: Ergebnisse auf dem Display der Waage (1.122.240.78, Issue #260)
-- Körperwaage: Rumpf nur in der Summe, Hinweis zur Abweichung, Quittung für jedes B1 (1.122.241.78, Issue #261)
-- Körperwaage: Muskelmasse und Protein in der Ergebniskarte (1.122.242.78, Issue #262)
-- Körperumfänge: Oberschenkel oben messen, direkt unter der Gesäßfalte (1.122.243.78, Issue #267)
-- Körperwaage: Viszeralfett aus Körperumfängen nach Samouda 2013 (1.122.244.78, Issue #263)
-- Körperumfänge: Schaubild mit weiblicher und männlicher Silhouette (1.122.245.78, Issue #266)
-- Körperwaage: fehlende Werte als „k.A.“ mit Grund, Karte nach den Fähigkeiten der Waage (1.122.246.78, Issue #264)
+- Gesundheit › Viszeralfett: Fläche nach Samouda 2013 mit Verlauf (1.122.247.78, Issue #265)
 
 ## Installieren
 
@@ -67,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.122.246.78 | 312 | `db4334ce64e01ef8a17f8efdd1c3e9d8e64deec615b245cd7dbcc0747f7f36bf` |
 | 1.121.240.78 | 311 | `86252d7cbd1ba71347d6aeea0c18317b27750c01ecfce5a609bac8be697a90b7` |
 | 1.121.239.78 | 310 | `138f6daf257cdeff7a971a56f47f4164fb80a8e1b63d2bb994c4e9ee829867a8` |
 | 1.121.238.78 | 309 | `b1c11979a87c4d62b96a804a15cb780ba1ffe737ae13f94fece11d557a4789a5` |
