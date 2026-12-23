@@ -1,11 +1,24 @@
 {
-  "version": "1.121.240.78",
-  "build": 311,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.121.240.78.apk",
-  "sha256": "86252d7cbd1ba71347d6aeea0c18317b27750c01ecfce5a609bac8be697a90b7",
-  "date": "2026-12-22",
-  "commit": "36a42a080b36133b0e6e9c042fb0fc22cf06c5d0",
+  "version": "1.122.246.78",
+  "build": 312,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.122.246.78.apk",
+  "sha256": "db4334ce64e01ef8a17f8efdd1c3e9d8e64deec615b245cd7dbcc0747f7f36bf",
+  "date": "2026-12-23",
+  "commit": "bbb7c1ce84466b71144a1310503c76a147feb68b",
   "history": [
+    {
+      "build": 312,
+      "version": "1.122.246.78",
+      "neu": [
+        "Körperwaage: Ergebnisse auf dem Display der Waage (1.122.240.78, Issue #260)",
+        "Körperwaage: Rumpf nur in der Summe, Hinweis zur Abweichung, Quittung für jedes B1 (1.122.241.78, Issue #261)",
+        "Körperwaage: Muskelmasse und Protein in der Ergebniskarte (1.122.242.78, Issue #262)",
+        "Körperumfänge: Oberschenkel oben messen, direkt unter der Gesäßfalte (1.122.243.78, Issue #267)",
+        "Körperwaage: Viszeralfett aus Körperumfängen nach Samouda 2013 (1.122.244.78, Issue #263)",
+        "Körperumfänge: Schaubild mit weiblicher und männlicher Silhouette (1.122.245.78, Issue #266)",
+        "Körperwaage: fehlende Werte als „k.A.“ mit Grund, Karte nach den Fähigkeiten der Waage (1.122.246.78, Issue #264)"
+      ]
+    },
     {
       "build": 311,
       "version": "1.121.240.78",
@@ -271,13 +284,6 @@
         "Play-Version: ohne Update-Prüfung, QR-Code zu Google Play (1.101.178.68)",
         "Datenschutzerklärung in der App unter Mehr (1.102.178.68)",
         "Datenschutzerklärung fehlte in der APK (1.102.178.69)"
-      ]
-    },
-    {
-      "build": 280,
-      "version": "1.100.178.68",
-      "neu": [
-        "Im Hintergrund erlauben: Abfrage beim Start und Hinweis unter Erinnerungen (1.100.178.68)"
       ]
     }
   ]
