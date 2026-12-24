@@ -1,11 +1,21 @@
 {
-  "version": "1.130.284.95",
-  "build": 319,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.284.95.apk",
-  "sha256": "63fe8066f18dccaa282929aaebaaf83eb5bb43a4776d05a80c1f1d72725d302a",
+  "version": "1.130.286.97",
+  "build": 320,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.97.apk",
+  "sha256": "a07d4f958982e86181b97e2bd5aa00914aa7fa0e13b7cd1a86023b47d5b3dc27",
   "date": "2026-12-24",
-  "commit": "c4dd19323187d417f8849516c04cce579aa9bbaf",
+  "commit": "ca23cdbfdb9054c5d9693ff215c62f2f0d343657",
   "history": [
+    {
+      "build": 320,
+      "version": "1.130.286.97",
+      "neu": [
+        "Zeitleiste stürzt mit Befinden am Tag nicht mehr ab (1.130.284.96, Issue #316)",
+        "Befinden: ein Symbol überall (1.130.285.96, Issue #314)",
+        "Karte Ernährungspyramide: Wert in eigener Zeile (1.130.286.96, Issue #315)",
+        "Ernährungspyramide: Titel trennt bei größter Schrift mit Bindestrich (1.130.286.97, Issue #317)"
+      ]
+    },
     {
       "build": 319,
       "version": "1.130.284.95",
@@ -312,13 +322,6 @@
         "Hinweis „Medikamente“ nennt nicht mehr, was entfernt wurde (1.112.191.73, Issue #201)",
         "Texte: „Button“ statt „Knopf“ (1.112.192.73, Issue #202)",
         "Medikamente: Kapsel (💊) statt Dose als Symbol (1.112.193.73, Issue #203)"
-      ]
-    },
-    {
-      "build": 290,
-      "version": "1.112.190.73",
-      "neu": [
-        "Foto je Medikament, Dialog „Medikamenteneinnahme“ (1.112.190.73, Issue #85)"
       ]
     }
   ]

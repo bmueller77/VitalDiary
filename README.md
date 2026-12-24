@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.130.284.95 | 319 | [VitalDiary-1.130.284.95.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.284.95.apk) | `63fe8066f18dccaa282929aaebaaf83eb5bb43a4776d05a80c1f1d72725d302a` |
+| 1.130.286.97 | 320 | [VitalDiary-1.130.286.97.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.97.apk) | `a07d4f958982e86181b97e2bd5aa00914aa7fa0e13b7cd1a86023b47d5b3dc27` |
 
 Stand: 24.12.2026
 
@@ -20,8 +20,10 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Details zu Trainings aus Health Connect (1.130.283.95, Issue #312)
-- Mehr: Reiter zum Wischen (1.130.284.95, Issue #311)
+- Zeitleiste stürzt mit Befinden am Tag nicht mehr ab (1.130.284.96, Issue #316)
+- Befinden: ein Symbol überall (1.130.285.96, Issue #314)
+- Karte Ernährungspyramide: Wert in eigener Zeile (1.130.286.96, Issue #315)
+- Ernährungspyramide: Titel trennt bei größter Schrift mit Bindestrich (1.130.286.97, Issue #317)
 
 ## Installieren
 
@@ -62,6 +64,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.130.284.95 | 319 | `63fe8066f18dccaa282929aaebaaf83eb5bb43a4776d05a80c1f1d72725d302a` |
 | 1.129.283.95 | 318 | `499209cf768e5badd0486a7864ca5487aa536b00edfcbf9d3149d7946973e462` |
 | 1.128.277.94 | 317 | `6d67665ef9f013f71916568f21135748e90ed45471d37e6703d728e2b45b66f4` |
 | 1.128.274.94 | 316 | `e6735dd9165b254fc1ac1168f643fb898c6d580f36a2ff76ea33d0bda7a53e21` |
