@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.128.274.94 | 316 | [VitalDiary-1.128.274.94.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.128.274.94.apk) | `e6735dd9165b254fc1ac1168f643fb898c6d580f36a2ff76ea33d0bda7a53e21` |
+| 1.128.277.94 | 317 | [VitalDiary-1.128.277.94.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.128.277.94.apk) | `6d67665ef9f013f71916568f21135748e90ed45471d37e6703d728e2b45b66f4` |
 
 Stand: 24.12.2026
 
@@ -20,30 +20,9 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Gesundheit: Reiter „Gewicht“ und eigener Reiter „Umfänge“ (1.127.260.86, Issue #284)
-- Körperwaage: Messung startet von selbst nach dem Verbinden (1.127.261.86, Issue #285)
-- Größte Schrift: Titel und Kopfband in voller Größe, Prüfung auf verkleinerte Schrift (1.127.262.86, Issue #283)
-- Größte Schrift: untere Leiste in voller Größe mit Silbentrennung (1.127.263.86, Issue #283)
-- Größte Schrift: Kalender der Medikamente als Liste statt kleiner Ziffern (1.127.264.86, Issue #283)
-- Größte Schrift: großer Wert unter Gesundheit in voller Größe (1.127.265.86, Issue #283)
-- Größte Schrift: Gewicht im Fenster der Körperwaage ohne Umbruch mitten im Wort (1.127.265.87, Issue #287)
-- Jetzt-Linie im Heft nicht über den Rand, Prüfung des aufgeklappten + (1.127.265.88, Issue #283)
-- Kalender der Medikamente bei System 2,0 wieder als Raster (1.127.265.89, Issue #283)
-- Körperwaage: Anleitung zur Haltung mit Bildern (1.127.266.89, Issue #286)
-- Gesundheit › Messwerte zeigt Werte aus Health Connect (1.127.266.90, Issue #288)
-- Tagebuch ohne Herkunft „Health Connect“ (1.127.267.90, Issue #289)
-- Verdauung: Buttons hart, normal, weich wieder in einer Reihe (1.127.267.91, Issue #290)
-- Große Schrift: nach Platz messen statt fester Schwelle (1.127.268.91, Issue #291)
-- Tagesplan: Karte Nachtruhe platzsparend (1.127.269.91, Issue #293)
-- MediClin-Kantine statt Kantine, ohne Plan und Wochentag (1.127.270.91, Issue #294)
-- Große Schrift: übrige Stellen nach Platz messen (1.127.271.91, Issue #295)
-- „Immer übernehmen“ für Schlafzeiten und Trainings aus Health Connect (1.128.271.91, Issue #292)
-- Körperwaage: keine Fachwerte auf der Oberfläche (1.128.272.91, Issue #297)
-- Treffer überschreibt kein vorhandenes Lebensmittel (1.128.272.92, Issue #296)
-- Körperwaage: Muskeln je Körperteil mit Veränderung und Seitenvergleich (1.128.273.92, Issue #297)
-- Körperwaage: ganzer Körper oben mit Einstufung (1.128.274.92, Issue #297)
-- Angepasster Treffer wird ein eigenes Lebensmittel (1.128.274.93, Issue #298)
-- Zutatenname bekommt bei großer Schrift die volle Breite (1.128.274.94, Issue #299)
+- Kopfband und untere Leiste flacher (1.128.275.94, Issue #300)
+- Untere Leiste: Rahmen der Ziele etwa 30 % breit (1.128.276.94, Issue #302)
+- Kopfband klappt beim Scrollen weg (1.128.277.94, Issue #301)
 
 ## Installieren
 
@@ -84,6 +63,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.128.274.94 | 316 | `e6735dd9165b254fc1ac1168f643fb898c6d580f36a2ff76ea33d0bda7a53e21` |
 | 1.127.259.86 | 315 | `047cd641c249eff885d3d60e3945815eea1ddecb2aeacf3f7702e4d032b85226` |
 | 1.126.257.80 | 314 | `c26223d1dde41b778ad71ab26200d2064febca3fa88f811d466cf8bdc4faa2d1` |
 | 1.122.247.78 | 313 | `e0665f6044f69ab55c2d771696a466052aafd4164bdf04b3ed5a0bcc57d1536c` |

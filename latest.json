@@ -1,11 +1,20 @@
 {
-  "version": "1.128.274.94",
-  "build": 316,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.128.274.94.apk",
-  "sha256": "e6735dd9165b254fc1ac1168f643fb898c6d580f36a2ff76ea33d0bda7a53e21",
+  "version": "1.128.277.94",
+  "build": 317,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.128.277.94.apk",
+  "sha256": "6d67665ef9f013f71916568f21135748e90ed45471d37e6703d728e2b45b66f4",
   "date": "2026-12-24",
-  "commit": "ea1318777ca290f280b0da33ff269beda8191f7e",
+  "commit": "0dc9c006ab0fbe370cea492dbe863479b73debd0",
   "history": [
+    {
+      "build": 317,
+      "version": "1.128.277.94",
+      "neu": [
+        "Kopfband und untere Leiste flacher (1.128.275.94, Issue #300)",
+        "Untere Leiste: Rahmen der Ziele etwa 30 % breit (1.128.276.94, Issue #302)",
+        "Kopfband klappt beim Scrollen weg (1.128.277.94, Issue #301)"
+      ]
+    },
     {
       "build": 316,
       "version": "1.128.274.94",
@@ -313,20 +322,6 @@
         "Wiederherstellen: Dokumente beim Zählen fehlender Dateien mitrechnen (1.108.184.72)",
         "Schlafkarte im Tagebuch kompakt: Dauer und Uhrzeiten in einer Zeile (1.108.185.72)",
         "Salatbar der Reha-Klinik in den Ergänzungen (1.108.186.72)"
-      ]
-    },
-    {
-      "build": 287,
-      "version": "1.106.184.71",
-      "neu": [
-        "Download-Version: Einladung zur Testphase bei Google Play (1.103.182.69)",
-        "Einladung zur Testphase ruht, bis Google Play freigibt (1.103.182.70)",
-        "Medikamente mit Einnahmeschema wie auf dem Medikationsplan (1.104.182.70)",
-        "Medikamente heute: eintragen statt abhaken, Knopf mit Tablette (1.105.182.70)",
-        "Erinnerung an Medikamente je Tageszeit mit Knopf „Eintragen“ (1.105.183.70)",
-        "Kalender und PDF: „nicht eingetragen“ und Höchstmenge (1.105.184.70)",
-        "Alte „nicht nötig“ bei Bedarf nicht als „nicht genommen“ zählen (1.105.184.71)",
-        "Dokumente nach Kategorien (1.106.184.71)"
       ]
     }
   ]
