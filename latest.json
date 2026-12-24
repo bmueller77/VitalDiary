@@ -1,11 +1,18 @@
 {
-  "version": "1.130.286.97",
-  "build": 320,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.97.apk",
-  "sha256": "a07d4f958982e86181b97e2bd5aa00914aa7fa0e13b7cd1a86023b47d5b3dc27",
+  "version": "1.130.286.98",
+  "build": 321,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.98.apk",
+  "sha256": "bbdc2bf16b73adec281e8fcec6537b69e580f29f59de05766633b6ed231df14e",
   "date": "2026-12-24",
-  "commit": "ca23cdbfdb9054c5d9693ff215c62f2f0d343657",
+  "commit": "68e1f886b989042b1597b6b21c9c51a783dac69a",
   "history": [
+    {
+      "build": 321,
+      "version": "1.130.286.98",
+      "neu": [
+        "Ernährungspyramide: Fleisch, Fisch, Ei mit Stückgewicht nach Menge (1.130.286.98, Issue #318)"
+      ]
+    },
     {
       "build": 320,
       "version": "1.130.286.97",
@@ -313,15 +320,6 @@
       "version": "1.112.194.73",
       "neu": [
         "Medikamenteneinnahme: weitere Medikamente aufklappbar, „Medikament hinzufügen“ (1.112.194.73, Issue #204)"
-      ]
-    },
-    {
-      "build": 291,
-      "version": "1.112.193.73",
-      "neu": [
-        "Hinweis „Medikamente“ nennt nicht mehr, was entfernt wurde (1.112.191.73, Issue #201)",
-        "Texte: „Button“ statt „Knopf“ (1.112.192.73, Issue #202)",
-        "Medikamente: Kapsel (💊) statt Dose als Symbol (1.112.193.73, Issue #203)"
       ]
     }
   ]
