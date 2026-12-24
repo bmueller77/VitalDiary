@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.130.286.98 | 321 | [VitalDiary-1.130.286.98.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.98.apk) | `bbdc2bf16b73adec281e8fcec6537b69e580f29f59de05766633b6ed231df14e` |
+| 1.130.286.99 | 322 | [VitalDiary-1.130.286.99.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.99.apk) | `064ceac0b08ab34ba3597a6144b2575e1711d6cbffd7e1b5968854759c8a0a06` |
 
 Stand: 24.12.2026
 
@@ -20,7 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Ernährungspyramide: Fleisch, Fisch, Ei mit Stückgewicht nach Menge (1.130.286.98, Issue #318)
+- Mengentabelle: Stückgewicht nicht von Beilagen (1.130.286.99, Issue #319)
 
 ## Installieren
 
@@ -61,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.130.286.98 | 321 | `bbdc2bf16b73adec281e8fcec6537b69e580f29f59de05766633b6ed231df14e` |
 | 1.130.286.97 | 320 | `a07d4f958982e86181b97e2bd5aa00914aa7fa0e13b7cd1a86023b47d5b3dc27` |
 | 1.130.284.95 | 319 | `63fe8066f18dccaa282929aaebaaf83eb5bb43a4776d05a80c1f1d72725d302a` |
 | 1.129.283.95 | 318 | `499209cf768e5badd0486a7864ca5487aa536b00edfcbf9d3149d7946973e462` |

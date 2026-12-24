@@ -1,11 +1,18 @@
 {
-  "version": "1.130.286.98",
-  "build": 321,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.98.apk",
-  "sha256": "bbdc2bf16b73adec281e8fcec6537b69e580f29f59de05766633b6ed231df14e",
+  "version": "1.130.286.99",
+  "build": 322,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.99.apk",
+  "sha256": "064ceac0b08ab34ba3597a6144b2575e1711d6cbffd7e1b5968854759c8a0a06",
   "date": "2026-12-24",
-  "commit": "68e1f886b989042b1597b6b21c9c51a783dac69a",
+  "commit": "548b3b814ae20b75e817f3465ec94dcd2bbf42f6",
   "history": [
+    {
+      "build": 322,
+      "version": "1.130.286.99",
+      "neu": [
+        "Mengentabelle: Stückgewicht nicht von Beilagen (1.130.286.99, Issue #319)"
+      ]
+    },
     {
       "build": 321,
       "version": "1.130.286.98",
@@ -313,13 +320,6 @@
       "version": "1.112.195.73",
       "neu": [
         "Tagebuch: + klappt auf mit den eingeschalteten Eintragsarten (1.112.195.73, Issue #205)"
-      ]
-    },
-    {
-      "build": 292,
-      "version": "1.112.194.73",
-      "neu": [
-        "Medikamenteneinnahme: weitere Medikamente aufklappbar, „Medikament hinzufügen“ (1.112.194.73, Issue #204)"
       ]
     }
   ]
