@@ -1,11 +1,19 @@
 {
-  "version": "1.129.283.95",
-  "build": 318,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.129.283.95.apk",
-  "sha256": "499209cf768e5badd0486a7864ca5487aa536b00edfcbf9d3149d7946973e462",
+  "version": "1.130.284.95",
+  "build": 319,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.284.95.apk",
+  "sha256": "63fe8066f18dccaa282929aaebaaf83eb5bb43a4776d05a80c1f1d72725d302a",
   "date": "2026-12-24",
-  "commit": "fc562d985a2bae2cd8669fe8ff26033b45de1163",
+  "commit": "c4dd19323187d417f8849516c04cce579aa9bbaf",
   "history": [
+    {
+      "build": 319,
+      "version": "1.130.284.95",
+      "neu": [
+        "Details zu Trainings aus Health Connect (1.130.283.95, Issue #312)",
+        "Mehr: Reiter zum Wischen (1.130.284.95, Issue #311)"
+      ]
+    },
     {
       "build": 318,
       "version": "1.129.283.95",
@@ -311,20 +319,6 @@
       "version": "1.112.190.73",
       "neu": [
         "Foto je Medikament, Dialog „Medikamenteneinnahme“ (1.112.190.73, Issue #85)"
-      ]
-    },
-    {
-      "build": 289,
-      "version": "1.111.190.73",
-      "neu": [
-        "Medikamente: „Anwendung bei“ statt „Wofür“ (1.108.187.72)",
-        "Texte: „optional“ statt „freiwillig“ (1.108.188.72)",
-        "Gesundheit › Diagnosen mit Grad der Behinderung und Pflegegrad (1.109.188.72)",
-        "Gesundheit und Mehr ohne Titelleiste auf der Übersicht (1.109.189.72)",
-        "Ratgeber „Grad der Behinderung“ und „Pflegegrad“ (1.109.190.72)",
-        "Insulin spritzen: Anwendungsart, Menge in I.E., letzter Blutzucker (1.110.190.72)",
-        "Packungsbeilagen je Medikament: Lupe und Zettel im Plan (1.111.190.72)",
-        "Sicherung läuft auch ohne Unterordner „fotos“ (1.111.190.73, Issue #26)"
       ]
     }
   ]

@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.129.283.95 | 318 | [VitalDiary-1.129.283.95.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.129.283.95.apk) | `499209cf768e5badd0486a7864ca5487aa536b00edfcbf9d3149d7946973e462` |
+| 1.130.284.95 | 319 | [VitalDiary-1.130.284.95.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.284.95.apk) | `63fe8066f18dccaa282929aaebaaf83eb5bb43a4776d05a80c1f1d72725d302a` |
 
 Stand: 24.12.2026
 
@@ -20,14 +20,8 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Grundumsatz aus eigenen Daten: Schalter, Frage im Tagebuch, Antwort je Tag (1.129.277.94, Issue #303)
-- Gesundheit: Reiter per Wischen wechseln (1.129.278.94, Issue #304)
-- Tagebuch: Symbole je Art und auf den Buttons (1.129.279.94, Issue #305)
-- „Ernährungspyramide“ statt „Lebensmittelgruppen“ (1.129.280.94, Issue #306)
-- Karte Ernährungspyramide: Stift statt „Korrigieren“ (1.129.281.94, Issue #307)
-- Warnung beim Ändern der eigenen Ernährungspyramide (1.129.282.94, Issue #308)
-- Karte Ernährungspyramide im Tagebuch anfangs zugeklappt (1.129.283.94, Issue #309)
-- Verdauung und Ins Bett: Zahl und Einheit zusammen (1.129.283.95, Issue #313)
+- Details zu Trainings aus Health Connect (1.130.283.95, Issue #312)
+- Mehr: Reiter zum Wischen (1.130.284.95, Issue #311)
 
 ## Installieren
 
@@ -68,6 +62,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.129.283.95 | 318 | `499209cf768e5badd0486a7864ca5487aa536b00edfcbf9d3149d7946973e462` |
 | 1.128.277.94 | 317 | `6d67665ef9f013f71916568f21135748e90ed45471d37e6703d728e2b45b66f4` |
 | 1.128.274.94 | 316 | `e6735dd9165b254fc1ac1168f643fb898c6d580f36a2ff76ea33d0bda7a53e21` |
 | 1.127.259.86 | 315 | `047cd641c249eff885d3d60e3945815eea1ddecb2aeacf3f7702e4d032b85226` |
