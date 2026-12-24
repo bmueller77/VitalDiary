@@ -1,11 +1,25 @@
 {
-  "version": "1.128.277.94",
-  "build": 317,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.128.277.94.apk",
-  "sha256": "6d67665ef9f013f71916568f21135748e90ed45471d37e6703d728e2b45b66f4",
+  "version": "1.129.283.95",
+  "build": 318,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.129.283.95.apk",
+  "sha256": "499209cf768e5badd0486a7864ca5487aa536b00edfcbf9d3149d7946973e462",
   "date": "2026-12-24",
-  "commit": "0dc9c006ab0fbe370cea492dbe863479b73debd0",
+  "commit": "fc562d985a2bae2cd8669fe8ff26033b45de1163",
   "history": [
+    {
+      "build": 318,
+      "version": "1.129.283.95",
+      "neu": [
+        "Grundumsatz aus eigenen Daten: Schalter, Frage im Tagebuch, Antwort je Tag (1.129.277.94, Issue #303)",
+        "Gesundheit: Reiter per Wischen wechseln (1.129.278.94, Issue #304)",
+        "Tagebuch: Symbole je Art und auf den Buttons (1.129.279.94, Issue #305)",
+        "„Ernährungspyramide“ statt „Lebensmittelgruppen“ (1.129.280.94, Issue #306)",
+        "Karte Ernährungspyramide: Stift statt „Korrigieren“ (1.129.281.94, Issue #307)",
+        "Warnung beim Ändern der eigenen Ernährungspyramide (1.129.282.94, Issue #308)",
+        "Karte Ernährungspyramide im Tagebuch anfangs zugeklappt (1.129.283.94, Issue #309)",
+        "Verdauung und Ins Bett: Zahl und Einheit zusammen (1.129.283.95, Issue #313)"
+      ]
+    },
     {
       "build": 317,
       "version": "1.128.277.94",
@@ -311,17 +325,6 @@
         "Insulin spritzen: Anwendungsart, Menge in I.E., letzter Blutzucker (1.110.190.72)",
         "Packungsbeilagen je Medikament: Lupe und Zettel im Plan (1.111.190.72)",
         "Sicherung läuft auch ohne Unterordner „fotos“ (1.111.190.73, Issue #26)"
-      ]
-    },
-    {
-      "build": 288,
-      "version": "1.108.186.72",
-      "neu": [
-        "Wiederherstellungsschlüssel mit den letzten vier Zeichen bestätigen (1.107.184.71)",
-        "Wiederherstellungsschlüssel im Passwortmanager speichern und holen (1.108.184.71)",
-        "Wiederherstellen: Dokumente beim Zählen fehlender Dateien mitrechnen (1.108.184.72)",
-        "Schlafkarte im Tagebuch kompakt: Dauer und Uhrzeiten in einer Zeile (1.108.185.72)",
-        "Salatbar der Reha-Klinik in den Ergänzungen (1.108.186.72)"
       ]
     }
   ]

@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.128.277.94 | 317 | [VitalDiary-1.128.277.94.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.128.277.94.apk) | `6d67665ef9f013f71916568f21135748e90ed45471d37e6703d728e2b45b66f4` |
+| 1.129.283.95 | 318 | [VitalDiary-1.129.283.95.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.129.283.95.apk) | `499209cf768e5badd0486a7864ca5487aa536b00edfcbf9d3149d7946973e462` |
 
 Stand: 24.12.2026
 
@@ -20,9 +20,14 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Kopfband und untere Leiste flacher (1.128.275.94, Issue #300)
-- Untere Leiste: Rahmen der Ziele etwa 30 % breit (1.128.276.94, Issue #302)
-- Kopfband klappt beim Scrollen weg (1.128.277.94, Issue #301)
+- Grundumsatz aus eigenen Daten: Schalter, Frage im Tagebuch, Antwort je Tag (1.129.277.94, Issue #303)
+- Gesundheit: Reiter per Wischen wechseln (1.129.278.94, Issue #304)
+- Tagebuch: Symbole je Art und auf den Buttons (1.129.279.94, Issue #305)
+- „Ernährungspyramide“ statt „Lebensmittelgruppen“ (1.129.280.94, Issue #306)
+- Karte Ernährungspyramide: Stift statt „Korrigieren“ (1.129.281.94, Issue #307)
+- Warnung beim Ändern der eigenen Ernährungspyramide (1.129.282.94, Issue #308)
+- Karte Ernährungspyramide im Tagebuch anfangs zugeklappt (1.129.283.94, Issue #309)
+- Verdauung und Ins Bett: Zahl und Einheit zusammen (1.129.283.95, Issue #313)
 
 ## Installieren
 
@@ -63,6 +68,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.128.277.94 | 317 | `6d67665ef9f013f71916568f21135748e90ed45471d37e6703d728e2b45b66f4` |
 | 1.128.274.94 | 316 | `e6735dd9165b254fc1ac1168f643fb898c6d580f36a2ff76ea33d0bda7a53e21` |
 | 1.127.259.86 | 315 | `047cd641c249eff885d3d60e3945815eea1ddecb2aeacf3f7702e4d032b85226` |
 | 1.126.257.80 | 314 | `c26223d1dde41b778ad71ab26200d2064febca3fa88f811d466cf8bdc4faa2d1` |
