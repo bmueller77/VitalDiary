@@ -10,9 +10,9 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.130.286.99 | 322 | [VitalDiary-1.130.286.99.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.99.apk) | `064ceac0b08ab34ba3597a6144b2575e1711d6cbffd7e1b5968854759c8a0a06` |
+| 1.130.286.103 | 323 | [VitalDiary-1.130.286.103.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.103.apk) | `97b827f00dffb8af7a52012c8d9ed2587f857dfeda4e4cce3fde149e434700cd` |
 
-Stand: 24.12.2026
+Stand: 25.12.2026
 
 **Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
 Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
@@ -20,7 +20,10 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Mengentabelle: Stückgewicht nicht von Beilagen (1.130.286.99, Issue #319)
+- Portion je Art nach dem Lebensmittel selbst (1.130.286.100, Issue #320)
+- Wortliste: Stichwörter in fremden Wörtern berichtigt (1.130.286.101, Issue #321)
+- Suppen als Teller mit 250 ml statt im Saftglas (1.130.286.102, Issue #322)
+- Wortliste: keine Stichwörter in fremden Wörtern (1.130.286.103, Issue #323)
 
 ## Installieren
 
@@ -61,6 +64,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.130.286.99 | 322 | `064ceac0b08ab34ba3597a6144b2575e1711d6cbffd7e1b5968854759c8a0a06` |
 | 1.130.286.98 | 321 | `bbdc2bf16b73adec281e8fcec6537b69e580f29f59de05766633b6ed231df14e` |
 | 1.130.286.97 | 320 | `a07d4f958982e86181b97e2bd5aa00914aa7fa0e13b7cd1a86023b47d5b3dc27` |
 | 1.130.284.95 | 319 | `63fe8066f18dccaa282929aaebaaf83eb5bb43a4776d05a80c1f1d72725d302a` |

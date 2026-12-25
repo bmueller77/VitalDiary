@@ -1,11 +1,21 @@
 {
-  "version": "1.130.286.99",
-  "build": 322,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.99.apk",
-  "sha256": "064ceac0b08ab34ba3597a6144b2575e1711d6cbffd7e1b5968854759c8a0a06",
-  "date": "2026-12-24",
-  "commit": "548b3b814ae20b75e817f3465ec94dcd2bbf42f6",
+  "version": "1.130.286.103",
+  "build": 323,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.103.apk",
+  "sha256": "97b827f00dffb8af7a52012c8d9ed2587f857dfeda4e4cce3fde149e434700cd",
+  "date": "2026-12-25",
+  "commit": "9729835b60e8d4b90f1bdbb577abb6c339459cc4",
   "history": [
+    {
+      "build": 323,
+      "version": "1.130.286.103",
+      "neu": [
+        "Portion je Art nach dem Lebensmittel selbst (1.130.286.100, Issue #320)",
+        "Wortliste: Stichwörter in fremden Wörtern berichtigt (1.130.286.101, Issue #321)",
+        "Suppen als Teller mit 250 ml statt im Saftglas (1.130.286.102, Issue #322)",
+        "Wortliste: keine Stichwörter in fremden Wörtern (1.130.286.103, Issue #323)"
+      ]
+    },
     {
       "build": 322,
       "version": "1.130.286.99",
@@ -313,13 +323,6 @@
       "neu": [
         "Tagebuch: Tabletten-Button links entfernt, Medikamente über das + (1.112.196.73, Issue #206)",
         "Lebensmittel: frischli Mousse au Chocolat ergänzt (1.112.197.73, Issue #207)"
-      ]
-    },
-    {
-      "build": 293,
-      "version": "1.112.195.73",
-      "neu": [
-        "Tagebuch: + klappt auf mit den eingeschalteten Eintragsarten (1.112.195.73, Issue #205)"
       ]
     }
   ]
