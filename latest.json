@@ -1,11 +1,28 @@
 {
-  "version": "1.130.286.103",
-  "build": 323,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.103.apk",
-  "sha256": "97b827f00dffb8af7a52012c8d9ed2587f857dfeda4e4cce3fde149e434700cd",
+  "version": "1.130.290.110",
+  "build": 324,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.290.110.apk",
+  "sha256": "a1be145f56da3ce4fa4db5cf2f2ff93f593f4b35c46c6479c7357b19aeef3dc7",
   "date": "2026-12-25",
-  "commit": "9729835b60e8d4b90f1bdbb577abb6c339459cc4",
+  "commit": "7e34fb69b09435999c6e3a403b3f11567863eca4",
   "history": [
+    {
+      "build": 324,
+      "version": "1.130.290.110",
+      "neu": [
+        "Ganze Würste zählen wie Fleisch mit 120 g (1.130.287.103, Issue #324)",
+        "Strichcode ohne Treffer: Meldung unter dem Suchfeld (1.130.287.104, Issue #325)",
+        "Suche: Petersilie und Käse vor anderen Lebensmitteln (1.130.287.105, Issue #251)",
+        "Einheit „Teller“ in der Auswahl (1.130.288.105, Issue #326)",
+        "Mengentabelle: Brühreis, Grützen und Fruchtgelee (1.130.288.106, Issue #327)",
+        "Nur erfundene Medikamentennamen in Tests und Beispielen (1.130.288.107, Issue #100)",
+        "Suche: allgemeine Lebensmittel vor Markenprodukten (1.130.289.107, Issue #330)",
+        "Aufschnitt ohne „wurst“ im Namen zählt wie Wurst (1.130.289.108, Issue #331)",
+        "Tagebuch bei größter Schrift: Tagauswahl bei Platzmangel in der Liste (1.130.289.109, Issue #310)",
+        "Versionsnummer bricht nur nach einem Punkt um (1.130.289.110, Issue #333)",
+        "Gerechnet wird nach Gramm: Obst, Gemüse und Getreide nach Gewicht (1.130.290.110, Issue #332)"
+      ]
+    },
     {
       "build": 323,
       "version": "1.130.286.103",
@@ -315,14 +332,6 @@
       "version": "1.112.198.73",
       "neu": [
         "Demodaten: Diagnosen und Vitamin D nur sonntags (1.112.198.73, Issue #209)"
-      ]
-    },
-    {
-      "build": 294,
-      "version": "1.112.197.73",
-      "neu": [
-        "Tagebuch: Tabletten-Button links entfernt, Medikamente über das + (1.112.196.73, Issue #206)",
-        "Lebensmittel: frischli Mousse au Chocolat ergänzt (1.112.197.73, Issue #207)"
       ]
     }
   ]

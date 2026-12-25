@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.130.286.103 | 323 | [VitalDiary-1.130.286.103.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.286.103.apk) | `97b827f00dffb8af7a52012c8d9ed2587f857dfeda4e4cce3fde149e434700cd` |
+| 1.130.290.110 | 324 | [VitalDiary-1.130.290.110.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.290.110.apk) | `a1be145f56da3ce4fa4db5cf2f2ff93f593f4b35c46c6479c7357b19aeef3dc7` |
 
 Stand: 25.12.2026
 
@@ -20,10 +20,17 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Portion je Art nach dem Lebensmittel selbst (1.130.286.100, Issue #320)
-- Wortliste: Stichwörter in fremden Wörtern berichtigt (1.130.286.101, Issue #321)
-- Suppen als Teller mit 250 ml statt im Saftglas (1.130.286.102, Issue #322)
-- Wortliste: keine Stichwörter in fremden Wörtern (1.130.286.103, Issue #323)
+- Ganze Würste zählen wie Fleisch mit 120 g (1.130.287.103, Issue #324)
+- Strichcode ohne Treffer: Meldung unter dem Suchfeld (1.130.287.104, Issue #325)
+- Suche: Petersilie und Käse vor anderen Lebensmitteln (1.130.287.105, Issue #251)
+- Einheit „Teller“ in der Auswahl (1.130.288.105, Issue #326)
+- Mengentabelle: Brühreis, Grützen und Fruchtgelee (1.130.288.106, Issue #327)
+- Nur erfundene Medikamentennamen in Tests und Beispielen (1.130.288.107, Issue #100)
+- Suche: allgemeine Lebensmittel vor Markenprodukten (1.130.289.107, Issue #330)
+- Aufschnitt ohne „wurst“ im Namen zählt wie Wurst (1.130.289.108, Issue #331)
+- Tagebuch bei größter Schrift: Tagauswahl bei Platzmangel in der Liste (1.130.289.109, Issue #310)
+- Versionsnummer bricht nur nach einem Punkt um (1.130.289.110, Issue #333)
+- Gerechnet wird nach Gramm: Obst, Gemüse und Getreide nach Gewicht (1.130.290.110, Issue #332)
 
 ## Installieren
 
@@ -64,6 +71,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.130.286.103 | 323 | `97b827f00dffb8af7a52012c8d9ed2587f857dfeda4e4cce3fde149e434700cd` |
 | 1.130.286.99 | 322 | `064ceac0b08ab34ba3597a6144b2575e1711d6cbffd7e1b5968854759c8a0a06` |
 | 1.130.286.98 | 321 | `bbdc2bf16b73adec281e8fcec6537b69e580f29f59de05766633b6ed231df14e` |
 | 1.130.286.97 | 320 | `a07d4f958982e86181b97e2bd5aa00914aa7fa0e13b7cd1a86023b47d5b3dc27` |
