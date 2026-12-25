@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.130.290.114 | 325 | [VitalDiary-1.130.290.114.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.290.114.apk) | `45f4bb6ac396f8742709017d7f828c1c29e925110cab9b3476412c9f4c087a29` |
+| 1.132.294.117 | 327 | [VitalDiary-1.132.294.117.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.132.294.117.apk) | `493d7f282d3dccb807ec87dd2e3b70afacc2bb72e4018c0bbcf32b869bec26d4` |
 
 Stand: 25.12.2026
 
@@ -20,10 +20,15 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Versionsnummer bleibt ganz, wenn sie in eine Zeile passt (1.130.290.111, Issue #333)
-- Gesundheit bei größter Schrift: Demo-Hinweis klappt mit dem Kopfband weg (1.130.290.112, Issue #334)
-- „Wie war der Tag?“ bei größter Schrift: „‹ Zurück“ über dem Titel (1.130.290.113, Issue #335)
-- Strichcode-Scanner liest kleine und entfernte Codes (1.130.290.114, Issue #329)
+- Gesundheit schließt unten an der unteren Leiste ab (1.130.290.115, Issue #337)
+- Demo-Daten: erfundener Name statt Vitamin (1.130.290.116, Issue #338)
+- Gramm am Posten: Spalte entry_items.grams mit Migration 48 → 49 (1.131.290.116, Issue #342)
+- Lebensmittel anlegen und anpassen: Fenster in drei Abschnitten (1.132.290.116, Issue #339)
+- Lebensmittel ändern: Frage „Auch frühere Einträge ändern?“ (1.132.291.116, Issue #340)
+- Gramm am Posten: gerechnet wird mit den Gramm am Posten (1.132.292.116, Issue #342)
+- Strichcode mit dem Lebensmittel speichern (1.132.293.116, Issue #341)
+- Gesundheit, Seiten eines Werts: Leiste bei Platzmangel in der Liste (1.132.293.117, Issue #336)
+- Gramm am Posten: Fenster „Menge“ mit Umschalter und „25 g“ am Posten (1.132.294.117, Issue #342)
 
 ## Installieren
 
@@ -64,6 +69,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.130.290.114 | 325 | `45f4bb6ac396f8742709017d7f828c1c29e925110cab9b3476412c9f4c087a29` |
 | 1.130.290.110 | 324 | `a1be145f56da3ce4fa4db5cf2f2ff93f593f4b35c46c6479c7357b19aeef3dc7` |
 | 1.130.286.103 | 323 | `97b827f00dffb8af7a52012c8d9ed2587f857dfeda4e4cce3fde149e434700cd` |
 | 1.130.286.99 | 322 | `064ceac0b08ab34ba3597a6144b2575e1711d6cbffd7e1b5968854759c8a0a06` |

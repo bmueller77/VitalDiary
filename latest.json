@@ -1,11 +1,26 @@
 {
-  "version": "1.130.290.114",
-  "build": 325,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.130.290.114.apk",
-  "sha256": "45f4bb6ac396f8742709017d7f828c1c29e925110cab9b3476412c9f4c087a29",
+  "version": "1.132.294.117",
+  "build": 327,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.132.294.117.apk",
+  "sha256": "493d7f282d3dccb807ec87dd2e3b70afacc2bb72e4018c0bbcf32b869bec26d4",
   "date": "2026-12-25",
-  "commit": "c9eeb80143cae4731dab9cabd1c7301d0c48472a",
+  "commit": "9131a006a56f8e868b1298cb5db883afb4330465",
   "history": [
+    {
+      "build": 327,
+      "version": "1.132.294.117",
+      "neu": [
+        "Gesundheit schließt unten an der unteren Leiste ab (1.130.290.115, Issue #337)",
+        "Demo-Daten: erfundener Name statt Vitamin (1.130.290.116, Issue #338)",
+        "Gramm am Posten: Spalte entry_items.grams mit Migration 48 → 49 (1.131.290.116, Issue #342)",
+        "Lebensmittel anlegen und anpassen: Fenster in drei Abschnitten (1.132.290.116, Issue #339)",
+        "Lebensmittel ändern: Frage „Auch frühere Einträge ändern?“ (1.132.291.116, Issue #340)",
+        "Gramm am Posten: gerechnet wird mit den Gramm am Posten (1.132.292.116, Issue #342)",
+        "Strichcode mit dem Lebensmittel speichern (1.132.293.116, Issue #341)",
+        "Gesundheit, Seiten eines Werts: Leiste bei Platzmangel in der Liste (1.132.293.117, Issue #336)",
+        "Gramm am Posten: Fenster „Menge“ mit Umschalter und „25 g“ am Posten (1.132.294.117, Issue #342)"
+      ]
+    },
     {
       "build": 325,
       "version": "1.130.290.114",
@@ -328,13 +343,6 @@
         "Suche: „Rote Bete“ und „Rote Beete“ finden dasselbe (1.114.198.74, Issue #215)",
         "Rote-Bete-Menü: Nüsse und Fett aus der Panade zugeordnet (1.114.198.75, Issue #216)",
         "Rote-Bete-Stick der Kantine als geschätzte Ergänzung (1.114.199.75, Issue #217)"
-      ]
-    },
-    {
-      "build": 296,
-      "version": "1.113.198.73",
-      "neu": [
-        "Gerichte mit Nährwerten je Portion, Kantinenmenüs (1.113.198.73, Issue #208)"
       ]
     }
   ]
