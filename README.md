@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.132.294.117 | 327 | [VitalDiary-1.132.294.117.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.132.294.117.apk) | `493d7f282d3dccb807ec87dd2e3b70afacc2bb72e4018c0bbcf32b869bec26d4` |
+| 1.133.301.120 | 328 | [VitalDiary-1.133.301.120.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.133.301.120.apk) | `7e4643a35d4bfb4b9260b3b6078149c22c42f2167a6627219793507129799883` |
 
 Stand: 25.12.2026
 
@@ -20,15 +20,17 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Gesundheit schließt unten an der unteren Leiste ab (1.130.290.115, Issue #337)
-- Demo-Daten: erfundener Name statt Vitamin (1.130.290.116, Issue #338)
-- Gramm am Posten: Spalte entry_items.grams mit Migration 48 → 49 (1.131.290.116, Issue #342)
-- Lebensmittel anlegen und anpassen: Fenster in drei Abschnitten (1.132.290.116, Issue #339)
-- Lebensmittel ändern: Frage „Auch frühere Einträge ändern?“ (1.132.291.116, Issue #340)
-- Gramm am Posten: gerechnet wird mit den Gramm am Posten (1.132.292.116, Issue #342)
-- Strichcode mit dem Lebensmittel speichern (1.132.293.116, Issue #341)
-- Gesundheit, Seiten eines Werts: Leiste bei Platzmangel in der Liste (1.132.293.117, Issue #336)
-- Gramm am Posten: Fenster „Menge“ mit Umschalter und „25 g“ am Posten (1.132.294.117, Issue #342)
+- Lebensmittel-Fenster: Gewicht in der Zeile mit den kcal, Herkunft des Gewichts mit ⓘ (1.132.295.117, Issue #346)
+- Salate als Portion statt Handvoll, Gewicht bleibt (1.132.296.117, Issue #347)
+- Blutdruckmessgerät OMRON RS7: Ablauf, Positivliste und Auswertung der Datensätze (1.133.296.117, Issue #348)
+- Blutdruckmessgerät OMRON RS7: Gerät, Merker „gesehen“ und Herkunft der Messungen in der Datenbank (1.133.297.117, Issue #348)
+- Dressings, Marinaden und Würzmischungen für Salat sind kein Salat (1.133.297.118, Issue #349)
+- Auch Salate mit „Stück“ bekommen „Portion“, Gewicht bleibt (1.133.298.118, Issue #349)
+- Satz zur Zählung verständlich, für jede Einheit gleich (1.133.299.118, Issue #349)
+- Namen der Markenprodukte ohne Preise (1.133.299.119, Issue #349)
+- Blutdruckmessgerät OMRON RS7: Koppeln und Abrufen per Bluetooth, Mehr › Geräte, Gesundheit und Hilfe (1.133.300.119, Issue #348)
+- Salatsoßen der Markenprodukte zählen nicht als Gemüse (1.133.300.120, Issue #350)
+- Blutdruckmessgerät: Hinweis-Bit beim Abruf anzeigen, vorübergehend (1.133.301.120, Issue #351)
 
 ## Installieren
 
@@ -69,6 +71,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.132.294.117 | 327 | `493d7f282d3dccb807ec87dd2e3b70afacc2bb72e4018c0bbcf32b869bec26d4` |
 | 1.130.290.114 | 325 | `45f4bb6ac396f8742709017d7f828c1c29e925110cab9b3476412c9f4c087a29` |
 | 1.130.290.110 | 324 | `a1be145f56da3ce4fa4db5cf2f2ff93f593f4b35c46c6479c7357b19aeef3dc7` |
 | 1.130.286.103 | 323 | `97b827f00dffb8af7a52012c8d9ed2587f857dfeda4e4cce3fde149e434700cd` |
