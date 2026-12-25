@@ -22,7 +22,7 @@ em { color: var(--muted); }
 </head>
 <body>
 <h1>Datenschutzerklärung für VitalDiary</h1>
-<p>Stand: 24. Dezember 2026</p>
+<p>Stand: 26. Dezember 2026</p>
 <p>VitalDiary ist ein Tagebuch für Ernährung und Gesundheit. Die App ist so gebaut, dass die Einträge das Smartphone nicht verlassen. Diese Erklärung beschreibt, welche Daten die App verarbeitet, wo sie liegen und in welchen Fällen doch etwas das Gerät verlässt.</p>
 <h2>1. Verantwortlich</h2>
 <p>Björn Müller<br>
@@ -34,7 +34,7 @@ E-Mail: <a href="mailto:vitaldiary@pm.me">vitaldiary@pm.me</a></p>
 <ul>
 <li>Alle Einträge liegen verschlüsselt auf dem Smartphone. Der Entwickler hat keinen Zugriff darauf.</li>
 <li>Es gibt kein Konto, keine Cloud der App, keine Werbung und keine Analyse- oder Tracking-Dienste.</li>
-<li>Ins Internet geht die App nur, wenn eine Rückmeldung an die Entwicklung abgeschickt oder deren Stand abgefragt wird (Abschnitt 5).</li>
+<li>Ins Internet geht die App nur, wenn eine Rückmeldung an die Entwicklung abgeschickt oder deren Stand abgefragt wird. Nach einer eigenen Rückmeldung geschieht das einmal am Tag von selbst, bis es ausgeschaltet wird (Abschnitt 5).</li>
 <li>Tagebuchdaten werden nie über das Internet gesendet.</li>
 </ul>
 <h2>3. Daten auf dem Smartphone</h2>
@@ -71,12 +71,14 @@ E-Mail: <a href="mailto:vitaldiary@pm.me">vitaldiary@pm.me</a></p>
 <ul>
 <li><strong>Was gesendet wird:</strong> die gewählte Art der Rückmeldung, die Zusammenfassung und der Text aus dem Formular. Ist „Technische Angaben anhängen“ gewählt, kommen App-Version, Android-Version sowie Hersteller und Modell des Smartphones dazu. Tagebuchdaten und Name werden nicht gesendet. Bitte keine Gesundheitsdaten oder andere persönliche Angaben in das Formular schreiben.</li>
 <li><strong>Kontakt für Rückfragen:</strong> Optional lässt sich ein Kontakt angeben, etwa eine E-Mail-Adresse, damit die Entwicklung bei Rückfragen antworten kann, zum Beispiel beim Einrichten eines Geräts. Er geht nur mit, wenn das Feld ausgefüllt ist, steht als eigene Zeile im Eintrag im nicht öffentlichen Projekt und wird nur für Rückfragen zu dieser Rückmeldung genutzt. Die App speichert ihn nicht.</li>
-<li><strong>Wann:</strong> nur beim Tipp auf „Absenden“.</li>
-<li><strong>Wohin:</strong> an einen Vermittlungsdienst bei Cloudflare, Inc. (Cloudflare Workers). Er legt daraus einen Eintrag (Issue) in einem nicht öffentlichen Projekt bei GitHub, Inc. an. Dort liest der Entwickler die Rückmeldung. Wie bei jeder Verbindung im Internet sieht Cloudflare dabei die IP-Adresse des Smartphones. Der Vermittlungsdienst nutzt sie kurz im Arbeitsspeicher, um zu viele Anfragen in kurzer Zeit abzuwehren, und speichert sie nicht.</li>
+<li><strong>Wann:</strong> Eine Rückmeldung wird nur beim Tipp auf „Absenden“ gesendet.</li>
+<li><strong>Wohin:</strong> an einen Vermittlungsdienst, der bei einem technischen Dienstleister für Hosting mit Sitz in den USA läuft. Er legt daraus einen Eintrag (Issue) in einem nicht öffentlichen Projekt bei GitHub, Inc. an. Dort liest der Entwickler die Rückmeldung. Wie bei jeder Verbindung im Internet sieht der Dienstleister dabei die IP-Adresse des Smartphones. Der Vermittlungsdienst nutzt sie kurz im Arbeitsspeicher, um zu viele Anfragen in kurzer Zeit abzuwehren, und speichert sie nicht.</li>
 <li><strong>Stand abrufen:</strong> Die App merkt sich Nummer und Prüfschlüssel der eigenen Rückmeldungen. Mit „Stand abrufen“ fragt sie beim Vermittlungsdienst ab, ob die Rückmeldung bearbeitet wurde, und lädt die Antwort der Entwicklung. Dabei gehen nur Nummer und Prüfschlüssel hinaus.</li>
+<li><strong>Neue Antworten melden:</strong> Damit eine Antwort nicht unbemerkt bleibt, fragt die App nach dem Absenden einmal am Tag von selbst nach, auch wenn sie gerade geschlossen ist. Dabei gehen ebenfalls nur Nummer und Prüfschlüssel hinaus, und der Dienstleister sieht die IP-Adresse. Ohne eigene Rückmeldung fragt die App nicht nach, ebenso nicht mehr, wenn eine Rückmeldung seit 30 Tagen erledigt ist. Der Schalter dafür steht unter Mehr › Feedback, ist schon vor dem Absenden zu sehen und lässt sich jederzeit ausschalten. Nummer, Prüfschlüssel und eine neue Antwort liegen dafür zusätzlich in einer verschlüsselten Datei auf dem Smartphone.</li>
+<li><strong>Links in Antworten:</strong> Eine Antwort kann Links enthalten. Erst ein Tipp darauf öffnet den Browser. Für die geöffnete Seite gilt deren Datenschutzerklärung.</li>
 <li><strong>Rechtsgrundlage:</strong> Einwilligung durch das Absenden (Art. 6 Abs. 1 lit. a DSGVO). Sie lässt sich jederzeit widerrufen, eine kurze Nachricht an die oben genannte Adresse genügt.</li>
 <li><strong>Speicherdauer:</strong> Rückmeldungen bleiben gespeichert, solange sie für die Weiterentwicklung gebraucht werden, und werden auf Wunsch gelöscht.</li>
-<li><strong>Übermittlung in die USA:</strong> Cloudflare und GitHub haben ihren Sitz in den USA. Beide sind nach dem EU-US Data Privacy Framework zertifiziert, das nach dem Beschluss der EU-Kommission ein angemessenes Schutzniveau sichert.</li>
+<li><strong>Übermittlung in die USA:</strong> Der technische Dienstleister und GitHub haben ihren Sitz in den USA. Beide sind nach dem EU-US Data Privacy Framework zertifiziert, das nach dem Beschluss der EU-Kommission ein angemessenes Schutzniveau sichert.</li>
 </ul>
 <h2>6. Health Connect</h2>
 <p>Auf Wunsch liest die App Daten aus Health Connect, der Gesundheitsplattform von Android. Jede Art wird nur gelesen, wenn sie unter Mehr › Health Connect eingeschaltet und in Health Connect freigegeben ist.</p>
