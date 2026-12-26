@@ -1,11 +1,24 @@
 {
-  "version": "1.140.315.143",
-  "build": 331,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.140.315.143.apk",
-  "sha256": "5030e2e0ca857038e4bb02f65d0163d5df1fcde4504a98dde2d7d670c41f0e1f",
+  "version": "1.140.319.146",
+  "build": 332,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.140.319.146.apk",
+  "sha256": "4a4428302b633d21d3e41b8b15b6384cf80ead4cf35d4b06585f438c18493b06",
   "date": "2026-12-26",
-  "commit": "8c3e9c0daf32f48e29d7921ca9db2c83e3f5a727",
+  "commit": "38c513e635f676ae92dbe125cb00a67efce193fe",
   "history": [
+    {
+      "build": 332,
+      "version": "1.140.319.146",
+      "neu": [
+        "Tagauswahl mit Pfeilen neben dem Datum, Datum bei wenig Platz kürzer (1.140.316.143, Issue #393)",
+        "Medikamentenkalender mit Pfeilen neben dem Monat (1.140.317.143, Issue #394)",
+        "Übernommene Schlafzeiten folgen Health Connect, wenn die Nacht später länger wird (1.140.317.144, Issue #395)",
+        "Schlafzeiten vor den Trainings übernehmen, Vorschlag erst danach zeigen (1.140.317.145, Issue #395)",
+        "Übernommene Trainings folgen Health Connect bei „Immer übernehmen“ (1.140.318.145, Issue #397)",
+        "Demo-Modus mit echten Medikamenten, Kurzinfos und erfundenen Dokumenten (1.140.319.145, Issue #398)",
+        "Hinterlegte Dokumente bei großer Schrift vollständig lesbar, Zahl am Zettel nicht mehr abgeschnitten (1.140.319.146, Issue #399)"
+      ]
+    },
     {
       "build": 331,
       "version": "1.140.315.143",
@@ -381,16 +394,6 @@
         "Ratgeber Rollstuhl: Bild zur Sitzposition (1.116.208.76, Issue #240)",
         "Mehr: Ratgeber ganz nach oben (1.116.209.76, Issue #241)",
         "Ratgeber-Bilder: Winkel nur laut Text, heller Rand unter den Markierungen (1.116.210.76, Issue #238)"
-      ]
-    },
-    {
-      "build": 301,
-      "version": "1.116.205.76",
-      "neu": [
-        "Mehr › Aktivitäten: Text mit Zweck vorneweg (1.115.203.76, Issue #227)",
-        "Mehr: Geschirr nach Gerichte, Texte zum Geschirr (1.115.204.76, Issue #228)",
-        "Mahlzeiten: „Zwischenmahlzeit“ statt „Snack“ (1.115.205.76, Issue #222)",
-        "Mahlzeiten: „Nachts“ und einstellbarer Beginn von Morgens (1.116.205.76, Issue #223)"
       ]
     }
   ]
