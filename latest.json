@@ -1,11 +1,47 @@
 {
-  "version": "1.133.301.120",
-  "build": 328,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.133.301.120.apk",
-  "sha256": "7e4643a35d4bfb4b9260b3b6078149c22c42f2167a6627219793507129799883",
-  "date": "2026-12-25",
-  "commit": "2d4734e972d49d1ec05ac6b1b223e904397ea680",
+  "version": "1.137.310.135",
+  "build": 329,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.137.310.135.apk",
+  "sha256": "1ed28b61bb9d6aecc8680a3a1936b8cb7b4db7e91d74b6aa76488b5900a3606c",
+  "date": "2026-12-26",
+  "commit": "42410493148b2845c81af4280a2dd183d8ca282a",
   "history": [
+    {
+      "build": 329,
+      "version": "1.137.310.135",
+      "neu": [
+        "Blutdruckmessgerät: Bewegung und unregelmäßiger Puls getrennt, auch in alten Notizen (1.133.302.120, Issue #367)",
+        "Blutdruckmessgerät: Texte nennen die Bereitschaft nach jeder Messung (1.133.303.120, Issue #368)",
+        "Hilfe: fünf Gruppen, Texte berichtigt und ergänzt (1.133.304.120, Issue #236)",
+        "Häufige Fragen berichtigt und ergänzt (1.133.305.120, Issue #236)",
+        "PDF-Bericht enthält den gerade eingegebenen Namen (1.133.305.121, Issue #354)",
+        "„Gibt es schon“ verwirft keine Eingaben mehr (1.133.305.122, Issue #355)",
+        "Neuer Eintrag: Suchtreffer über der Tastatur (1.133.305.123, Issue #356)",
+        "„Auch frühere Einträge ändern?“: bei größter Schrift mehr Platz für den Text (1.133.305.124, Issue #357)",
+        "„Menge in Gläsern“ statt „Menge in Gläser“ (1.133.305.125, Issue #358)",
+        "Eingabefenster: Statusleiste passend zum Design (1.133.305.126, Issue #359)",
+        "Mengen über 9999: Grund nennen, Grenze auch beim Gewicht je Einheit (1.133.305.127, Issue #360)",
+        "Lebensmittel: gelöschtes Gewicht bleibt gelöscht (1.133.305.128, Issue #361)",
+        "Lebensmittelliste ohne „1 g = 1,0 g“ (1.133.305.129, Issue #362)",
+        "Rezept als Text: „Mehl“ ist Weizenmehl, „1 EL Zucker“ hat ein Gewicht (1.133.305.130, Issue #363)",
+        "Medikamentenkalender: heute erst grün, wenn alles genommen ist (1.133.305.131, Issue #364)",
+        "Demo-Modus: Person mit Vor- und Nachnamen (1.133.305.132, Issue #365)",
+        "Eingabefenster: hohe Kopfleiste klappt beim Scrollen weg (1.133.306.132, Issue #366)",
+        "Blutdruckmessgerät Beurer BM 54 nach Bluetooth-Standard anbinden (Issue #369)",
+        "Aktuellen Stand von main übernommen (Version 1.134.306.132)",
+        "Aktivitäten im Tagebuch aufklappen, fehlende Trainingsdetails nachtragen (1.134.306.132, Issue #372)",
+        "Aktuellen Stand von main übernommen (Version 1.135.306.132)",
+        "Ratgeber: Bildschirmabstand und Frist der Pflegekasse berichtigt (1.135.306.133, Issue #235)",
+        "Alle Ratgeber gegliedert (1.135.307.133, Issue #235)",
+        "Günstige Körperfettwaagen nach Bluetooth-Standard anbinden (1.136.307.133, Issue #370)",
+        "Ratgeber Pflegegrad: Beginn der Leistungen genauer (1.136.307.134, Issue #235)",
+        "Ratgeber: sechs weitere Bilder (1.136.308.134)",
+        "Ratgeber Rollstuhl: Fußstützen im Bild sichtbar (1.136.308.135)",
+        "Links in Antworten auf Feedback antippbar (1.136.309.135, Issue #373)",
+        "Neue Antworten auf Feedback melden, mit Badge und Benachrichtigung (1.137.309.135, Issue #373)",
+        "Datenschutzerklärung und Hilfe: technischer Dienstleister statt Name (1.137.310.135, Issue #376)"
+      ]
+    },
     {
       "build": 328,
       "version": "1.133.301.120",
@@ -343,13 +379,6 @@
       "neu": [
         "Lupe sucht die Packungsbeilage beim PatientenInfo-Service (1.114.200.76, Issue #219)",
         "Mehr: „Zusätzlich im Tagebuch“ heißt „Funktionen“ (1.114.201.76, Issue #220)"
-      ]
-    },
-    {
-      "build": 298,
-      "version": "1.114.200.75",
-      "neu": [
-        "Mehr: „Ernährungspyramide“ mit „Sollwerte je Gruppe“ (1.114.200.75, Issue #218)"
       ]
     }
   ]

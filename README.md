@@ -10,9 +10,9 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.133.301.120 | 328 | [VitalDiary-1.133.301.120.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.133.301.120.apk) | `7e4643a35d4bfb4b9260b3b6078149c22c42f2167a6627219793507129799883` |
+| 1.137.310.135 | 329 | [VitalDiary-1.137.310.135.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.137.310.135.apk) | `1ed28b61bb9d6aecc8680a3a1936b8cb7b4db7e91d74b6aa76488b5900a3606c` |
 
-Stand: 25.12.2026
+Stand: 26.12.2026
 
 **Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
 Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
@@ -20,17 +20,36 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Lebensmittel-Fenster: Gewicht in der Zeile mit den kcal, Herkunft des Gewichts mit ⓘ (1.132.295.117, Issue #346)
-- Salate als Portion statt Handvoll, Gewicht bleibt (1.132.296.117, Issue #347)
-- Blutdruckmessgerät OMRON RS7: Ablauf, Positivliste und Auswertung der Datensätze (1.133.296.117, Issue #348)
-- Blutdruckmessgerät OMRON RS7: Gerät, Merker „gesehen“ und Herkunft der Messungen in der Datenbank (1.133.297.117, Issue #348)
-- Dressings, Marinaden und Würzmischungen für Salat sind kein Salat (1.133.297.118, Issue #349)
-- Auch Salate mit „Stück“ bekommen „Portion“, Gewicht bleibt (1.133.298.118, Issue #349)
-- Satz zur Zählung verständlich, für jede Einheit gleich (1.133.299.118, Issue #349)
-- Namen der Markenprodukte ohne Preise (1.133.299.119, Issue #349)
-- Blutdruckmessgerät OMRON RS7: Koppeln und Abrufen per Bluetooth, Mehr › Geräte, Gesundheit und Hilfe (1.133.300.119, Issue #348)
-- Salatsoßen der Markenprodukte zählen nicht als Gemüse (1.133.300.120, Issue #350)
-- Blutdruckmessgerät: Hinweis-Bit beim Abruf anzeigen, vorübergehend (1.133.301.120, Issue #351)
+- Blutdruckmessgerät: Bewegung und unregelmäßiger Puls getrennt, auch in alten Notizen (1.133.302.120, Issue #367)
+- Blutdruckmessgerät: Texte nennen die Bereitschaft nach jeder Messung (1.133.303.120, Issue #368)
+- Hilfe: fünf Gruppen, Texte berichtigt und ergänzt (1.133.304.120, Issue #236)
+- Häufige Fragen berichtigt und ergänzt (1.133.305.120, Issue #236)
+- PDF-Bericht enthält den gerade eingegebenen Namen (1.133.305.121, Issue #354)
+- „Gibt es schon“ verwirft keine Eingaben mehr (1.133.305.122, Issue #355)
+- Neuer Eintrag: Suchtreffer über der Tastatur (1.133.305.123, Issue #356)
+- „Auch frühere Einträge ändern?“: bei größter Schrift mehr Platz für den Text (1.133.305.124, Issue #357)
+- „Menge in Gläsern“ statt „Menge in Gläser“ (1.133.305.125, Issue #358)
+- Eingabefenster: Statusleiste passend zum Design (1.133.305.126, Issue #359)
+- Mengen über 9999: Grund nennen, Grenze auch beim Gewicht je Einheit (1.133.305.127, Issue #360)
+- Lebensmittel: gelöschtes Gewicht bleibt gelöscht (1.133.305.128, Issue #361)
+- Lebensmittelliste ohne „1 g = 1,0 g“ (1.133.305.129, Issue #362)
+- Rezept als Text: „Mehl“ ist Weizenmehl, „1 EL Zucker“ hat ein Gewicht (1.133.305.130, Issue #363)
+- Medikamentenkalender: heute erst grün, wenn alles genommen ist (1.133.305.131, Issue #364)
+- Demo-Modus: Person mit Vor- und Nachnamen (1.133.305.132, Issue #365)
+- Eingabefenster: hohe Kopfleiste klappt beim Scrollen weg (1.133.306.132, Issue #366)
+- Blutdruckmessgerät Beurer BM 54 nach Bluetooth-Standard anbinden (Issue #369)
+- Aktuellen Stand von main übernommen (Version 1.134.306.132)
+- Aktivitäten im Tagebuch aufklappen, fehlende Trainingsdetails nachtragen (1.134.306.132, Issue #372)
+- Aktuellen Stand von main übernommen (Version 1.135.306.132)
+- Ratgeber: Bildschirmabstand und Frist der Pflegekasse berichtigt (1.135.306.133, Issue #235)
+- Alle Ratgeber gegliedert (1.135.307.133, Issue #235)
+- Günstige Körperfettwaagen nach Bluetooth-Standard anbinden (1.136.307.133, Issue #370)
+- Ratgeber Pflegegrad: Beginn der Leistungen genauer (1.136.307.134, Issue #235)
+- Ratgeber: sechs weitere Bilder (1.136.308.134)
+- Ratgeber Rollstuhl: Fußstützen im Bild sichtbar (1.136.308.135)
+- Links in Antworten auf Feedback antippbar (1.136.309.135, Issue #373)
+- Neue Antworten auf Feedback melden, mit Badge und Benachrichtigung (1.137.309.135, Issue #373)
+- Datenschutzerklärung und Hilfe: technischer Dienstleister statt Name (1.137.310.135, Issue #376)
 
 ## Installieren
 
@@ -71,6 +90,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.133.301.120 | 328 | `7e4643a35d4bfb4b9260b3b6078149c22c42f2167a6627219793507129799883` |
 | 1.132.294.117 | 327 | `493d7f282d3dccb807ec87dd2e3b70afacc2bb72e4018c0bbcf32b869bec26d4` |
 | 1.130.290.114 | 325 | `45f4bb6ac396f8742709017d7f828c1c29e925110cab9b3476412c9f4c087a29` |
 | 1.130.290.110 | 324 | `a1be145f56da3ce4fa4db5cf2f2ff93f593f4b35c46c6479c7357b19aeef3dc7` |
