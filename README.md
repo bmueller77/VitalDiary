@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.140.319.146 | 332 | [VitalDiary-1.140.319.146.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.140.319.146.apk) | `4a4428302b633d21d3e41b8b15b6384cf80ead4cf35d4b06585f438c18493b06` |
+| 1.142.324.148 | 333 | [VitalDiary-1.142.324.148.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.142.324.148.apk) | `1bce7c426779ca388507aa2cb1293e7b91e252161c226c0838cdf9021975af25` |
 
 Stand: 26.12.2026
 
@@ -20,13 +20,13 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Tagauswahl mit Pfeilen neben dem Datum, Datum bei wenig Platz kürzer (1.140.316.143, Issue #393)
-- Medikamentenkalender mit Pfeilen neben dem Monat (1.140.317.143, Issue #394)
-- Übernommene Schlafzeiten folgen Health Connect, wenn die Nacht später länger wird (1.140.317.144, Issue #395)
-- Schlafzeiten vor den Trainings übernehmen, Vorschlag erst danach zeigen (1.140.317.145, Issue #395)
-- Übernommene Trainings folgen Health Connect bei „Immer übernehmen“ (1.140.318.145, Issue #397)
-- Demo-Modus mit echten Medikamenten, Kurzinfos und erfundenen Dokumenten (1.140.319.145, Issue #398)
-- Hinterlegte Dokumente bei großer Schrift vollständig lesbar, Zahl am Zettel nicht mehr abgeschnitten (1.140.319.146, Issue #399)
+- Rückmeldung bei „Jetzt sichern“ direkt am Button, Schlüsselfeld verschwindet nach der Bestätigung (1.140.320.147, Issue #400)
+- Pflegegrad: Abschnitt „Der Hausbesuch“, Bilder für Behinderung und Pflegegrad (1.140.321.147, Issue #401)
+- Dokumente und Fotos: Buttons zum Vergrößern, Zoom mit zwei Fingern geht beim Blättern nicht mehr verloren (1.140.322.148, Issue #402)
+- Hinterlegte PDFs in einer PDF-App öffnen (1.141.322.148, Issue #402)
+- Ratgeber zu Bewegung und Haltung: persönliche Einschränkungen und Fachpersonal zuerst (1.141.323.148, Issue #403)
+- Ratgeber: fünf weitere Bilder zu Stehen, Liegen, Tragen und Rollstuhl (1.141.324.148, Issue #403)
+- Neuer Ratgeber Kinästhetik, dazu Abschnitte in sieben Ratgebern und fünf Bilder (1.142.324.148, Issue #403)
 
 ## Installieren
 
@@ -67,6 +67,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.140.319.146 | 332 | `4a4428302b633d21d3e41b8b15b6384cf80ead4cf35d4b06585f438c18493b06` |
 | 1.140.315.143 | 331 | `5030e2e0ca857038e4bb02f65d0163d5df1fcde4504a98dde2d7d670c41f0e1f` |
 | 1.140.313.143 | 330 | `85babea0b588ebb7bb023978cfe7ea3429249b206b9142d7d0559d835f85d79a` |
 | 1.137.310.135 | 329 | `1ed28b61bb9d6aecc8680a3a1936b8cb7b4db7e91d74b6aa76488b5900a3606c` |

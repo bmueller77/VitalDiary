@@ -1,11 +1,24 @@
 {
-  "version": "1.140.319.146",
-  "build": 332,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.140.319.146.apk",
-  "sha256": "4a4428302b633d21d3e41b8b15b6384cf80ead4cf35d4b06585f438c18493b06",
+  "version": "1.142.324.148",
+  "build": 333,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.142.324.148.apk",
+  "sha256": "1bce7c426779ca388507aa2cb1293e7b91e252161c226c0838cdf9021975af25",
   "date": "2026-12-26",
-  "commit": "38c513e635f676ae92dbe125cb00a67efce193fe",
+  "commit": "5c673a6b24aa209e68df1af95890c9059f44569b",
   "history": [
+    {
+      "build": 333,
+      "version": "1.142.324.148",
+      "neu": [
+        "Rückmeldung bei „Jetzt sichern“ direkt am Button, Schlüsselfeld verschwindet nach der Bestätigung (1.140.320.147, Issue #400)",
+        "Pflegegrad: Abschnitt „Der Hausbesuch“, Bilder für Behinderung und Pflegegrad (1.140.321.147, Issue #401)",
+        "Dokumente und Fotos: Buttons zum Vergrößern, Zoom mit zwei Fingern geht beim Blättern nicht mehr verloren (1.140.322.148, Issue #402)",
+        "Hinterlegte PDFs in einer PDF-App öffnen (1.141.322.148, Issue #402)",
+        "Ratgeber zu Bewegung und Haltung: persönliche Einschränkungen und Fachpersonal zuerst (1.141.323.148, Issue #403)",
+        "Ratgeber: fünf weitere Bilder zu Stehen, Liegen, Tragen und Rollstuhl (1.141.324.148, Issue #403)",
+        "Neuer Ratgeber Kinästhetik, dazu Abschnitte in sieben Ratgebern und fünf Bilder (1.142.324.148, Issue #403)"
+      ]
+    },
     {
       "build": 332,
       "version": "1.140.319.146",
@@ -383,17 +396,6 @@
         "Ratgeber-Bilder: Winkel und Linien kräftiger (1.116.211.76, Issue #238)",
         "Sicherung: Einstellungen mitsichern (1.117.211.76, Issue #243)",
         "Karten: farbiger Kopf mit der Überschrift (1.117.212.76, Issue #242)"
-      ]
-    },
-    {
-      "build": 302,
-      "version": "1.116.210.76",
-      "neu": [
-        "Ratgeber Sitzen: Bild mit Winkeln (1.116.206.76, Issue #238)",
-        "Ratgeber Rollator: neues Bild (1.116.207.76, Issue #239)",
-        "Ratgeber Rollstuhl: Bild zur Sitzposition (1.116.208.76, Issue #240)",
-        "Mehr: Ratgeber ganz nach oben (1.116.209.76, Issue #241)",
-        "Ratgeber-Bilder: Winkel nur laut Text, heller Rand unter den Markierungen (1.116.210.76, Issue #238)"
       ]
     }
   ]
