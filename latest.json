@@ -1,11 +1,31 @@
 {
-  "version": "1.137.310.135",
-  "build": 329,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.137.310.135.apk",
-  "sha256": "1ed28b61bb9d6aecc8680a3a1936b8cb7b4db7e91d74b6aa76488b5900a3606c",
+  "version": "1.140.313.143",
+  "build": 330,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.140.313.143.apk",
+  "sha256": "85babea0b588ebb7bb023978cfe7ea3429249b206b9142d7d0559d835f85d79a",
   "date": "2026-12-26",
-  "commit": "42410493148b2845c81af4280a2dd183d8ca282a",
+  "commit": "d585b15263459287a76c581a34de89f32a4fec4f",
   "history": [
+    {
+      "build": 330,
+      "version": "1.140.313.143",
+      "neu": [
+        "„Neu in dieser Version“ wieder gefüllt (1.137.310.136, Issue #377)",
+        "Erinnerungen an Messungen in Android zu einer Kategorie zusammengefasst (1.137.311.136, Issue #378)",
+        "Erinnerungen auf Wunsch vorlesen (1.138.311.136, Issue #379)",
+        "Lebensmittel: „verwerfen?“ nur noch nach einer Änderung (1.138.311.137, Issue #380)",
+        "Rezept als Text: vor dem Verwerfen nachfragen (1.138.311.138, Issue #381)",
+        "Datenschutzerklärung: Update-Prüfung auch in Abschnitt 2 und 4 (1.138.311.139, Issue #382)",
+        "„Auch frühere Einträge ändern?“: „Zur Auswahl“ bei größter Schrift (1.138.311.140, Issue #383)",
+        "Umfänge: „Rechts:“ auch bei großer Schrift sichtbar (1.138.311.141, Issue #384)",
+        "Notizen bei allen Messungen, auch aus Health Connect (1.139.311.141, Issue #386)",
+        "Verlauf der Messwerte: Zahl an der Grenzlinie liegt nicht mehr auf der Kurve (1.139.311.142, Issue #388)",
+        "Symbol der Aktivitäten bei Messwerten in Tabelle und Verlauf (1.140.311.142, Issue #385)",
+        "Datenschutzerklärung: Download bei GitHub statt Google Play (1.140.311.143, Issue #389)",
+        "Ratgeber als eigenes Ziel in der unteren Leiste (1.140.312.143, Issue #387)",
+        "Untere Leiste immer in einer Reihe (1.140.313.143, Issue #390)"
+      ]
+    },
     {
       "build": 329,
       "version": "1.137.310.135",
@@ -371,14 +391,6 @@
       "neu": [
         "Medikamente: Wirkstärke bei Tropfen je ml, ohne Umrechnung (1.114.202.76, Issue #221)",
         "Gerichte unter Mehr: eigene Gerichte aus Zutaten und Kantinengerichte (1.115.202.76, Issue #208 Teil 2)"
-      ]
-    },
-    {
-      "build": 299,
-      "version": "1.114.201.76",
-      "neu": [
-        "Lupe sucht die Packungsbeilage beim PatientenInfo-Service (1.114.200.76, Issue #219)",
-        "Mehr: „Zusätzlich im Tagebuch“ heißt „Funktionen“ (1.114.201.76, Issue #220)"
       ]
     }
   ]
