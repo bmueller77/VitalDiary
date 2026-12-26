@@ -1,11 +1,19 @@
 {
-  "version": "1.140.313.143",
-  "build": 330,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.140.313.143.apk",
-  "sha256": "85babea0b588ebb7bb023978cfe7ea3429249b206b9142d7d0559d835f85d79a",
+  "version": "1.140.315.143",
+  "build": 331,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.140.315.143.apk",
+  "sha256": "5030e2e0ca857038e4bb02f65d0163d5df1fcde4504a98dde2d7d670c41f0e1f",
   "date": "2026-12-26",
-  "commit": "d585b15263459287a76c581a34de89f32a4fec4f",
+  "commit": "8c3e9c0daf32f48e29d7921ca9db2c83e3f5a727",
   "history": [
+    {
+      "build": 331,
+      "version": "1.140.315.143",
+      "neu": [
+        "Hinweis im Demo-Modus ohne „aktiv“ (1.140.314.143, Issue #391)",
+        "Kopfband ohne Untertitel, wenn Schriftgröße und Zoom des Systems groß sind (1.140.315.143, Issue #392)"
+      ]
+    },
     {
       "build": 330,
       "version": "1.140.313.143",
@@ -383,14 +391,6 @@
         "Mehr: Geschirr nach Gerichte, Texte zum Geschirr (1.115.204.76, Issue #228)",
         "Mahlzeiten: „Zwischenmahlzeit“ statt „Snack“ (1.115.205.76, Issue #222)",
         "Mahlzeiten: „Nachts“ und einstellbarer Beginn von Morgens (1.116.205.76, Issue #223)"
-      ]
-    },
-    {
-      "build": 300,
-      "version": "1.115.202.76",
-      "neu": [
-        "Medikamente: Wirkstärke bei Tropfen je ml, ohne Umrechnung (1.114.202.76, Issue #221)",
-        "Gerichte unter Mehr: eigene Gerichte aus Zutaten und Kantinengerichte (1.115.202.76, Issue #208 Teil 2)"
       ]
     }
   ]

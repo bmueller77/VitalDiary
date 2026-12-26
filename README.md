@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.140.313.143 | 330 | [VitalDiary-1.140.313.143.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.140.313.143.apk) | `85babea0b588ebb7bb023978cfe7ea3429249b206b9142d7d0559d835f85d79a` |
+| 1.140.315.143 | 331 | [VitalDiary-1.140.315.143.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.140.315.143.apk) | `5030e2e0ca857038e4bb02f65d0163d5df1fcde4504a98dde2d7d670c41f0e1f` |
 
 Stand: 26.12.2026
 
@@ -20,20 +20,8 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- „Neu in dieser Version“ wieder gefüllt (1.137.310.136, Issue #377)
-- Erinnerungen an Messungen in Android zu einer Kategorie zusammengefasst (1.137.311.136, Issue #378)
-- Erinnerungen auf Wunsch vorlesen (1.138.311.136, Issue #379)
-- Lebensmittel: „verwerfen?“ nur noch nach einer Änderung (1.138.311.137, Issue #380)
-- Rezept als Text: vor dem Verwerfen nachfragen (1.138.311.138, Issue #381)
-- Datenschutzerklärung: Update-Prüfung auch in Abschnitt 2 und 4 (1.138.311.139, Issue #382)
-- „Auch frühere Einträge ändern?“: „Zur Auswahl“ bei größter Schrift (1.138.311.140, Issue #383)
-- Umfänge: „Rechts:“ auch bei großer Schrift sichtbar (1.138.311.141, Issue #384)
-- Notizen bei allen Messungen, auch aus Health Connect (1.139.311.141, Issue #386)
-- Verlauf der Messwerte: Zahl an der Grenzlinie liegt nicht mehr auf der Kurve (1.139.311.142, Issue #388)
-- Symbol der Aktivitäten bei Messwerten in Tabelle und Verlauf (1.140.311.142, Issue #385)
-- Datenschutzerklärung: Download bei GitHub statt Google Play (1.140.311.143, Issue #389)
-- Ratgeber als eigenes Ziel in der unteren Leiste (1.140.312.143, Issue #387)
-- Untere Leiste immer in einer Reihe (1.140.313.143, Issue #390)
+- Hinweis im Demo-Modus ohne „aktiv“ (1.140.314.143, Issue #391)
+- Kopfband ohne Untertitel, wenn Schriftgröße und Zoom des Systems groß sind (1.140.315.143, Issue #392)
 
 ## Installieren
 
@@ -74,6 +62,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.140.313.143 | 330 | `85babea0b588ebb7bb023978cfe7ea3429249b206b9142d7d0559d835f85d79a` |
 | 1.137.310.135 | 329 | `1ed28b61bb9d6aecc8680a3a1936b8cb7b4db7e91d74b6aa76488b5900a3606c` |
 | 1.133.301.120 | 328 | `7e4643a35d4bfb4b9260b3b6078149c22c42f2167a6627219793507129799883` |
 | 1.132.294.117 | 327 | `493d7f282d3dccb807ec87dd2e3b70afacc2bb72e4018c0bbcf32b869bec26d4` |
