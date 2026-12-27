@@ -1,11 +1,56 @@
 {
-  "version": "1.155.343.152",
-  "build": 336,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.155.343.152.apk",
-  "sha256": "76150d533b4f38833fbddd1c0c9fe35ace2ac8f0c2fd125a621a0d25362da3e8",
+  "version": "1.160.372.157",
+  "build": 337,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.160.372.157.apk",
+  "sha256": "fa1fad5a259c53f55da0d77b0fd8a62e5cae8d97185b9f525daa961ffa9efae6",
   "date": "2026-12-27",
-  "commit": "8d0a4a3c5706e487519cc2e3a3cac1006dec8981",
+  "commit": "bab71c42f9feb46e7d2f9dc032a8929c4c4f0d23",
   "history": [
+    {
+      "build": 337,
+      "version": "1.160.372.157",
+      "neu": [
+        "Vier weitere Blutzuckermessgeräte vorbereitet (1.156.343.152, Issue #442)",
+        "Beurer BM 54: Trennung nach dem Koppeln richtig behandeln (1.156.343.153, Issue #441)",
+        "RENPHO-Maßband per Bluetooth, neben dem QN-Tape (1.157.343.153, Issue #439)",
+        "Messfenster: Zahl und Einheit bei größter Schrift nicht mehr umbrechen (1.157.343.154, Issue #451)",
+        "Ansagen beginnen mit „Denke bitte daran, …“ (1.157.344.154, Issue #447)",
+        "Ratgeber: Quelle je Zeile hinter einem ⓘ, zuerst Ernährung (1.157.345.154, Issue #436)",
+        "Ratgeber Zucker: Quelle je Zeile, unbelegte Sätze ersetzt (1.157.346.154, Issue #436)",
+        "Ratgeber: Hinweis auf die ausstehende Prüfung durch eine Fachkraft (1.157.347.154, Issue #438)",
+        "Ratgeber „Angehörige pflegen“ mit Quelle je Zeile (1.158.347.154, Issue #438)",
+        "Körperfettwaagen: Anbindung vor dem ersten Gerätetest nachgebessert (1.158.347.155, Issue #443)",
+        "Mehr › Geräte: Liste nach Kategorien (1.158.348.155, Issue #446)",
+        "Messen: Geräteauswahl bei mehreren eingeschalteten Geräten (1.159.348.155, Issue #449)",
+        "Warnung vor dem Wiederherstellen nennt alles Gezählte (1.159.348.156, Issue #452)",
+        "Küchenwaage Cosori NutriLens per Bluetooth, noch ohne Gerätetest (1.160.348.156, Issue #444)",
+        "Einrichten: Schrittnummer bei größter Schrift nicht mehr abgeschnitten (1.160.348.157, Issue #450)",
+        "Hilfe, Einführung und Einstellungen sprechen mit „du“ an (1.160.349.157, Issue #448)",
+        "Tagebuch, Gesundheit und Benachrichtigungen sprechen mit „du“ an (1.160.350.157, Issue #448)",
+        "Texte zu den Geräten sprechen mit „du“ an (1.160.351.157, Issue #448)",
+        "Ratgeber sprechen mit „du“ an (1.160.352.157, Issue #448)",
+        "Ratgeber: 25 weitere Bilder (1.160.353.157, Issue #453)",
+        "Ratgeber „Starke Knochen“: Quelle je Aussage (1.160.354.157, Issue #436)",
+        "Ratgeber „Abnehmen“: Quelle je Aussage (1.160.355.157, Issue #436)",
+        "Ratgeber „Bewegung und Sport“: Quelle je Aussage (1.160.356.157, Issue #436)",
+        "Ratgeber „Ziele und Gewohnheiten“: Quelle je Aussage (1.160.357.157, Issue #436)",
+        "Ratgeber „Umgang mit Stress“: Quelle je Aussage (1.160.358.157, Issue #436)",
+        "Ratgeber „Sitzen“: Quelle je Aussage (1.160.359.157, Issue #436)",
+        "Ratgeber „Stehen“: Quelle je Aussage (1.160.360.157, Issue #436)",
+        "Ratgeber „Liegen und Aufstehen“: Quelle je Aussage (1.160.361.157, Issue #436)",
+        "Ratgeber „Heben und Tragen“: Quelle je Aussage (1.160.362.157, Issue #436)",
+        "Ratgeber „Kinästhetik“: Quelle je Aussage (1.160.363.157, Issue #436)",
+        "Ratgeber „Übungen für die Pause“: Quelle je Aussage (1.160.364.157, Issue #436)",
+        "Ratgeber „Am Arbeitsplatz“: Quelle je Aussage (1.160.365.157, Issue #436)",
+        "Ratgeber „Nach der Reha“: Quelle je Aussage (1.160.366.157, Issue #436)",
+        "Ratgeber „Unterarmgehstützen“: Quelle je Aussage (1.160.367.157, Issue #436)",
+        "Ratgeber „Rollator“: Quelle je Aussage (1.160.368.157, Issue #436)",
+        "Ratgeber „Rollstuhl“: Quelle je Aussage (1.160.369.157, Issue #436)",
+        "Ratgeber „Grad der Behinderung“: Quelle je Aussage (1.160.370.157, Issue #436)",
+        "Ratgeber „Pflegegrad“: Quelle je Aussage (1.160.371.157, Issue #436)",
+        "Ratgeber: Pflegereform ab 1. Januar 2027 (1.160.372.157, Issue #455)"
+      ]
+    },
     {
       "build": 336,
       "version": "1.155.343.152",
@@ -396,16 +441,6 @@
       "neu": [
         "Rezept als Text: Löffelgewichte je Zutat (USDA) (1.120.235.78, Issue #250)",
         "Körperwaage Arboleaf CS10P fest eingebaut (1.121.235.78, Issue #254)"
-      ]
-    },
-    {
-      "build": 306,
-      "version": "1.120.234.78",
-      "neu": [
-        "Sicherung: Sperrzeit mitsichern (1.120.231.78, Issue #253)",
-        "Feedback-Vermittler: E-Mail-Adresse bleibt ein Link (1.120.232.78, Issue #252)",
-        "Aktivitäten: Art eindeutiger Trainings aus Health Connect selbst zuordnen (1.120.233.78, Issue #248)",
-        "Zeitleiste: Art auch bei Trainings nur aus Health Connect (1.120.234.78, Issue #249)"
       ]
     }
   ]
