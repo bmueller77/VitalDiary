@@ -1,11 +1,40 @@
 {
-  "version": "1.142.325.148",
-  "build": 334,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.142.325.148.apk",
-  "sha256": "0585b6c99a03e8f90d89632239c44cf7f6ab1f583d5ff1c7e27f41dbfe06d994",
+  "version": "1.153.336.149",
+  "build": 335,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.153.336.149.apk",
+  "sha256": "c8aff8e767fc36f521c4bcbd9d9edf27baf25baaf5f33690781d01454eed06e8",
   "date": "2026-12-27",
-  "commit": "edeb3e54435e6b521030ee5eca8b14ca80993e5a",
+  "commit": "b484e681d827f9a02eacba6a9dc139a4faaebcf4",
   "history": [
+    {
+      "build": 335,
+      "version": "1.153.336.149",
+      "neu": [
+        "Blutzucker im Verlauf: Mond, Apfel und Apfelrest zeigen den Bezug zum Essen, ohne Grenzlinien (1.143.325.148, Issue #405)",
+        "Neuer Ratgeber „Zucker“ (1.144.325.148, Issue #406)",
+        "Neuer Ratgeber „Starke Knochen“ (1.145.325.148, Issue #406)",
+        "Neuer Ratgeber „Abnehmen“ (1.146.325.148, Issue #406)",
+        "Neuer Ratgeber „Übungen für die Pause“ (1.147.325.148, Issue #406)",
+        "Zeitachse aller Verläufe mit zwei Fingern ändern (1.148.325.148, Issue #407)",
+        "Weiche Linien in allen Verläufen (1.148.326.148, Issue #408)",
+        "Weitere Blutwerte zur Auswahl (1.148.327.148, Issue #409)",
+        "Ratgeber: ältere Bilder im neuen Stil, gleicher Bodenschatten (1.148.328.148)",
+        "Ratgeber Liegen und Aufstehen: passende Betthöhe mit Bild (1.148.329.148)",
+        "Ratgeberbilder: Schatten folgen Sohle, Kiste und Möbeln, im dunklen Design grau (1.148.330.148)",
+        "Eigene Rückmeldungen auf- und zuklappen (1.148.331.148, Issue #417)",
+        "Eigene Rückmeldung als erledigt markieren (1.149.331.148, Issue #417)",
+        "Abschließen einer Rückmeldung mit Rückfrage (1.149.332.148, Issue #417)",
+        "Befinden mit vier Reihen und Vorkommnissen (1.150.332.148, Issue #421)",
+        "Ansage ohne lange Pause nach „Zeit“ (1.150.333.148, Issue #418)",
+        "Text der Ansage je Erinnerung ändern (1.151.333.148, Issue #419)",
+        "Erinnerung an alle Körperumfänge statt nur Bauchumfang (1.151.334.148, Issue #420)",
+        "Erinnerungen berücksichtigen Messungen aus Health Connect (1.151.334.149, Issue #422)",
+        "Erinnerungen an Messungen ignorieren (1.152.334.149, Issue #422)",
+        "Bilder für den Ratgeber Übungen für die Pause (1.152.335.149, Issue #414)",
+        "Bilder für Zucker, Starke Knochen und Abnehmen (1.152.336.149, Issue #415)",
+        "Auf Feedback-Antworten zurückschreiben, Bilder direkt anzeigen (1.153.336.149, Issue #424)"
+      ]
+    },
     {
       "build": 334,
       "version": "1.142.325.148",
@@ -384,16 +413,6 @@
         "PDF: Zeile „Nachts“ nur mit Einträgen dort (1.119.229.78, Issue #232)",
         "Gerichte: Rezept als Text einfügen (1.120.229.78, Issue #225)",
         "Hilfe: Rezept als Text, Kontakt im Feedback, ältere Werte (1.120.230.78, Issue #247)"
-      ]
-    },
-    {
-      "build": 304,
-      "version": "1.117.216.76",
-      "neu": [
-        "Ratgeber: Hinweis für alle, Sitzen und Rollstuhl genauer (1.117.213.76, Issue #229)",
-        "Ratgeber gegliedert mit Bildern: Ernährung, Bewegung, Ziele, Stress (1.117.214.76, Issue #235)",
-        "Ratgeber Liegen: Bildfolge über die Seite (1.117.215.76, Issue #244)",
-        "Ratgeber Liegen: Bildfolge aus der Rückenlage (1.117.216.76, Issue #244)"
       ]
     }
   ]
