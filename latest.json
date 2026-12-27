@@ -1,11 +1,18 @@
 {
-  "version": "1.142.324.148",
-  "build": 333,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.142.324.148.apk",
-  "sha256": "1bce7c426779ca388507aa2cb1293e7b91e252161c226c0838cdf9021975af25",
-  "date": "2026-12-26",
-  "commit": "5c673a6b24aa209e68df1af95890c9059f44569b",
+  "version": "1.142.325.148",
+  "build": 334,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.142.325.148.apk",
+  "sha256": "0585b6c99a03e8f90d89632239c44cf7f6ab1f583d5ff1c7e27f41dbfe06d994",
+  "date": "2026-12-27",
+  "commit": "edeb3e54435e6b521030ee5eca8b14ca80993e5a",
   "history": [
+    {
+      "build": 334,
+      "version": "1.142.325.148",
+      "neu": [
+        "Getränke in der Zeitleiste mit „Trinken“ statt der Mahlzeit (1.142.325.148, Issue #404)"
+      ]
+    },
     {
       "build": 333,
       "version": "1.142.324.148",
@@ -387,15 +394,6 @@
         "Ratgeber gegliedert mit Bildern: Ernährung, Bewegung, Ziele, Stress (1.117.214.76, Issue #235)",
         "Ratgeber Liegen: Bildfolge über die Seite (1.117.215.76, Issue #244)",
         "Ratgeber Liegen: Bildfolge aus der Rückenlage (1.117.216.76, Issue #244)"
-      ]
-    },
-    {
-      "build": 303,
-      "version": "1.117.212.76",
-      "neu": [
-        "Ratgeber-Bilder: Winkel und Linien kräftiger (1.116.211.76, Issue #238)",
-        "Sicherung: Einstellungen mitsichern (1.117.211.76, Issue #243)",
-        "Karten: farbiger Kopf mit der Überschrift (1.117.212.76, Issue #242)"
       ]
     }
   ]

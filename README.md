@@ -10,9 +10,9 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.142.324.148 | 333 | [VitalDiary-1.142.324.148.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.142.324.148.apk) | `1bce7c426779ca388507aa2cb1293e7b91e252161c226c0838cdf9021975af25` |
+| 1.142.325.148 | 334 | [VitalDiary-1.142.325.148.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.142.325.148.apk) | `0585b6c99a03e8f90d89632239c44cf7f6ab1f583d5ff1c7e27f41dbfe06d994` |
 
-Stand: 26.12.2026
+Stand: 27.12.2026
 
 **Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
 Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
@@ -20,13 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Rückmeldung bei „Jetzt sichern“ direkt am Button, Schlüsselfeld verschwindet nach der Bestätigung (1.140.320.147, Issue #400)
-- Pflegegrad: Abschnitt „Der Hausbesuch“, Bilder für Behinderung und Pflegegrad (1.140.321.147, Issue #401)
-- Dokumente und Fotos: Buttons zum Vergrößern, Zoom mit zwei Fingern geht beim Blättern nicht mehr verloren (1.140.322.148, Issue #402)
-- Hinterlegte PDFs in einer PDF-App öffnen (1.141.322.148, Issue #402)
-- Ratgeber zu Bewegung und Haltung: persönliche Einschränkungen und Fachpersonal zuerst (1.141.323.148, Issue #403)
-- Ratgeber: fünf weitere Bilder zu Stehen, Liegen, Tragen und Rollstuhl (1.141.324.148, Issue #403)
-- Neuer Ratgeber Kinästhetik, dazu Abschnitte in sieben Ratgebern und fünf Bilder (1.142.324.148, Issue #403)
+- Getränke in der Zeitleiste mit „Trinken“ statt der Mahlzeit (1.142.325.148, Issue #404)
 
 ## Installieren
 
@@ -67,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.142.324.148 | 333 | `1bce7c426779ca388507aa2cb1293e7b91e252161c226c0838cdf9021975af25` |
 | 1.140.319.146 | 332 | `4a4428302b633d21d3e41b8b15b6384cf80ead4cf35d4b06585f438c18493b06` |
 | 1.140.315.143 | 331 | `5030e2e0ca857038e4bb02f65d0163d5df1fcde4504a98dde2d7d670c41f0e1f` |
 | 1.140.313.143 | 330 | `85babea0b588ebb7bb023978cfe7ea3429249b206b9142d7d0559d835f85d79a` |
