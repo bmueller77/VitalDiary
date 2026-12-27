@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.153.336.149 | 335 | [VitalDiary-1.153.336.149.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.153.336.149.apk) | `c8aff8e767fc36f521c4bcbd9d9edf27baf25baaf5f33690781d01454eed06e8` |
+| 1.155.343.152 | 336 | [VitalDiary-1.155.343.152.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.155.343.152.apk) | `76150d533b4f38833fbddd1c0c9fe35ace2ac8f0c2fd125a621a0d25362da3e8` |
 
 Stand: 27.12.2026
 
@@ -20,29 +20,18 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Blutzucker im Verlauf: Mond, Apfel und Apfelrest zeigen den Bezug zum Essen, ohne Grenzlinien (1.143.325.148, Issue #405)
-- Neuer Ratgeber „Zucker“ (1.144.325.148, Issue #406)
-- Neuer Ratgeber „Starke Knochen“ (1.145.325.148, Issue #406)
-- Neuer Ratgeber „Abnehmen“ (1.146.325.148, Issue #406)
-- Neuer Ratgeber „Übungen für die Pause“ (1.147.325.148, Issue #406)
-- Zeitachse aller Verläufe mit zwei Fingern ändern (1.148.325.148, Issue #407)
-- Weiche Linien in allen Verläufen (1.148.326.148, Issue #408)
-- Weitere Blutwerte zur Auswahl (1.148.327.148, Issue #409)
-- Ratgeber: ältere Bilder im neuen Stil, gleicher Bodenschatten (1.148.328.148)
-- Ratgeber Liegen und Aufstehen: passende Betthöhe mit Bild (1.148.329.148)
-- Ratgeberbilder: Schatten folgen Sohle, Kiste und Möbeln, im dunklen Design grau (1.148.330.148)
-- Eigene Rückmeldungen auf- und zuklappen (1.148.331.148, Issue #417)
-- Eigene Rückmeldung als erledigt markieren (1.149.331.148, Issue #417)
-- Abschließen einer Rückmeldung mit Rückfrage (1.149.332.148, Issue #417)
-- Befinden mit vier Reihen und Vorkommnissen (1.150.332.148, Issue #421)
-- Ansage ohne lange Pause nach „Zeit“ (1.150.333.148, Issue #418)
-- Text der Ansage je Erinnerung ändern (1.151.333.148, Issue #419)
-- Erinnerung an alle Körperumfänge statt nur Bauchumfang (1.151.334.148, Issue #420)
-- Erinnerungen berücksichtigen Messungen aus Health Connect (1.151.334.149, Issue #422)
-- Erinnerungen an Messungen ignorieren (1.152.334.149, Issue #422)
-- Bilder für den Ratgeber Übungen für die Pause (1.152.335.149, Issue #414)
-- Bilder für Zucker, Starke Knochen und Abnehmen (1.152.336.149, Issue #415)
-- Auf Feedback-Antworten zurückschreiben, Bilder direkt anzeigen (1.153.336.149, Issue #424)
+- Health Connect optional im Hintergrund lesen (1.154.336.149, Issue #426)
+- Befindlichkeiten und Vorkommnisse unter Mehr › Listen (1.155.336.149, Issue #425)
+- Eigene Rückmeldungen als einzelne Karten mit farbigem Kopf (1.155.337.149, Issue #427)
+- Formular steht immer über den eigenen Rückmeldungen (1.155.337.150, Issue #428)
+- Nachrichten im Verlauf einer Rückmeldung als Kästen (1.155.338.150, Issue #429)
+- Ratgeber: eigener Abschnitt „Ernährung“ direkt unter „Alltag“ (1.155.339.150, Issue #431)
+- Ratgeber in Reitern zum Wischen wie Gesundheit und Mehr (1.155.340.150, Issue #433)
+- Lebensmittel: Nachfrage schon bei der ersten Änderung (1.155.340.151, Issue #434)
+- Wiederherstellen einer Sicherung: Zahlen vollständig (1.155.340.152, Issue #435)
+- Reiter als flache Leiste mit gleitendem grünem Feld (1.155.341.152, Issue #432)
+- Ratgeber: gezeichnete Schatten für alle Bilder (1.155.342.152, Issue #430)
+- Ratgeber Kinästhetik: Aufhelfen von der Seite, Pflegekurse herausgenommen (1.155.343.152, Issue #437)
 
 ## Installieren
 
@@ -83,6 +72,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.153.336.149 | 335 | `c8aff8e767fc36f521c4bcbd9d9edf27baf25baaf5f33690781d01454eed06e8` |
 | 1.142.325.148 | 334 | `0585b6c99a03e8f90d89632239c44cf7f6ab1f583d5ff1c7e27f41dbfe06d994` |
 | 1.142.324.148 | 333 | `1bce7c426779ca388507aa2cb1293e7b91e252161c226c0838cdf9021975af25` |
 | 1.140.319.146 | 332 | `4a4428302b633d21d3e41b8b15b6384cf80ead4cf35d4b06585f438c18493b06` |
