@@ -15,7 +15,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.160.373.161 | 338 | [VitalDiary-1.160.373.161.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.160.373.161.apk) | `72dd1d4c98055d14e228ff767c7d2eefc02756dac6ca7475fc163322dceaf65a` |
+| 1.162.379.166 | 339 | [VitalDiary-1.162.379.166.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.162.379.166.apk) | `121e09229a91715456245c6bf45d2b4499aa9870a4a565836e2e8aa3a508f130` |
 
 Stand: 28.12.2026
 
@@ -25,11 +25,19 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Ratgeber: Stand der Pflegereform und Besitzstand genannt (1.160.373.157, Issue #455)
-- „Letzte Sicherung“ nach dem Wiederherstellen: die neueste Datei (1.160.373.158, Issue #456)
-- Warnung vor dem Wiederherstellen nennt Medikamente ohne Einnahme (1.160.373.159, Issue #457)
-- Blutdruck abrufen: fehlende Kopplung steht gleich da (1.160.373.160, Issue #458)
-- Textfehler nach der Umstellung auf „du“ behoben (1.160.373.161, Issue #459)
+- „Mehr › Feedback“ in Datenschutzerklärung und Geräteliste richtig genannt (1.160.373.162, Issue #460)
+- Ratgeber „Rollstuhl“: Satz zur Sitztiefe nennt die Sitztiefe (1.160.373.163, Issue #461)
+- Ratgeber: ⓘ direkt hinter dem Text (1.160.374.163, Issue #462)
+- Ratgeber „Abnehmen“: bei Krankheit pausieren (1.160.375.163, Issue #463)
+- Gesundheit: ältere Werte aus Health Connect (1.160.375.164, Issue #464)
+- Health Connect: Gewicht auch vor dem ersten eigenen Eintrag (1.160.376.164, Issue #465)
+- Ausgangswert je Ziel selbst festlegen (1.161.376.164, #465)
+- Schlafzeiten: keine Nachfrage, wenn eine eigene Zeit dasteht (1.161.376.165, Issue #395)
+- BMI-Hinweis nennt die Körpergröße nur, wenn sie im Profil fehlt (1.161.376.166, Issue #468)
+- Suppen in Milliliter oder Gramm statt pro Glas eintragen (1.162.376.166, Issue #467)
+- Tagebuch: „Medikamente heute“ auch in der Zeitleiste (1.162.377.166, Issue #466)
+- Ratgeber „Ernährung“: auch andere Getränke mischen (1.162.378.166, Issue #469)
+- Baukasten: Beispielbilder für die Arten der Angaben (1.162.379.166, Issue #470)
 
 ## Installieren
 
@@ -70,6 +78,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.160.373.161 | 338 | `72dd1d4c98055d14e228ff767c7d2eefc02756dac6ca7475fc163322dceaf65a` |
 | 1.160.372.157 | 337 | `fa1fad5a259c53f55da0d77b0fd8a62e5cae8d97185b9f525daa961ffa9efae6` |
 | 1.155.343.152 | 336 | `76150d533b4f38833fbddd1c0c9fe35ace2ac8f0c2fd125a621a0d25362da3e8` |
 | 1.153.336.149 | 335 | `c8aff8e767fc36f521c4bcbd9d9edf27baf25baaf5f33690781d01454eed06e8` |

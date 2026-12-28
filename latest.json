@@ -1,11 +1,30 @@
 {
-  "version": "1.160.373.161",
-  "build": 338,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.160.373.161.apk",
-  "sha256": "72dd1d4c98055d14e228ff767c7d2eefc02756dac6ca7475fc163322dceaf65a",
+  "version": "1.162.379.166",
+  "build": 339,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.162.379.166.apk",
+  "sha256": "121e09229a91715456245c6bf45d2b4499aa9870a4a565836e2e8aa3a508f130",
   "date": "2026-12-28",
-  "commit": "6733b802d9b85ea9ccaecf4c3bf9928a52a44e16",
+  "commit": "a45216bd3c649f1f76a31a111ac617d420778e78",
   "history": [
+    {
+      "build": 339,
+      "version": "1.162.379.166",
+      "neu": [
+        "„Mehr › Feedback“ in Datenschutzerklärung und Geräteliste richtig genannt (1.160.373.162, Issue #460)",
+        "Ratgeber „Rollstuhl“: Satz zur Sitztiefe nennt die Sitztiefe (1.160.373.163, Issue #461)",
+        "Ratgeber: ⓘ direkt hinter dem Text (1.160.374.163, Issue #462)",
+        "Ratgeber „Abnehmen“: bei Krankheit pausieren (1.160.375.163, Issue #463)",
+        "Gesundheit: ältere Werte aus Health Connect (1.160.375.164, Issue #464)",
+        "Health Connect: Gewicht auch vor dem ersten eigenen Eintrag (1.160.376.164, Issue #465)",
+        "Ausgangswert je Ziel selbst festlegen (1.161.376.164, #465)",
+        "Schlafzeiten: keine Nachfrage, wenn eine eigene Zeit dasteht (1.161.376.165, Issue #395)",
+        "BMI-Hinweis nennt die Körpergröße nur, wenn sie im Profil fehlt (1.161.376.166, Issue #468)",
+        "Suppen in Milliliter oder Gramm statt pro Glas eintragen (1.162.376.166, Issue #467)",
+        "Tagebuch: „Medikamente heute“ auch in der Zeitleiste (1.162.377.166, Issue #466)",
+        "Ratgeber „Ernährung“: auch andere Getränke mischen (1.162.378.166, Issue #469)",
+        "Baukasten: Beispielbilder für die Arten der Angaben (1.162.379.166, Issue #470)"
+      ]
+    },
     {
       "build": 338,
       "version": "1.160.373.161",
@@ -437,13 +456,6 @@
       "neu": [
         "Mehr: Mitwirkende als Diätassistentinnen (1.121.237.78, Issue #257)",
         "Körperwaage: Grundumsatz nach Katch und McArdle in der Ergebniskarte (1.121.238.78, Issue #258)"
-      ]
-    },
-    {
-      "build": 308,
-      "version": "1.121.236.78",
-      "neu": [
-        "Kantine: Gerichte vom Aushang 22.12.2026 (1.121.236.78, Issue #255)"
       ]
     }
   ]
