@@ -6,6 +6,11 @@
 Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundheit“ (bis Dezember 2026
 „Ernährungstagebuch“, danach kurz „Vitalbuch“) zum Herunterladen.
 
+## App ansehen
+
+- [Klickbare Demo im Browser](https://bmueller77.github.io/VitalDiary/demo/), aus Bildschirmfotos mit erfundenen Daten
+- Präsentation: [PDF ansehen](https://bmueller77.github.io/VitalDiary/praesentation/VitalDiary.pdf), [PowerPoint herunterladen](https://bmueller77.github.io/VitalDiary/praesentation/VitalDiary.pptx)
+
 ## Aktuelle Version
 
 | Version | Build | Datei | SHA-256 |

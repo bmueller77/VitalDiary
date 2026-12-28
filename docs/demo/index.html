@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VitalDiary: Demo im Browser</title>
+<meta name="description" content="Klickbare Demo der Android-App VitalDiary mit erfundenen Daten.">
+<style>
+:root { --text: #1f2a24; --leise: #56635b; --bg: #f4efe6; --karte: #ffffff; --linie: #d9dfd6; --gruen: #2e6b4f; --rahmen: #262e2a;
+  --f: 0.5; }
+@media (prefers-color-scheme: dark) { :root { --text: #e4ece7; --leise: #a5b3aa; --bg: #121815; --karte: #1b231f; --linie: #33403a;
+  --gruen: #8fd1ad; --rahmen: #000; } }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { display: flex; justify-content: center; align-items: center; gap: 4rem; min-height: 100vh; padding: 1.5rem; }
+h1 { color: var(--gruen); font-size: 1.8rem; line-height: 1.2; margin: 0 0 .75rem; }
+.info { max-width: 25rem; }
+.info p { margin: 0 0 1rem; }
+.leise { color: var(--leise); font-size: .9rem; }
+a { color: var(--gruen); }
+.knoepfe { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0 0 1.25rem; }
+.knoepfe button { font: inherit; font-weight: 600; padding: .55rem .9rem; border-radius: 8px; border: 1px solid var(--linie);
+  background: var(--karte); color: var(--text); cursor: pointer; }
+.knoepfe button[aria-pressed="true"] { border-color: var(--gruen); color: var(--gruen); }
+.geraet { flex: none; padding: 10px; border-radius: 38px; background: var(--rahmen); box-shadow: 0 18px 50px -18px rgba(0,0,0,.45); }
+.schirm { position: relative; overflow: hidden; border-radius: 28px; background: #f6eedb; width: calc(720px * var(--f)); height: calc(1480px * var(--f));
+  display: flex; flex-direction: column; outline: none; }
+.teil { position: relative; flex: none; background-repeat: no-repeat; background-size: 100% auto; width: 100%; }
+.rolle { flex: 1; min-height: 0; overflow: hidden auto; scrollbar-width: none; }
+.rolle::-webkit-scrollbar, .kasten::-webkit-scrollbar { display: none; }
+.plus { position: absolute; background-size: 100% 100%; border-radius: 9px; overflow: hidden; }
+.dunkel { position: absolute; inset: 0; background: rgba(0,0,0,.43); display: flex; align-items: center; justify-content: center; }
+.kasten { max-height: 96%; overflow: hidden auto; scrollbar-width: none; }
+.stelle { position: absolute; border: 0; padding: 0; margin: 0; background: transparent; cursor: pointer; border-radius: 8px;
+  -webkit-tap-highlight-color: rgba(46,107,79,.25); }
+.stelle.ohne { cursor: default; }
+.stelle:focus-visible { outline: 3px solid #1b5fbf; outline-offset: -3px; }
+.zeigen .stelle:not(.ohne) { background: rgba(27,95,191,.14); box-shadow: inset 0 0 0 1.5px rgba(27,95,191,.65); }
+.nurlesen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: pre-line; }
+.hinweis { position: absolute; left: 50%; bottom: 72px; transform: translateX(-50%); width: max-content; max-width: 88%; padding: .55rem .9rem;
+  border-radius: 8px; background: #1f2a24; color: #fff; font-size: .9rem; text-align: center; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.hinweis.an { opacity: .95; }
+@media (max-width: 820px) {
+  main { flex-direction: column; gap: 1.5rem; padding: 1rem 0 2rem; justify-content: flex-start; }
+  .info { padding: 0 1.25rem; max-width: 34rem; }
+  .geraet { order: -1; padding: 6px; border-radius: 28px; }
+  .schirm { border-radius: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .hinweis { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="info">
+    <h1>VitalDiary ausprobieren</h1>
+    <p>Hier kannst du dir die App im Browser ansehen. Tippe wie auf dem Smartphone auf Zeilen, Reiter und Buttons. Lange Seiten
+      lassen sich schieben.</p>
+    <p>Alle Namen, Werte und Dokumente sind erfunden. Die Demo besteht aus Bildschirmfotos der App. Texte eingeben, speichern oder
+      messen kannst du nur in der App selbst.</p>
+    <div class="knoepfe">
+      <button type="button" id="zurueck">Zurück</button>
+      <button type="button" id="anfang">Zum Anfang</button>
+      <button type="button" id="zeigen" aria-pressed="false">Klickflächen zeigen</button>
+    </div>
+    <p><a href="https://github.com/bmueller77/VitalDiary">App für Android herunterladen</a><br>
+      <a href="../praesentation/VitalDiary.pdf">Präsentation ansehen (PDF)</a></p>
+    <p class="leise">Die App ist ein Tagebuch und kein Medizinprodukt. Sie ersetzt keinen Besuch in der Arztpraxis.</p>
+    <p class="leise">Stand: Version 1.160.375.163 vom 28.12.2026. <a href="../datenschutz/">Datenschutzerklärung</a></p>
+  </div>
+  <div class="geraet"><div class="schirm" id="schirm" tabindex="-1" role="region" aria-label="Bildschirm der App"></div></div>
+</main>
+<script src="seiten.js"></script>
+<script>
+(function () {
+  "use strict";
+  var daten = window.VORSCHAU, seiten = daten.seiten;
+  var schirm = document.getElementById("schirm"), zeigen = document.getElementById("zeigen");
+  var position = {}, offen = null, uhr = 0, faktor = 0.5;
+
+  function id() { var h = location.hash.slice(1); return seiten[h] ? h : daten.start; }
+  function px(n) { return (n * faktor) + "px"; }
+  function element(klasse, tag) { var e = document.createElement(tag || "div"); e.className = klasse; return e; }
+
+  function groesse() {
+    var schmal = window.innerWidth <= 820;
+    var breite = schmal ? (window.innerWidth - 28) / 720 : 1;
+    var hoehe = (window.innerHeight - (schmal ? 32 : 68)) / 1480;
+    faktor = Math.max(0.36, Math.min(0.62, breite, hoehe));
+    document.documentElement.style.setProperty("--f", faktor);
+  }
+
+  function hinweis(text) {
+    var h = schirm.querySelector(".hinweis");
+    h.textContent = text;
+    h.classList.add("an");
+    clearTimeout(uhr);
+    uhr = setTimeout(function () { h.classList.remove("an"); }, 2200);
+  }
+
+  function gehe(ziel) { if (ziel !== id()) location.hash = ziel; }
+
+  function zurueck() {
+    var s = seiten[id()];
+    if (s.zurueck) gehe(s.zurueck); else if (id() !== daten.start) gehe(daten.start);
+  }
+
+  function stellen(seite, teile) {
+    seite.stellen.forEach(function (s) {
+      var teil = teile[s[0]];
+      if (!teil) return;
+      var b = element("stelle" + (s[5] ? "" : " ohne"), "button");
+      b.type = "button";
+      b.style.left = px(s[1]); b.style.top = px(s[2]); b.style.width = px(s[3]); b.style.height = px(s[4]);
+      b.setAttribute("aria-label", s[6] || "Ohne Beschriftung");
+      if (!s[5]) { b.tabIndex = -1; b.setAttribute("aria-disabled", "true"); }
+      b.addEventListener("click", function (e) {
+        e.stopPropagation();
+        if (!s[5]) hinweis("Das geht nur in der App.");
+        else if (s[5] === "<") zurueck();
+        else if (s[5] === "!") { zurueck(); setTimeout(function () { hinweis("In der Demo wird nichts gespeichert."); }, 60); }
+        else gehe(s[5]);
+      });
+      teil.appendChild(b);
+    });
+  }
+
+  function vorlesen(seite) { var t = element("nurlesen"); t.textContent = seite.text; return t; }
+
+  /** Ganze Seite: Kopf und Fuß stehen, der Inhalt schiebt. */
+  function ganz(name, aktiv) {
+    var s = seiten[name], y = 0, teile = [];
+    s.teile.forEach(function (h, i) {
+      var t = element("teil");
+      t.style.height = px(h);
+      t.style.backgroundImage = "url(bilder/" + s.bild + ")";
+      t.style.backgroundPosition = "0 " + px(-y);
+      y += h;
+      teile.push(t);
+      if (i === 1) {
+        var r = element("rolle");
+        r.dataset.seite = name;
+        r.appendChild(t);
+        schirm.appendChild(r);
+        r.addEventListener("scroll", function () { position[name] = r.scrollTop / faktor; });
+      } else schirm.appendChild(t);
+    });
+    if (s.plus) {
+      var p = element("plus");
+      p.style.cssText = "right:" + px(32) + ";bottom:" + px(s.teile[2] + 32) + ";width:" + px(112) + ";height:" + px(112) + ";background-image:url(bilder/" + s.plus + ")";
+      schirm.appendChild(p);
+      teile.push(p);
+    }
+    if (aktiv) { schirm.insertBefore(vorlesen(s), schirm.firstChild); stellen(s, teile); }
+    var rolle = schirm.querySelector(".rolle");
+    rolle.scrollTop = (position[name] || 0) * faktor;
+  }
+
+  /** Fenster über der Seite, von der es kommt. */
+  function fenster(name) {
+    var s = seiten[name], unten = s.zurueck;
+    while (seiten[unten].fenster) unten = seiten[unten].zurueck;
+    ganz(unten, false);
+    var d = element("dunkel"), k = element("kasten"), b = element("teil");
+    b.style.width = px(s.fenster[0]); b.style.height = px(s.fenster[1]);
+    b.style.backgroundImage = "url(bilder/" + s.bild + ")";
+    k.setAttribute("role", "dialog");
+    k.setAttribute("aria-label", s.titel);
+    k.appendChild(vorlesen(s));
+    k.appendChild(b); d.appendChild(k); schirm.appendChild(d);
+    d.addEventListener("click", function (e) { if (e.target === d) zurueck(); });
+    stellen(s, [b]);
+  }
+
+  function zeichnen() {
+    var name = id(), s = seiten[name];
+    // Eine Seite, die neu geöffnet wird, beginnt oben. Beim Weg zurück bleibt die Stelle.
+    if (offen && !s.fenster && s.zurueck === offen) delete position[name];
+    offen = name;
+    schirm.textContent = "";
+    if (s.fenster) fenster(name); else ganz(name, true);
+    var h = element("hinweis");
+    h.setAttribute("role", "status");
+    schirm.appendChild(h);
+    document.title = (s.titel ? s.titel + " – " : "") + "VitalDiary: Demo im Browser";
+    // Bilder der nächsten Seiten vorab laden
+    s.stellen.forEach(function (x) { if (seiten[x[5]]) new Image().src = "bilder/" + seiten[x[5]].bild; });
+  }
+
+  document.getElementById("zurueck").addEventListener("click", zurueck);
+  document.getElementById("anfang").addEventListener("click", function () { position = {}; gehe(daten.start); });
+  zeigen.addEventListener("click", function () {
+    var an = schirm.classList.toggle("zeigen");
+    zeigen.setAttribute("aria-pressed", an ? "true" : "false");
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") zurueck(); });
+  window.addEventListener("hashchange", function () { zeichnen(); schirm.focus({ preventScroll: true }); });
+  window.addEventListener("resize", function () { groesse(); zeichnen(); });
+  groesse();
+  zeichnen();
+})();
+</script>
+</body>
+</html>
