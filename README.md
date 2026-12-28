@@ -10,9 +10,9 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.160.372.157 | 337 | [VitalDiary-1.160.372.157.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.160.372.157.apk) | `fa1fad5a259c53f55da0d77b0fd8a62e5cae8d97185b9f525daa961ffa9efae6` |
+| 1.160.373.161 | 338 | [VitalDiary-1.160.373.161.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.160.373.161.apk) | `72dd1d4c98055d14e228ff767c7d2eefc02756dac6ca7475fc163322dceaf65a` |
 
-Stand: 27.12.2026
+Stand: 28.12.2026
 
 **Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
 Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
@@ -20,45 +20,11 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Vier weitere Blutzuckermessgeräte vorbereitet (1.156.343.152, Issue #442)
-- Beurer BM 54: Trennung nach dem Koppeln richtig behandeln (1.156.343.153, Issue #441)
-- RENPHO-Maßband per Bluetooth, neben dem QN-Tape (1.157.343.153, Issue #439)
-- Messfenster: Zahl und Einheit bei größter Schrift nicht mehr umbrechen (1.157.343.154, Issue #451)
-- Ansagen beginnen mit „Denke bitte daran, …“ (1.157.344.154, Issue #447)
-- Ratgeber: Quelle je Zeile hinter einem ⓘ, zuerst Ernährung (1.157.345.154, Issue #436)
-- Ratgeber Zucker: Quelle je Zeile, unbelegte Sätze ersetzt (1.157.346.154, Issue #436)
-- Ratgeber: Hinweis auf die ausstehende Prüfung durch eine Fachkraft (1.157.347.154, Issue #438)
-- Ratgeber „Angehörige pflegen“ mit Quelle je Zeile (1.158.347.154, Issue #438)
-- Körperfettwaagen: Anbindung vor dem ersten Gerätetest nachgebessert (1.158.347.155, Issue #443)
-- Mehr › Geräte: Liste nach Kategorien (1.158.348.155, Issue #446)
-- Messen: Geräteauswahl bei mehreren eingeschalteten Geräten (1.159.348.155, Issue #449)
-- Warnung vor dem Wiederherstellen nennt alles Gezählte (1.159.348.156, Issue #452)
-- Küchenwaage Cosori NutriLens per Bluetooth, noch ohne Gerätetest (1.160.348.156, Issue #444)
-- Einrichten: Schrittnummer bei größter Schrift nicht mehr abgeschnitten (1.160.348.157, Issue #450)
-- Hilfe, Einführung und Einstellungen sprechen mit „du“ an (1.160.349.157, Issue #448)
-- Tagebuch, Gesundheit und Benachrichtigungen sprechen mit „du“ an (1.160.350.157, Issue #448)
-- Texte zu den Geräten sprechen mit „du“ an (1.160.351.157, Issue #448)
-- Ratgeber sprechen mit „du“ an (1.160.352.157, Issue #448)
-- Ratgeber: 25 weitere Bilder (1.160.353.157, Issue #453)
-- Ratgeber „Starke Knochen“: Quelle je Aussage (1.160.354.157, Issue #436)
-- Ratgeber „Abnehmen“: Quelle je Aussage (1.160.355.157, Issue #436)
-- Ratgeber „Bewegung und Sport“: Quelle je Aussage (1.160.356.157, Issue #436)
-- Ratgeber „Ziele und Gewohnheiten“: Quelle je Aussage (1.160.357.157, Issue #436)
-- Ratgeber „Umgang mit Stress“: Quelle je Aussage (1.160.358.157, Issue #436)
-- Ratgeber „Sitzen“: Quelle je Aussage (1.160.359.157, Issue #436)
-- Ratgeber „Stehen“: Quelle je Aussage (1.160.360.157, Issue #436)
-- Ratgeber „Liegen und Aufstehen“: Quelle je Aussage (1.160.361.157, Issue #436)
-- Ratgeber „Heben und Tragen“: Quelle je Aussage (1.160.362.157, Issue #436)
-- Ratgeber „Kinästhetik“: Quelle je Aussage (1.160.363.157, Issue #436)
-- Ratgeber „Übungen für die Pause“: Quelle je Aussage (1.160.364.157, Issue #436)
-- Ratgeber „Am Arbeitsplatz“: Quelle je Aussage (1.160.365.157, Issue #436)
-- Ratgeber „Nach der Reha“: Quelle je Aussage (1.160.366.157, Issue #436)
-- Ratgeber „Unterarmgehstützen“: Quelle je Aussage (1.160.367.157, Issue #436)
-- Ratgeber „Rollator“: Quelle je Aussage (1.160.368.157, Issue #436)
-- Ratgeber „Rollstuhl“: Quelle je Aussage (1.160.369.157, Issue #436)
-- Ratgeber „Grad der Behinderung“: Quelle je Aussage (1.160.370.157, Issue #436)
-- Ratgeber „Pflegegrad“: Quelle je Aussage (1.160.371.157, Issue #436)
-- Ratgeber: Pflegereform ab 1. Januar 2027 (1.160.372.157, Issue #455)
+- Ratgeber: Stand der Pflegereform und Besitzstand genannt (1.160.373.157, Issue #455)
+- „Letzte Sicherung“ nach dem Wiederherstellen: die neueste Datei (1.160.373.158, Issue #456)
+- Warnung vor dem Wiederherstellen nennt Medikamente ohne Einnahme (1.160.373.159, Issue #457)
+- Blutdruck abrufen: fehlende Kopplung steht gleich da (1.160.373.160, Issue #458)
+- Textfehler nach der Umstellung auf „du“ behoben (1.160.373.161, Issue #459)
 
 ## Installieren
 
@@ -99,6 +65,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.160.372.157 | 337 | `fa1fad5a259c53f55da0d77b0fd8a62e5cae8d97185b9f525daa961ffa9efae6` |
 | 1.155.343.152 | 336 | `76150d533b4f38833fbddd1c0c9fe35ace2ac8f0c2fd125a621a0d25362da3e8` |
 | 1.153.336.149 | 335 | `c8aff8e767fc36f521c4bcbd9d9edf27baf25baaf5f33690781d01454eed06e8` |
 | 1.142.325.148 | 334 | `0585b6c99a03e8f90d89632239c44cf7f6ab1f583d5ff1c7e27f41dbfe06d994` |

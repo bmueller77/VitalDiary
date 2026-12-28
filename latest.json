@@ -1,11 +1,22 @@
 {
-  "version": "1.160.372.157",
-  "build": 337,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.160.372.157.apk",
-  "sha256": "fa1fad5a259c53f55da0d77b0fd8a62e5cae8d97185b9f525daa961ffa9efae6",
-  "date": "2026-12-27",
-  "commit": "bab71c42f9feb46e7d2f9dc032a8929c4c4f0d23",
+  "version": "1.160.373.161",
+  "build": 338,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.160.373.161.apk",
+  "sha256": "72dd1d4c98055d14e228ff767c7d2eefc02756dac6ca7475fc163322dceaf65a",
+  "date": "2026-12-28",
+  "commit": "6733b802d9b85ea9ccaecf4c3bf9928a52a44e16",
   "history": [
+    {
+      "build": 338,
+      "version": "1.160.373.161",
+      "neu": [
+        "Ratgeber: Stand der Pflegereform und Besitzstand genannt (1.160.373.157, Issue #455)",
+        "„Letzte Sicherung“ nach dem Wiederherstellen: die neueste Datei (1.160.373.158, Issue #456)",
+        "Warnung vor dem Wiederherstellen nennt Medikamente ohne Einnahme (1.160.373.159, Issue #457)",
+        "Blutdruck abrufen: fehlende Kopplung steht gleich da (1.160.373.160, Issue #458)",
+        "Textfehler nach der Umstellung auf „du“ behoben (1.160.373.161, Issue #459)"
+      ]
+    },
     {
       "build": 337,
       "version": "1.160.372.157",
@@ -433,14 +444,6 @@
       "version": "1.121.236.78",
       "neu": [
         "Kantine: Gerichte vom Aushang 22.12.2026 (1.121.236.78, Issue #255)"
-      ]
-    },
-    {
-      "build": 307,
-      "version": "1.121.235.78",
-      "neu": [
-        "Rezept als Text: Löffelgewichte je Zutat (USDA) (1.120.235.78, Issue #250)",
-        "Körperwaage Arboleaf CS10P fest eingebaut (1.121.235.78, Issue #254)"
       ]
     }
   ]
