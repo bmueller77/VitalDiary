@@ -1,11 +1,22 @@
 {
-  "version": "1.162.379.166",
-  "build": 339,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.162.379.166.apk",
-  "sha256": "121e09229a91715456245c6bf45d2b4499aa9870a4a565836e2e8aa3a508f130",
+  "version": "1.163.381.169",
+  "build": 340,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.163.381.169.apk",
+  "sha256": "4ce2c1d4a6235f5cbc166c72f1cd63c59a36314ded9026247dcd63f1c96fe65d",
   "date": "2026-12-28",
-  "commit": "a45216bd3c649f1f76a31a111ac617d420778e78",
+  "commit": "c42e8f376b09995d4c92ed2a37e30141ee115b1e",
   "history": [
+    {
+      "build": 340,
+      "version": "1.163.381.169",
+      "neu": [
+        "RENPHO-Maßband: alle drei Tasten erklärt (1.162.380.166, Issue #439)",
+        "Profil fürs RENPHO-Maßband: Zoll beim Einlesen richtig umrechnen (1.162.380.167, Issue #439)",
+        "GlucoCheck GOLD: Abruf nach dem Protokoll vom echten Gerät berichtigt (#471)",
+        "Blutzuckermessgerät Sinocare SN-2L anbinden (#472)",
+        "Körperfettwaage BF 500: Anmeldung korrigiert (1.163.381.169, Issue #474)"
+      ]
+    },
     {
       "build": 339,
       "version": "1.162.379.166",
@@ -448,14 +459,6 @@
       "version": "1.121.239.78",
       "neu": [
         "Körperwaage: Quelle des Grundumsatzes Cunningham 1991 (1.121.239.78, Issue #258)"
-      ]
-    },
-    {
-      "build": 309,
-      "version": "1.121.238.78",
-      "neu": [
-        "Mehr: Mitwirkende als Diätassistentinnen (1.121.237.78, Issue #257)",
-        "Körperwaage: Grundumsatz nach Katch und McArdle in der Ergebniskarte (1.121.238.78, Issue #258)"
       ]
     }
   ]
