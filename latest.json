@@ -1,11 +1,19 @@
 {
-  "version": "1.164.383.169",
-  "build": 341,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.164.383.169.apk",
-  "sha256": "1c24ac8abbc7f41092b44a99b3740214ad0c141c7cf25d3c344f70ea43d1fb97",
+  "version": "1.166.383.169",
+  "build": 342,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.166.383.169.apk",
+  "sha256": "3de451534dc29bb9011f49bd085f1e987c5706dc9139c646b7cda10732465f73",
   "date": "2026-12-28",
-  "commit": "95f84b83a41adcc6027da60b62f0bdf9fa14fa65",
+  "commit": "7c284f773db232ad6e882be18dabb37a26ab12e9",
   "history": [
+    {
+      "build": 342,
+      "version": "1.166.383.169",
+      "neu": [
+        "Geräteprofile unter Mehr › Geräte importieren (1.165.383.169, #477)",
+        "Neue Funktion zum Ausprobieren vorbereitet, noch nicht freigegeben (1.166.383.169, Issue #476)"
+      ]
+    },
     {
       "build": 341,
       "version": "1.164.383.169",
@@ -454,13 +462,6 @@
         "Körperwaage: Viszeralfett aus Körperumfängen nach Samouda 2013 (1.122.244.78, Issue #263)",
         "Körperumfänge: Schaubild mit weiblicher und männlicher Silhouette (1.122.245.78, Issue #266)",
         "Körperwaage: fehlende Werte als „k.A.“ mit Grund, Karte nach den Fähigkeiten der Waage (1.122.246.78, Issue #264)"
-      ]
-    },
-    {
-      "build": 311,
-      "version": "1.121.240.78",
-      "neu": [
-        "Körperwaage: Figur mit den Werten je Körperteil (1.121.240.78, Issue #259)"
       ]
     }
   ]
