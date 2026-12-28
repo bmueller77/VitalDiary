@@ -1,11 +1,20 @@
 {
-  "version": "1.163.381.169",
-  "build": 340,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.163.381.169.apk",
-  "sha256": "4ce2c1d4a6235f5cbc166c72f1cd63c59a36314ded9026247dcd63f1c96fe65d",
+  "version": "1.164.383.169",
+  "build": 341,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.164.383.169.apk",
+  "sha256": "1c24ac8abbc7f41092b44a99b3740214ad0c141c7cf25d3c344f70ea43d1fb97",
   "date": "2026-12-28",
-  "commit": "c42e8f376b09995d4c92ed2a37e30141ee115b1e",
+  "commit": "95f84b83a41adcc6027da60b62f0bdf9fa14fa65",
   "history": [
+    {
+      "build": 341,
+      "version": "1.164.383.169",
+      "neu": [
+        "Geräteliste ohne langes Scrollen: Suchfeld, Meine Geräte, eingeklappte Arten (#473)",
+        "Beurer BM 54: Hinweise nach dem Gerätetest verbessert (1.163.383.169, Issue #369)",
+        "Soehnle Shape Sense Connect Lite anbinden, Waage je Messung speichern (1.164.383.169, #475)"
+      ]
+    },
     {
       "build": 340,
       "version": "1.163.381.169",
@@ -452,13 +461,6 @@
       "version": "1.121.240.78",
       "neu": [
         "Körperwaage: Figur mit den Werten je Körperteil (1.121.240.78, Issue #259)"
-      ]
-    },
-    {
-      "build": 310,
-      "version": "1.121.239.78",
-      "neu": [
-        "Körperwaage: Quelle des Grundumsatzes Cunningham 1991 (1.121.239.78, Issue #258)"
       ]
     }
   ]

@@ -15,7 +15,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.163.381.169 | 340 | [VitalDiary-1.163.381.169.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.163.381.169.apk) | `4ce2c1d4a6235f5cbc166c72f1cd63c59a36314ded9026247dcd63f1c96fe65d` |
+| 1.164.383.169 | 341 | [VitalDiary-1.164.383.169.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.164.383.169.apk) | `1c24ac8abbc7f41092b44a99b3740214ad0c141c7cf25d3c344f70ea43d1fb97` |
 
 Stand: 28.12.2026
 
@@ -25,11 +25,9 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- RENPHO-Maßband: alle drei Tasten erklärt (1.162.380.166, Issue #439)
-- Profil fürs RENPHO-Maßband: Zoll beim Einlesen richtig umrechnen (1.162.380.167, Issue #439)
-- GlucoCheck GOLD: Abruf nach dem Protokoll vom echten Gerät berichtigt (#471)
-- Blutzuckermessgerät Sinocare SN-2L anbinden (#472)
-- Körperfettwaage BF 500: Anmeldung korrigiert (1.163.381.169, Issue #474)
+- Geräteliste ohne langes Scrollen: Suchfeld, Meine Geräte, eingeklappte Arten (#473)
+- Beurer BM 54: Hinweise nach dem Gerätetest verbessert (1.163.383.169, Issue #369)
+- Soehnle Shape Sense Connect Lite anbinden, Waage je Messung speichern (1.164.383.169, #475)
 
 ## Installieren
 
@@ -70,6 +68,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.163.381.169 | 340 | `4ce2c1d4a6235f5cbc166c72f1cd63c59a36314ded9026247dcd63f1c96fe65d` |
 | 1.162.379.166 | 339 | `121e09229a91715456245c6bf45d2b4499aa9870a4a565836e2e8aa3a508f130` |
 | 1.160.373.161 | 338 | `72dd1d4c98055d14e228ff767c7d2eefc02756dac6ca7475fc163322dceaf65a` |
 | 1.160.372.157 | 337 | `fa1fad5a259c53f55da0d77b0fd8a62e5cae8d97185b9f525daa961ffa9efae6` |
