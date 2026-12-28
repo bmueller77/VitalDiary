@@ -6,15 +6,18 @@
 <title>VitalDiary: Demo im Browser</title>
 <meta name="description" content="Klickbare Demo der Android-App VitalDiary mit erfundenen Daten.">
 <style>
-:root { --text: #1f2a24; --leise: #56635b; --bg: #f4efe6; --karte: #ffffff; --linie: #d9dfd6; --gruen: #2e6b4f; --rahmen: #262e2a;
+/* Handschrift „Caveat“, SIL Open Font License 1.1, liegt samt Lizenz im Ordner schrift */
+@font-face { font-family: Caveat; src: url(schrift/caveat.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+:root { --text: #1f2a24; --leise: #56635b; --bg: #f4efe6; --karte: #ffffff; --linie: #d9dfd6; --gruen: #2e6b4f; --rahmen: #262e2a; --stift: #c3102b; --papier: #fffaf0;
   --f: 0.5; }
 @media (prefers-color-scheme: dark) { :root { --text: #e4ece7; --leise: #a5b3aa; --bg: #121815; --karte: #1b231f; --linie: #33403a;
   --gruen: #8fd1ad; --rahmen: #000; } }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-main { display: flex; justify-content: center; align-items: center; gap: 4rem; min-height: 100vh; padding: 1.5rem; }
+main { display: grid; grid-template: "info geraet notiz" auto / minmax(16rem, 25rem) auto minmax(13rem, 18rem); justify-content: center; align-items: center;
+  gap: 1.5rem 3rem; min-height: 100vh; padding: 1.5rem; }
 h1 { color: var(--gruen); font-size: 1.8rem; line-height: 1.2; margin: 0 0 .75rem; }
-.info { max-width: 25rem; }
+.info { grid-area: info; max-width: 25rem; }
 .info p { margin: 0 0 1rem; }
 .leise { color: var(--leise); font-size: .9rem; }
 a { color: var(--gruen); }
@@ -22,8 +25,8 @@ a { color: var(--gruen); }
 .knoepfe button { font: inherit; font-weight: 600; padding: .55rem .9rem; border-radius: 8px; border: 1px solid var(--linie);
   background: var(--karte); color: var(--text); cursor: pointer; }
 .knoepfe button[aria-pressed="true"] { border-color: var(--gruen); color: var(--gruen); }
-.geraet { flex: none; padding: 10px; border-radius: 38px; background: var(--rahmen); box-shadow: 0 18px 50px -18px rgba(0,0,0,.45); }
-.schirm { position: relative; overflow: hidden; border-radius: 28px; background: #f6eedb; width: calc(720px * var(--f)); height: calc(1480px * var(--f));
+.geraet { grid-area: geraet; padding: 10px; border-radius: 38px; background: var(--rahmen); box-shadow: 0 18px 50px -18px rgba(0,0,0,.45); }
+.schirm { position: relative; overflow: hidden; border-radius: 28px; background: #f6eedb; width: calc(822px * var(--f)); height: calc(1700px * var(--f));
   display: flex; flex-direction: column; outline: none; }
 .teil { position: relative; flex: none; background-repeat: no-repeat; background-size: 100% auto; width: 100%; }
 .rolle { flex: 1; min-height: 0; overflow: hidden auto; scrollbar-width: none; }
@@ -34,19 +37,43 @@ a { color: var(--gruen); }
 .stelle { position: absolute; border: 0; padding: 0; margin: 0; background: transparent; cursor: pointer; border-radius: 8px;
   -webkit-tap-highlight-color: rgba(46,107,79,.25); }
 .stelle.ohne { cursor: default; }
+.stelle.ohne.tipp { cursor: help; }
+/* Hinweise mit rotem Stift: Zettel neben dem Gerät, Kringel um Buttons und Zettel am Button */
+.notiz, .zettel { font: 600 1.55rem/1.15 Caveat, "Segoe Print", "Bradley Hand", cursive; color: var(--stift); background: var(--papier);
+  border-radius: 3px; box-shadow: 0 6px 18px -6px rgba(0,0,0,.45); }
+.notiz { grid-area: notiz; position: relative; padding: 1.1rem 1.2rem 1.2rem; transform: rotate(1.2deg); max-width: 18rem; }
+.notiz strong { display: block; width: fit-content; font-size: 1.9rem; line-height: 1; margin-bottom: .55rem; padding-bottom: .25rem;
+  background: no-repeat left bottom / 100% 7px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 7' preserveAspectRatio='none'%3E%3Cpath d='M1 4C20 1 45 6 70 3S95 4 99 2' fill='none' stroke='%23c3102b' stroke-width='2' vector-effect='non-scaling-stroke' stroke-linecap='round'/%3E%3C/svg%3E"); }
+.notiz svg { position: absolute; right: 100%; top: 1.2rem; width: 3rem; height: 2.4rem; overflow: visible; }
+svg.stift { fill: none; stroke: var(--stift); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+svg.kringel { position: absolute; overflow: visible; }
+.zettel { position: absolute; z-index: 3; padding: .55rem .8rem .6rem; font-size: 1.4rem; transform: rotate(-.8deg); pointer-events: none; }
+.zettel small { display: block; font-size: 1.15rem; margin-top: .25rem; opacity: .85; }
+.pfeil { position: absolute; z-index: 3; overflow: visible; }
+.zug { stroke-dasharray: 1; stroke-dashoffset: 0; animation: zug .45s ease-out; }
+@keyframes zug { from { stroke-dashoffset: 1; } }
+.stumm .fest { display: none; }
 .stelle:focus-visible { outline: 3px solid #1b5fbf; outline-offset: -3px; }
 .zeigen .stelle:not(.ohne) { background: rgba(27,95,191,.14); box-shadow: inset 0 0 0 1.5px rgba(27,95,191,.65); }
 .nurlesen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: pre-line; }
 .hinweis { position: absolute; left: 50%; bottom: 72px; transform: translateX(-50%); width: max-content; max-width: 88%; padding: .55rem .9rem;
   border-radius: 8px; background: #1f2a24; color: #fff; font-size: .9rem; text-align: center; opacity: 0; transition: opacity .2s; pointer-events: none; }
 .hinweis.an { opacity: .95; }
+@media (max-width: 1180px) {
+  main { grid-template: "info geraet" auto "notiz geraet" auto / minmax(14rem, 25rem) auto; align-content: center; }
+  .notiz { align-self: start; }
+  .notiz svg { display: none; }
+  .info { align-self: end; }
+}
 @media (max-width: 820px) {
-  main { flex-direction: column; gap: 1.5rem; padding: 1rem 0 2rem; justify-content: flex-start; }
-  .info { padding: 0 1.25rem; max-width: 34rem; }
-  .geraet { order: -1; padding: 6px; border-radius: 28px; }
+  main { grid-template: "notiz" auto "geraet" auto "info" auto / minmax(0, 1fr); justify-items: center; align-content: start; gap: .9rem; padding: .7rem 0 2rem; }
+  .notiz { max-width: none; width: calc(100% - 28px); padding: .5rem .8rem .55rem; font-size: 1.3rem; transform: rotate(-.5deg); }
+  .notiz strong { font-size: 1.45rem; margin-bottom: .3rem; }
+  .info { padding: .8rem 1.25rem 0; max-width: 34rem; }
+  .geraet { padding: 6px; border-radius: 28px; }
   .schirm { border-radius: 22px; }
 }
-@media (prefers-reduced-motion: reduce) { .hinweis { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .hinweis { transition: none; } .zug { animation: none; } }
 </style>
 </head>
 <body>
@@ -55,19 +82,22 @@ a { color: var(--gruen); }
     <h1>VitalDiary ausprobieren</h1>
     <p>Hier kannst du dir die App im Browser ansehen. Tippe wie auf dem Smartphone auf Zeilen, Reiter und Buttons. Lange Seiten
       lassen sich schieben.</p>
+    <p>Rot eingekreiste Buttons erklären sich beim Antippen. Mit der Maus genügt es, darüberzufahren.</p>
     <p>Alle Namen, Werte und Dokumente sind erfunden. Die Demo besteht aus Bildschirmfotos der App. Texte eingeben, speichern oder
       messen kannst du nur in der App selbst.</p>
     <div class="knoepfe">
       <button type="button" id="zurueck">Zurück</button>
       <button type="button" id="anfang">Zum Anfang</button>
       <button type="button" id="zeigen" aria-pressed="false">Klickflächen zeigen</button>
+      <button type="button" id="hinweise" aria-pressed="true">Rote Hinweise</button>
     </div>
     <p><a href="https://github.com/bmueller77/VitalDiary">App für Android herunterladen</a><br>
       <a href="../praesentation/VitalDiary.pdf">Präsentation ansehen (PDF)</a></p>
     <p class="leise">Die App ist ein Tagebuch und kein Medizinprodukt. Sie ersetzt keinen Besuch in der Arztpraxis.</p>
-    <p class="leise">Stand: Version 1.160.375.163 vom 28.12.2026. <a href="../datenschutz/">Datenschutzerklärung</a></p>
+    <p class="leise">Stand: Version 1.161.376.166 vom 28.12.2026. <a href="../datenschutz/">Datenschutzerklärung</a></p>
   </div>
   <div class="geraet"><div class="schirm" id="schirm" tabindex="-1" role="region" aria-label="Bildschirm der App"></div></div>
+  <aside class="notiz" id="notiz" aria-live="polite" aria-label="Kurze Info zu dieser Seite"></aside>
 </main>
 <script src="seiten.js"></script>
 <script>
@@ -75,7 +105,7 @@ a { color: var(--gruen); }
   "use strict";
   var daten = window.VORSCHAU, seiten = daten.seiten;
   var schirm = document.getElementById("schirm"), zeigen = document.getElementById("zeigen");
-  var position = {}, offen = null, uhr = 0, faktor = 0.5;
+  var position = {}, offen = null, uhr = 0, faktor = 0.5, notiz = document.getElementById("notiz");
 
   function id() { var h = location.hash.slice(1); return seiten[h] ? h : daten.start; }
   function px(n) { return (n * faktor) + "px"; }
@@ -83,14 +113,22 @@ a { color: var(--gruen); }
 
   function groesse() {
     var schmal = window.innerWidth <= 820;
-    var breite = schmal ? (window.innerWidth - 28) / 720 : 1;
-    var hoehe = (window.innerHeight - (schmal ? 32 : 68)) / 1480;
-    faktor = Math.max(0.36, Math.min(0.62, breite, hoehe));
+    var breite = schmal ? (window.innerWidth - 28) / 822 : 1;
+    var hoehe = schmal ? 1 : (window.innerHeight - 68) / 1700;
+    faktor = Math.max(0.34, Math.min(schmal ? 0.5 : 0.62, breite, hoehe));
     document.documentElement.style.setProperty("--f", faktor);
+  }
+
+  /** Auf dem Smartphone passen Zettel und Gerät zusammen auf den Bildschirm. Der Inhalt schiebt ohnehin. */
+  function einpassen() {
+    var schmal = window.innerWidth <= 820, platz = window.innerHeight - notiz.offsetHeight - 42;
+    schirm.style.height = schmal ? Math.max(400, Math.min(1700 * faktor, platz)) + "px" : "";
   }
 
   function hinweis(text) {
     var h = schirm.querySelector(".hinweis");
+    h.classList.remove("an");
+    if (!text) return;
     h.textContent = text;
     h.classList.add("an");
     clearTimeout(uhr);
@@ -104,6 +142,86 @@ a { color: var(--gruen); }
     if (s.zurueck) gehe(s.zurueck); else if (id() !== daten.start) gehe(daten.start);
   }
 
+  // ---------- Hinweise mit rotem Stift ----------
+
+  var NS = "http://www.w3.org/2000/svg";
+  function strich(klasse, wege) {
+    var v = document.createElementNS(NS, "svg");
+    v.setAttribute("class", "stift " + klasse);
+    v.setAttribute("aria-hidden", "true");
+    wege.forEach(function (d) {
+      var p = document.createElementNS(NS, "path");
+      p.setAttribute("d", d); p.setAttribute("pathLength", "1"); p.setAttribute("class", "zug");
+      v.appendChild(p);
+    });
+    return v;
+  }
+
+  /** Kringel von Hand um ein Rechteck. Der Zufall hängt am Text, damit derselbe Button immer gleich aussieht. */
+  function kringel(b, h, text, klasse) {
+    var saat = 7;
+    for (var i = 0; i < text.length; i++) saat = (saat * 31 + text.charCodeAt(i)) % 9973;
+    function zufall() { saat = (saat * 271 + 83) % 9973; return saat / 9973 - 0.5; }
+    var a = b / 2 + 5, c = h / 2 + 4, punkte = [], n = 22, start = -2.3;
+    for (i = 0; i <= n + 2; i++) {
+      var w = start + i * 2 * Math.PI / n, cs = Math.cos(w), sn = Math.sin(w), weit = (i - n / 2) * 0.12;
+      punkte.push([
+        b / 2 + Math.sign(cs) * Math.pow(Math.abs(cs), 0.62) * (a + weit) + zufall() * 2.2,
+        h / 2 + Math.sign(sn) * Math.pow(Math.abs(sn), 0.62) * (c + weit) + zufall() * 2.2]);
+    }
+    var d = "M" + punkte[0].map(rund).join(" ");
+    for (i = 1; i < punkte.length - 1; i++) {
+      d += "Q" + punkte[i].map(rund).join(" ") + " " + rund((punkte[i][0] + punkte[i + 1][0]) / 2) + " " + rund((punkte[i][1] + punkte[i + 1][1]) / 2);
+    }
+    var v = strich("kringel" + (klasse ? " " + klasse : ""), [d]);
+    v.style.width = b + "px"; v.style.height = h + "px";
+    return v;
+  }
+  function rund(x) { return Math.round(x * 10) / 10; }
+
+  function weg() { schirm.querySelectorAll(".zettel, .pfeil, .kringel.jetzt").forEach(function (e) { e.remove(); }); }
+
+  /** Zettel zu einem Button: unter ihm, sonst darüber, immer ganz im Bild. */
+  function zettel(b, text, zusatz) {
+    weg();
+    var s = schirm.getBoundingClientRect(), r = b.getBoundingClientRect();
+    var x = r.left - s.left, y = r.top - s.top, z = element("zettel");
+    if (!b.fest) {
+      var k = kringel(r.width, r.height, text, "jetzt");
+      k.style.left = b.style.left; k.style.top = b.style.top;
+      b.parentNode.appendChild(k);
+    }
+    z.textContent = text;
+    if (zusatz) { var m = element("", "small"); m.textContent = zusatz; z.appendChild(m); }
+    z.style.maxWidth = Math.min(300, s.width - 28) + "px"; z.style.width = "max-content";
+    schirm.appendChild(z);
+    var bz = z.offsetWidth, hz = z.offsetHeight, mitte = Math.max(20, Math.min(s.width - 20, x + r.width / 2));
+    var links = Math.max(12, Math.min(s.width - bz - 12, mitte - bz / 2));
+    var unten = y + r.height + 34 + hz < s.height - 8, oben = unten ? y + r.height + 34 : Math.max(8, y - 34 - hz);
+    z.style.left = links + "px"; z.style.top = oben + "px";
+    // Pfeil vom Zettel zum Button
+    var von = unten ? oben : oben + hz, nach = unten ? y + r.height + 9 : y - 9, vz = unten ? 1 : -1;
+    var xa = Math.max(links + 24, Math.min(links + bz - 24, mitte + 16));
+    var p = strich("pfeil", ["M" + xa + " " + von + "Q" + (xa + 9) + " " + (von + nach) / 2 + " " + mitte + " " + nach,
+      "M" + (mitte - 3) + " " + (nach + 10 * vz) + "L" + mitte + " " + nach + "L" + (mitte + 10) + " " + (nach + 6 * vz)]);
+    p.style.cssText = "left:0;top:0;width:1px;height:1px";
+    schirm.appendChild(p);
+  }
+
+  /** Kurze Info zur Seite neben dem Gerät. */
+  function info(s) {
+    if (notiz.dataset.text === s.info + s.titel) return;
+    notiz.dataset.text = s.info + s.titel;
+    notiz.textContent = "";
+    var t = element("", "strong");
+    t.textContent = s.titel;
+    notiz.appendChild(t);
+    notiz.appendChild(document.createTextNode(s.info));
+    var p = strich("", ["M46 30C32 34 18 30 5 14", "M4 27L5 14L18 18"]);
+    p.setAttribute("viewBox", "0 0 48 38");
+    notiz.appendChild(p);
+  }
+
   function stellen(seite, teile) {
     seite.stellen.forEach(function (s) {
       var teil = teile[s[0]];
@@ -112,17 +230,32 @@ a { color: var(--gruen); }
       b.type = "button";
       b.style.left = px(s[1]); b.style.top = px(s[2]); b.style.width = px(s[3]); b.style.height = px(s[4]);
       b.setAttribute("aria-label", s[6] || "Ohne Beschriftung");
-      if (!s[5]) { b.tabIndex = -1; b.setAttribute("aria-disabled", "true"); }
+      var tipp = daten.tipps[s[7]] || "";
+      if (tipp) {
+        b.className += " tipp";
+        b.setAttribute("aria-description", tipp);
+        b.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse" && !stumm()) zettel(b, tipp, ""); });
+        b.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") weg(); });
+      } else if (!s[5]) { b.tabIndex = -1; b.setAttribute("aria-disabled", "true"); }
       b.addEventListener("click", function (e) {
         e.stopPropagation();
-        if (!s[5]) hinweis("Das geht nur in der App.");
+        if (!s[5] && tipp) { zettel(b, tipp, /in der App\.$/.test(tipp) ? "" : "Das geht nur in der App."); hinweis(""); }
+        else if (!s[5]) hinweis("Das geht nur in der App.");
         else if (s[5] === "<") zurueck();
         else if (s[5] === "!") { zurueck(); setTimeout(function () { hinweis("In der Demo wird nichts gespeichert."); }, 60); }
         else gehe(s[5]);
       });
       teil.appendChild(b);
+      if (s[8]) {
+        var k = kringel(s[3] * faktor, s[4] * faktor, s[6], "fest");
+        k.style.left = b.style.left; k.style.top = b.style.top;
+        b.fest = true;
+        teil.appendChild(k);
+      }
     });
   }
+
+  function stumm() { return schirm.classList.contains("stumm"); }
 
   function vorlesen(seite) { var t = element("nurlesen"); t.textContent = seite.text; return t; }
 
@@ -141,7 +274,7 @@ a { color: var(--gruen); }
         r.dataset.seite = name;
         r.appendChild(t);
         schirm.appendChild(r);
-        r.addEventListener("scroll", function () { position[name] = r.scrollTop / faktor; });
+        r.addEventListener("scroll", function () { position[name] = r.scrollTop / faktor; weg(); });
       } else schirm.appendChild(t);
     });
     if (s.plus) {
@@ -166,6 +299,7 @@ a { color: var(--gruen); }
     k.setAttribute("role", "dialog");
     k.setAttribute("aria-label", s.titel);
     k.appendChild(vorlesen(s));
+    k.addEventListener("scroll", weg);
     k.appendChild(b); d.appendChild(k); schirm.appendChild(d);
     d.addEventListener("click", function (e) { if (e.target === d) zurueck(); });
     stellen(s, [b]);
@@ -177,6 +311,8 @@ a { color: var(--gruen); }
     if (offen && !s.fenster && s.zurueck === offen) delete position[name];
     offen = name;
     schirm.textContent = "";
+    info(s);
+    einpassen();
     if (s.fenster) fenster(name); else ganz(name, true);
     var h = element("hinweis");
     h.setAttribute("role", "status");
@@ -192,6 +328,14 @@ a { color: var(--gruen); }
     var an = schirm.classList.toggle("zeigen");
     zeigen.setAttribute("aria-pressed", an ? "true" : "false");
   });
+  document.getElementById("hinweise").addEventListener("click", function () {
+    var aus = schirm.classList.toggle("stumm");
+    this.setAttribute("aria-pressed", aus ? "false" : "true");
+    notiz.hidden = aus;
+    einpassen();
+    weg();
+  });
+  schirm.addEventListener("click", function (e) { if (!e.target.classList.contains("stelle")) weg(); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") zurueck(); });
   window.addEventListener("hashchange", function () { zeichnen(); schirm.focus({ preventScroll: true }); });
   window.addEventListener("resize", function () { groesse(); zeichnen(); });
