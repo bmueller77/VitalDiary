@@ -1,11 +1,33 @@
 {
-  "version": "1.169.383.175",
-  "build": 344,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.169.383.175.apk",
-  "sha256": "fdb52652501d4d051dff7006ef268c0a5bd1a1346674cfcdaecbe21f1ad010fb",
+  "version": "1.171.394.178",
+  "build": 345,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.171.394.178.apk",
+  "sha256": "642e57693e34569afa0799c1f438255c8a2594595d278f3d4da931b8a06a643b",
   "date": "2026-12-29",
-  "commit": "f1ab6c47dccc5e28b681cb2cf19f233f29f3fbfd",
+  "commit": "2743150a074a3c78de5a48efdb0ecd36ba4f2a12",
   "history": [
+    {
+      "build": 345,
+      "version": "1.171.394.178",
+      "neu": [
+        "„Medikamente heute“: Button „Rückgängig“ entfernt (1.169.384.175, Issue #487)",
+        "Online-Suche: Zufallsname mit Würfelbutton im Hinweis (1.169.385.175, #486)",
+        "„Kantine“ aus den vordefinierten Orten genommen (1.169.386.175, Issue #488)",
+        "Bericht: „Teilen“ statt „Senden“ (1.169.387.175, Issue #489)",
+        "Ziele: gefärbte Spitze des Balkens auch bei 0 % (1.169.388.175, Issue #490)",
+        "Verlauf je Waage: Auswahl, Tagesmittel und Doppelkreis (1.170.388.175, Issue #491)",
+        "Zweite Waage am selben Tag: Wasser, Knochen und Grundumsatz bleiben erhalten (1.170.388.176, Issue #492)",
+        "„Medikamente heute“: + für optionale Einnahmen und Button „Medikamentenplan“ (1.171.388.176, Issue #497)",
+        "Diabetes-Schalter entfernt, HbA1c ohne Einordnung (1.171.389.176, Issue #493)",
+        "Spracheingabe meldet, wenn nichts erkannt wurde, und nennt die Menge (1.171.389.177, Issue #494)",
+        "Klarere Texte bei erstem Start, Sperre und Einrichtung (1.171.390.177, Issue #495)",
+        "Stände der Sicherung und Texte der Erinnerungen klarer (1.171.391.177, Issue #496)",
+        "Eintragen leichter: größere Vorschläge, Farben der Pyramide erklärt, klarere Wörter (1.171.392.177, Issue #498)",
+        "Messwerte und Blutzuckermessgerät: klarere Beschriftungen (1.171.393.177, Issue #499)",
+        "Bericht und Schalter besser antippbar, Hinweis zum Betreff der Mail (1.171.393.178, Issue #500)",
+        "Messungen in Braun statt Rot (1.171.394.178, Issue #501)"
+      ]
+    },
     {
       "build": 344,
       "version": "1.169.383.175",
@@ -441,28 +463,6 @@
         "Größte Schrift: Mehr, Sperre und PIN ohne Umbruch mitten im Wort (1.127.258.85, Issue #278)",
         "Sicherung einrichten nach dem ersten Start im Vollbild (1.127.259.85, Issue #279)",
         "Viszeralfett nach Samouda: „Aktuell“ nach der Regel des Verlaufs (1.127.259.86, Issue #282)"
-      ]
-    },
-    {
-      "build": 314,
-      "version": "1.126.257.80",
-      "neu": [
-        "Lebensmittelgruppen: Erklärung der Mengen im ⓘ, ⓘ oben neben dem Text (1.122.248.78, Issue #269)",
-        "Tagebuch: Erklärungen zu Nährwerten und Nachtruhe hinter Infolinks (1.122.249.78, Issue #270)",
-        "Tagebuch: Infolinks bei sehr großer Schrift ohne Umbruch mitten im Wort (1.122.249.79, Issue #270)",
-        "Gesundheit: Erklärungen zu Energiebilanz und Tageszielen hinter Infolinks (1.122.250.79, Issue #270)",
-        "Mehr: Erklärungen hinter Infolinks (1.122.251.79, Issue #270)",
-        "Viszeralfett nach Samouda 2013: Umschalten zwischen Wert laut Studie und Schätzwert (1.123.251.79, Issue #268)",
-        "Assistent: Erklärung zur Ansicht des Tagebuchs hinter dem ? (1.123.252.79, Issue #270)",
-        "Dialoge: Erklärungen zu Mahlzeit, Gruppen und Nährwerten hinter Infolinks (1.123.253.79, Issue #270)",
-        "Viszeralfett und Körperwaage: Erklärungen hinter Infolinks (1.123.254.79, Issue #270)",
-        "Körperwaage: alle Werte der Messung speichern (1.124.254.79, Issue #271)",
-        "Körperwaage: Figur im Fenster immer, fehlende Werte als k.A. (1.124.255.79, Issue #272)",
-        "Körperwaage: Ergebniskarte bei größter Schrift ohne Umbruch mitten im Wort (1.124.255.80, Issue #273)",
-        "Hilfe: Einführung in die App erneut ansehen (1.125.255.80, Issue #275)",
-        "Einführung und Einrichtung im Vollbild (1.125.256.80, Issue #276)",
-        "Gesundheit: Abschnitte Gewicht und Zusammensetzung mit Figur der Waage (1.126.256.80, Issue #274)",
-        "Einführung und Einrichtung auf heutigem Stand (1.126.257.80, Issue #277)"
       ]
     }
   ]

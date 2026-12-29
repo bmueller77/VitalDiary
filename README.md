@@ -15,7 +15,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.169.383.175 | 344 | [VitalDiary-1.169.383.175.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.169.383.175.apk) | `fdb52652501d4d051dff7006ef268c0a5bd1a1346674cfcdaecbe21f1ad010fb` |
+| 1.171.394.178 | 345 | [VitalDiary-1.171.394.178.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.171.394.178.apk) | `642e57693e34569afa0799c1f438255c8a2594595d278f3d4da931b8a06a643b` |
 
 Stand: 29.12.2026
 
@@ -25,13 +25,22 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Schlafdetails: Schlafphasen stehen wieder lesbar untereinander (1.167.383.171, Issue #479)
-- Erinnerungen fallen nicht mehr aus, wenn die App kurz nach der Uhrzeit geöffnet wird (1.167.383.172, Issue #480)
-- Erinnerung an Medikamente nennt alle offenen Uhrzeiten (1.167.383.173, Issue #481)
-- Automatische Sicherung fällt nicht mehr aus, wenn das Smartphone vor der Sperre einschläft (1.167.383.174, Issue #482)
-- Erinnerung an Medikamente gilt auch nach Mitternacht für den richtigen Tag (1.167.383.175, Issue #484)
-- Strichcode: Ergebnis als Dialog, Online-Suche auf Wunsch (1.168.383.175, #483)
-- „Medikamente heute“ als Zahlenreihe mit Buttons je Tablette (1.169.383.175, Issue #485)
+- „Medikamente heute“: Button „Rückgängig“ entfernt (1.169.384.175, Issue #487)
+- Online-Suche: Zufallsname mit Würfelbutton im Hinweis (1.169.385.175, #486)
+- „Kantine“ aus den vordefinierten Orten genommen (1.169.386.175, Issue #488)
+- Bericht: „Teilen“ statt „Senden“ (1.169.387.175, Issue #489)
+- Ziele: gefärbte Spitze des Balkens auch bei 0 % (1.169.388.175, Issue #490)
+- Verlauf je Waage: Auswahl, Tagesmittel und Doppelkreis (1.170.388.175, Issue #491)
+- Zweite Waage am selben Tag: Wasser, Knochen und Grundumsatz bleiben erhalten (1.170.388.176, Issue #492)
+- „Medikamente heute“: + für optionale Einnahmen und Button „Medikamentenplan“ (1.171.388.176, Issue #497)
+- Diabetes-Schalter entfernt, HbA1c ohne Einordnung (1.171.389.176, Issue #493)
+- Spracheingabe meldet, wenn nichts erkannt wurde, und nennt die Menge (1.171.389.177, Issue #494)
+- Klarere Texte bei erstem Start, Sperre und Einrichtung (1.171.390.177, Issue #495)
+- Stände der Sicherung und Texte der Erinnerungen klarer (1.171.391.177, Issue #496)
+- Eintragen leichter: größere Vorschläge, Farben der Pyramide erklärt, klarere Wörter (1.171.392.177, Issue #498)
+- Messwerte und Blutzuckermessgerät: klarere Beschriftungen (1.171.393.177, Issue #499)
+- Bericht und Schalter besser antippbar, Hinweis zum Betreff der Mail (1.171.393.178, Issue #500)
+- Messungen in Braun statt Rot (1.171.394.178, Issue #501)
 
 ## Installieren
 
@@ -72,6 +81,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.169.383.175 | 344 | `fdb52652501d4d051dff7006ef268c0a5bd1a1346674cfcdaecbe21f1ad010fb` |
 | 1.167.383.170 | 343 | `fee389193da0083214a8fabf773d2fd5ac176acc465d76c80106a5a267318874` |
 | 1.166.383.169 | 342 | `3de451534dc29bb9011f49bd085f1e987c5706dc9139c646b7cda10732465f73` |
 | 1.164.383.169 | 341 | `1c24ac8abbc7f41092b44a99b3740214ad0c141c7cf25d3c344f70ea43d1fb97` |
