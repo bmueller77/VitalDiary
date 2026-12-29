@@ -15,7 +15,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.171.394.178 | 345 | [VitalDiary-1.171.394.178.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.171.394.178.apk) | `642e57693e34569afa0799c1f438255c8a2594595d278f3d4da931b8a06a643b` |
+| 1.172.394.178 | 346 | [VitalDiary-1.172.394.178.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.172.394.178.apk) | `820d94b327e9e1e83c8eebdc23f1b99b19c2d60eb8ac4f542aff8faf8b597357` |
 
 Stand: 29.12.2026
 
@@ -25,22 +25,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- „Medikamente heute“: Button „Rückgängig“ entfernt (1.169.384.175, Issue #487)
-- Online-Suche: Zufallsname mit Würfelbutton im Hinweis (1.169.385.175, #486)
-- „Kantine“ aus den vordefinierten Orten genommen (1.169.386.175, Issue #488)
-- Bericht: „Teilen“ statt „Senden“ (1.169.387.175, Issue #489)
-- Ziele: gefärbte Spitze des Balkens auch bei 0 % (1.169.388.175, Issue #490)
-- Verlauf je Waage: Auswahl, Tagesmittel und Doppelkreis (1.170.388.175, Issue #491)
-- Zweite Waage am selben Tag: Wasser, Knochen und Grundumsatz bleiben erhalten (1.170.388.176, Issue #492)
-- „Medikamente heute“: + für optionale Einnahmen und Button „Medikamentenplan“ (1.171.388.176, Issue #497)
-- Diabetes-Schalter entfernt, HbA1c ohne Einordnung (1.171.389.176, Issue #493)
-- Spracheingabe meldet, wenn nichts erkannt wurde, und nennt die Menge (1.171.389.177, Issue #494)
-- Klarere Texte bei erstem Start, Sperre und Einrichtung (1.171.390.177, Issue #495)
-- Stände der Sicherung und Texte der Erinnerungen klarer (1.171.391.177, Issue #496)
-- Eintragen leichter: größere Vorschläge, Farben der Pyramide erklärt, klarere Wörter (1.171.392.177, Issue #498)
-- Messwerte und Blutzuckermessgerät: klarere Beschriftungen (1.171.393.177, Issue #499)
-- Bericht und Schalter besser antippbar, Hinweis zum Betreff der Mail (1.171.393.178, Issue #500)
-- Messungen in Braun statt Rot (1.171.394.178, Issue #501)
+- FitDays-Maßband ER307UWB per Bluetooth (1.172.394.178, Issue #440)
 
 ## Installieren
 
@@ -81,6 +66,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.171.394.178 | 345 | `642e57693e34569afa0799c1f438255c8a2594595d278f3d4da931b8a06a643b` |
 | 1.169.383.175 | 344 | `fdb52652501d4d051dff7006ef268c0a5bd1a1346674cfcdaecbe21f1ad010fb` |
 | 1.167.383.170 | 343 | `fee389193da0083214a8fabf773d2fd5ac176acc465d76c80106a5a267318874` |
 | 1.166.383.169 | 342 | `3de451534dc29bb9011f49bd085f1e987c5706dc9139c646b7cda10732465f73` |
