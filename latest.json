@@ -1,11 +1,19 @@
 {
-  "version": "1.166.383.169",
-  "build": 342,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.166.383.169.apk",
-  "sha256": "3de451534dc29bb9011f49bd085f1e987c5706dc9139c646b7cda10732465f73",
-  "date": "2026-12-28",
-  "commit": "7c284f773db232ad6e882be18dabb37a26ab12e9",
+  "version": "1.167.383.170",
+  "build": 343,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.167.383.170.apk",
+  "sha256": "fee389193da0083214a8fabf773d2fd5ac176acc465d76c80106a5a267318874",
+  "date": "2026-12-29",
+  "commit": "d9f9914469dea26b1318d0c491620f12ba7edc51",
   "history": [
+    {
+      "build": 343,
+      "version": "1.167.383.170",
+      "neu": [
+        "Muskelmasse aus Health Connect: Knochen nicht mehr doppelt abziehen, doppelte Punkte entfernen (1.166.383.170, #478)",
+        "Schlafwerte der Nacht in der versteckten Erprobung ergänzt (1.167.383.170, #476)"
+      ]
+    },
     {
       "build": 342,
       "version": "1.166.383.169",
@@ -449,19 +457,6 @@
       "version": "1.122.247.78",
       "neu": [
         "Gesundheit › Viszeralfett: Fläche nach Samouda 2013 mit Verlauf (1.122.247.78, Issue #265)"
-      ]
-    },
-    {
-      "build": 312,
-      "version": "1.122.246.78",
-      "neu": [
-        "Körperwaage: Ergebnisse auf dem Display der Waage (1.122.240.78, Issue #260)",
-        "Körperwaage: Rumpf nur in der Summe, Hinweis zur Abweichung, Quittung für jedes B1 (1.122.241.78, Issue #261)",
-        "Körperwaage: Muskelmasse und Protein in der Ergebniskarte (1.122.242.78, Issue #262)",
-        "Körperumfänge: Oberschenkel oben messen, direkt unter der Gesäßfalte (1.122.243.78, Issue #267)",
-        "Körperwaage: Viszeralfett aus Körperumfängen nach Samouda 2013 (1.122.244.78, Issue #263)",
-        "Körperumfänge: Schaubild mit weiblicher und männlicher Silhouette (1.122.245.78, Issue #266)",
-        "Körperwaage: fehlende Werte als „k.A.“ mit Grund, Karte nach den Fähigkeiten der Waage (1.122.246.78, Issue #264)"
       ]
     }
   ]
