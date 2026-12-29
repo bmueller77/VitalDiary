@@ -15,7 +15,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.167.383.170 | 343 | [VitalDiary-1.167.383.170.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.167.383.170.apk) | `fee389193da0083214a8fabf773d2fd5ac176acc465d76c80106a5a267318874` |
+| 1.169.383.175 | 344 | [VitalDiary-1.169.383.175.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.169.383.175.apk) | `fdb52652501d4d051dff7006ef268c0a5bd1a1346674cfcdaecbe21f1ad010fb` |
 
 Stand: 29.12.2026
 
@@ -25,8 +25,13 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Muskelmasse aus Health Connect: Knochen nicht mehr doppelt abziehen, doppelte Punkte entfernen (1.166.383.170, #478)
-- Schlafwerte der Nacht in der versteckten Erprobung ergänzt (1.167.383.170, #476)
+- Schlafdetails: Schlafphasen stehen wieder lesbar untereinander (1.167.383.171, Issue #479)
+- Erinnerungen fallen nicht mehr aus, wenn die App kurz nach der Uhrzeit geöffnet wird (1.167.383.172, Issue #480)
+- Erinnerung an Medikamente nennt alle offenen Uhrzeiten (1.167.383.173, Issue #481)
+- Automatische Sicherung fällt nicht mehr aus, wenn das Smartphone vor der Sperre einschläft (1.167.383.174, Issue #482)
+- Erinnerung an Medikamente gilt auch nach Mitternacht für den richtigen Tag (1.167.383.175, Issue #484)
+- Strichcode: Ergebnis als Dialog, Online-Suche auf Wunsch (1.168.383.175, #483)
+- „Medikamente heute“ als Zahlenreihe mit Buttons je Tablette (1.169.383.175, Issue #485)
 
 ## Installieren
 
@@ -67,6 +72,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.167.383.170 | 343 | `fee389193da0083214a8fabf773d2fd5ac176acc465d76c80106a5a267318874` |
 | 1.166.383.169 | 342 | `3de451534dc29bb9011f49bd085f1e987c5706dc9139c646b7cda10732465f73` |
 | 1.164.383.169 | 341 | `1c24ac8abbc7f41092b44a99b3740214ad0c141c7cf25d3c344f70ea43d1fb97` |
 | 1.163.381.169 | 340 | `4ce2c1d4a6235f5cbc166c72f1cd63c59a36314ded9026247dcd63f1c96fe65d` |
