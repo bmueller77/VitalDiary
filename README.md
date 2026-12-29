@@ -15,7 +15,7 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.172.394.178 | 346 | [VitalDiary-1.172.394.178.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.172.394.178.apk) | `820d94b327e9e1e83c8eebdc23f1b99b19c2d60eb8ac4f542aff8faf8b597357` |
+| 1.181.401.179 | 347 | [VitalDiary-1.181.401.179.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.181.401.179.apk) | `51907a4bffcb8361e699b4931416a604f6a170904ffe17513f9c6a4f59162f06` |
 
 Stand: 29.12.2026
 
@@ -25,7 +25,17 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- FitDays-Maßband ER307UWB per Bluetooth (1.172.394.178, Issue #440)
+- Cosori NutriLens: fl oz mit der britischen Unze umrechnen (1.172.394.179, Issue #444)
+- Vitamine, Mineralstoffe und weitere Nährwerte (1.173.394.179, Issue #502)
+- Lebensmittel nach Namen online suchen, weitere Nährwerte im Ergebnis (1.174.394.179, #503)
+- Cosori: Milch in ml und fl oz sowie lb:oz in Gramm umrechnen (#444)
+- Cosori: Tasten, Vorschlag, Live-Anzeige, Lebensmittelliste und Abschaltzeit (#444)
+- Cosori: Hilfe zu fehlenden Nährwerten auf der Waage berichtigt (1.179.398.179, #444)
+- OneTouch: Uhr lesen und bei falscher Zeit hinweisen, nach dem Koppeln einmal neu verbinden (1.179.399.179, Issue #442)
+- Accu-Chek Mobile aus der Geräteauswahl genommen (1.179.400.179, Issue #442)
+- Versteckte Erprobung: Abstand der Abrufe wählbar, ab 10 Minuten (1.180.400.179, #476)
+- Tab „Ernährung“ unter Gesundheit: Trinkmenge mit Ziel und Grenzen, Wasser aus Lebensmitteln, Nährwerte je Tag (1.181.400.179, Issue #504)
+- Suche: Alltagswörter für Unverpacktes, etwa „Blaubeeren“ und „Rinderhackfleisch“ (1.181.401.179, Issue #506)
 
 ## Installieren
 
@@ -66,6 +76,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.172.394.178 | 346 | `820d94b327e9e1e83c8eebdc23f1b99b19c2d60eb8ac4f542aff8faf8b597357` |
 | 1.171.394.178 | 345 | `642e57693e34569afa0799c1f438255c8a2594595d278f3d4da931b8a06a643b` |
 | 1.169.383.175 | 344 | `fdb52652501d4d051dff7006ef268c0a5bd1a1346674cfcdaecbe21f1ad010fb` |
 | 1.167.383.170 | 343 | `fee389193da0083214a8fabf773d2fd5ac176acc465d76c80106a5a267318874` |

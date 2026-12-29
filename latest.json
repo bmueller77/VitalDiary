@@ -1,11 +1,28 @@
 {
-  "version": "1.172.394.178",
-  "build": 346,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.172.394.178.apk",
-  "sha256": "820d94b327e9e1e83c8eebdc23f1b99b19c2d60eb8ac4f542aff8faf8b597357",
+  "version": "1.181.401.179",
+  "build": 347,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.181.401.179.apk",
+  "sha256": "51907a4bffcb8361e699b4931416a604f6a170904ffe17513f9c6a4f59162f06",
   "date": "2026-12-29",
-  "commit": "abc0c8d47037fd4fbef7e53a800f567dda807691",
+  "commit": "dd221e0c28d24377db6666fbc000d35847f86128",
   "history": [
+    {
+      "build": 347,
+      "version": "1.181.401.179",
+      "neu": [
+        "Cosori NutriLens: fl oz mit der britischen Unze umrechnen (1.172.394.179, Issue #444)",
+        "Vitamine, Mineralstoffe und weitere Nährwerte (1.173.394.179, Issue #502)",
+        "Lebensmittel nach Namen online suchen, weitere Nährwerte im Ergebnis (1.174.394.179, #503)",
+        "Cosori: Milch in ml und fl oz sowie lb:oz in Gramm umrechnen (#444)",
+        "Cosori: Tasten, Vorschlag, Live-Anzeige, Lebensmittelliste und Abschaltzeit (#444)",
+        "Cosori: Hilfe zu fehlenden Nährwerten auf der Waage berichtigt (1.179.398.179, #444)",
+        "OneTouch: Uhr lesen und bei falscher Zeit hinweisen, nach dem Koppeln einmal neu verbinden (1.179.399.179, Issue #442)",
+        "Accu-Chek Mobile aus der Geräteauswahl genommen (1.179.400.179, Issue #442)",
+        "Versteckte Erprobung: Abstand der Abrufe wählbar, ab 10 Minuten (1.180.400.179, #476)",
+        "Tab „Ernährung“ unter Gesundheit: Trinkmenge mit Ziel und Grenzen, Wasser aus Lebensmitteln, Nährwerte je Tag (1.181.400.179, Issue #504)",
+        "Suche: Alltagswörter für Unverpacktes, etwa „Blaubeeren“ und „Rinderhackfleisch“ (1.181.401.179, Issue #506)"
+      ]
+    },
     {
       "build": 346,
       "version": "1.172.394.178",
@@ -425,36 +442,6 @@
         "Kopfband und untere Leiste flacher (1.128.275.94, Issue #300)",
         "Untere Leiste: Rahmen der Ziele etwa 30 % breit (1.128.276.94, Issue #302)",
         "Kopfband klappt beim Scrollen weg (1.128.277.94, Issue #301)"
-      ]
-    },
-    {
-      "build": 316,
-      "version": "1.128.274.94",
-      "neu": [
-        "Gesundheit: Reiter „Gewicht“ und eigener Reiter „Umfänge“ (1.127.260.86, Issue #284)",
-        "Körperwaage: Messung startet von selbst nach dem Verbinden (1.127.261.86, Issue #285)",
-        "Größte Schrift: Titel und Kopfband in voller Größe, Prüfung auf verkleinerte Schrift (1.127.262.86, Issue #283)",
-        "Größte Schrift: untere Leiste in voller Größe mit Silbentrennung (1.127.263.86, Issue #283)",
-        "Größte Schrift: Kalender der Medikamente als Liste statt kleiner Ziffern (1.127.264.86, Issue #283)",
-        "Größte Schrift: großer Wert unter Gesundheit in voller Größe (1.127.265.86, Issue #283)",
-        "Größte Schrift: Gewicht im Fenster der Körperwaage ohne Umbruch mitten im Wort (1.127.265.87, Issue #287)",
-        "Jetzt-Linie im Heft nicht über den Rand, Prüfung des aufgeklappten + (1.127.265.88, Issue #283)",
-        "Kalender der Medikamente bei System 2,0 wieder als Raster (1.127.265.89, Issue #283)",
-        "Körperwaage: Anleitung zur Haltung mit Bildern (1.127.266.89, Issue #286)",
-        "Gesundheit › Messwerte zeigt Werte aus Health Connect (1.127.266.90, Issue #288)",
-        "Tagebuch ohne Herkunft „Health Connect“ (1.127.267.90, Issue #289)",
-        "Verdauung: Buttons hart, normal, weich wieder in einer Reihe (1.127.267.91, Issue #290)",
-        "Große Schrift: nach Platz messen statt fester Schwelle (1.127.268.91, Issue #291)",
-        "Tagesplan: Karte Nachtruhe platzsparend (1.127.269.91, Issue #293)",
-        "MediClin-Kantine statt Kantine, ohne Plan und Wochentag (1.127.270.91, Issue #294)",
-        "Große Schrift: übrige Stellen nach Platz messen (1.127.271.91, Issue #295)",
-        "„Immer übernehmen“ für Schlafzeiten und Trainings aus Health Connect (1.128.271.91, Issue #292)",
-        "Körperwaage: keine Fachwerte auf der Oberfläche (1.128.272.91, Issue #297)",
-        "Treffer überschreibt kein vorhandenes Lebensmittel (1.128.272.92, Issue #296)",
-        "Körperwaage: Muskeln je Körperteil mit Veränderung und Seitenvergleich (1.128.273.92, Issue #297)",
-        "Körperwaage: ganzer Körper oben mit Einstufung (1.128.274.92, Issue #297)",
-        "Angepasster Treffer wird ein eigenes Lebensmittel (1.128.274.93, Issue #298)",
-        "Zutatenname bekommt bei großer Schrift die volle Breite (1.128.274.94, Issue #299)"
       ]
     }
   ]
