@@ -6,8 +6,9 @@
 <title>VitalDiary: Demo im Browser</title>
 <meta name="description" content="Klickbare Demo der Android-App VitalDiary mit erfundenen Daten.">
 <style>
-/* Handschrift „Caveat“, SIL Open Font License 1.1, liegt samt Lizenz im Ordner schrift */
-@font-face { font-family: Caveat; src: url(schrift/caveat.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+/* Handschrift „Kalam“, SIL Open Font License 1.1, liegt samt Lizenz im Ordner schrift */
+@font-face { font-family: Kalam; src: url(schrift/kalam-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Kalam; src: url(schrift/kalam-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
 :root { --text: #1f2a24; --leise: #56635b; --bg: #f4efe6; --karte: #ffffff; --linie: #d9dfd6; --gruen: #2e6b4f; --rahmen: #262e2a; --stift: #c3102b; --papier: #fffaf0;
   --f: 0.5; }
 @media (prefers-color-scheme: dark) { :root { --text: #e4ece7; --leise: #a5b3aa; --bg: #121815; --karte: #1b231f; --linie: #33403a;
@@ -39,16 +40,17 @@ a { color: var(--gruen); }
 .stelle.ohne { cursor: default; }
 .stelle.ohne.tipp { cursor: help; }
 /* Hinweise mit rotem Stift: Zettel neben dem Gerät, Kringel um Buttons und Zettel am Button */
-.notiz, .zettel { font: 600 1.55rem/1.15 Caveat, "Segoe Print", "Bradley Hand", cursive; color: var(--stift); background: var(--papier);
+.notiz, .zettel { font: 400 1.25rem/1.35 Kalam, "Segoe Print", "Bradley Hand", cursive; color: var(--stift); background: var(--papier);
   border-radius: 3px; box-shadow: 0 6px 18px -6px rgba(0,0,0,.45); }
 .notiz { grid-area: notiz; position: relative; padding: 1.1rem 1.2rem 1.2rem; transform: rotate(1.2deg); max-width: 18rem; }
-.notiz strong { display: block; width: fit-content; font-size: 1.9rem; line-height: 1; margin-bottom: .55rem; padding-bottom: .25rem;
+.notiz strong { display: block; width: fit-content; font-size: 1.5rem; line-height: 1.15; margin-bottom: .55rem; padding-bottom: .25rem;
   background: no-repeat left bottom / 100% 7px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 7' preserveAspectRatio='none'%3E%3Cpath d='M1 4C20 1 45 6 70 3S95 4 99 2' fill='none' stroke='%23c3102b' stroke-width='2' vector-effect='non-scaling-stroke' stroke-linecap='round'/%3E%3C/svg%3E"); }
 .notiz svg { position: absolute; right: 100%; top: 1.2rem; width: 3rem; height: 2.4rem; overflow: visible; }
 svg.stift { fill: none; stroke: var(--stift); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
 svg.kringel { position: absolute; overflow: visible; }
-.zettel { position: absolute; z-index: 3; padding: .55rem .8rem .6rem; font-size: 1.4rem; transform: rotate(-.8deg); pointer-events: none; }
-.zettel small { display: block; font-size: 1.15rem; margin-top: .25rem; opacity: .85; }
+.zettel { position: absolute; z-index: 3; padding: .55rem .8rem .5rem; font-size: 1.15rem; transform: rotate(-.8deg); pointer-events: none; }
+.zettel small { display: block; font-size: 1rem; margin-top: .25rem; opacity: .85; }
+@media (max-height: 640px) { .zettel { font-size: 1rem; line-height: 1.2; padding: .4rem .7rem .35rem; } .zettel small { font-size: .9rem; } }
 .pfeil { position: absolute; z-index: 3; overflow: visible; }
 .zug { stroke-dasharray: 1; stroke-dashoffset: 0; animation: zug .45s ease-out; }
 @keyframes zug { from { stroke-dashoffset: 1; } }
