@@ -15,9 +15,9 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.181.401.179 | 347 | [VitalDiary-1.181.401.179.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.181.401.179.apk) | `51907a4bffcb8361e699b4931416a604f6a170904ffe17513f9c6a4f59162f06` |
+| 1.185.406.183 | 348 | [VitalDiary-1.185.406.183.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.185.406.183.apk) | `7c3c994367e0fc575f8eb1ef19bbc44cdc2b2d63b99b4e6be3b4e9f424b434df` |
 
-Stand: 29.12.2026
+Stand: 30.12.2026
 
 **Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
 Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
@@ -25,17 +25,17 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Cosori NutriLens: fl oz mit der britischen Unze umrechnen (1.172.394.179, Issue #444)
-- Vitamine, Mineralstoffe und weitere Nährwerte (1.173.394.179, Issue #502)
-- Lebensmittel nach Namen online suchen, weitere Nährwerte im Ergebnis (1.174.394.179, #503)
-- Cosori: Milch in ml und fl oz sowie lb:oz in Gramm umrechnen (#444)
-- Cosori: Tasten, Vorschlag, Live-Anzeige, Lebensmittelliste und Abschaltzeit (#444)
-- Cosori: Hilfe zu fehlenden Nährwerten auf der Waage berichtigt (1.179.398.179, #444)
-- OneTouch: Uhr lesen und bei falscher Zeit hinweisen, nach dem Koppeln einmal neu verbinden (1.179.399.179, Issue #442)
-- Accu-Chek Mobile aus der Geräteauswahl genommen (1.179.400.179, Issue #442)
-- Versteckte Erprobung: Abstand der Abrufe wählbar, ab 10 Minuten (1.180.400.179, #476)
-- Tab „Ernährung“ unter Gesundheit: Trinkmenge mit Ziel und Grenzen, Wasser aus Lebensmitteln, Nährwerte je Tag (1.181.400.179, Issue #504)
-- Suche: Alltagswörter für Unverpacktes, etwa „Blaubeeren“ und „Rinderhackfleisch“ (1.181.401.179, Issue #506)
+- OneTouch: Koppeln einmal von selbst wiederholen, klarere Anleitung zu Bluetooth (1.181.402.179, Issue #442)
+- Cosori: Tara und Einheit an der Waage umstellen, Antworten prüfen (1.182.403.180, #444)
+- Küchenwaage Etekcity Nutrition Scale eingebaut (1.183.403.180, #508)
+- Hinweis vor der Online-Suche: je Suche ein Schalter (1.183.403.181, #509)
+- Online-Suche nach Namen findet auch Marken (1.183.403.182, #510)
+- Markenprodukte ohne HTML-Kürzel im Namen (1.183.403.183, #511)
+- Eigene Lebensmittel ohne Komma und in anderer Wortfolge finden (1.183.404.183, #512)
+- Beurer GL 49: Uhr lesen und auf Wunsch stellen (1.184.404.183, #513)
+- „Unterstützen“: freiwilliger Beitrag über Wero, Buy Me a Coffee und PayPal (1.185.404.183, #514)
+- „Über VitalDiary“ steht unter Mehr › App (1.185.405.183, #516)
+- Kein Versprechen „kostenlos“ oder „ohne Werbung“ (1.185.406.183, #517)
 
 ## Installieren
 
@@ -76,6 +76,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.181.401.179 | 347 | `51907a4bffcb8361e699b4931416a604f6a170904ffe17513f9c6a4f59162f06` |
 | 1.172.394.178 | 346 | `820d94b327e9e1e83c8eebdc23f1b99b19c2d60eb8ac4f542aff8faf8b597357` |
 | 1.171.394.178 | 345 | `642e57693e34569afa0799c1f438255c8a2594595d278f3d4da931b8a06a643b` |
 | 1.169.383.175 | 344 | `fdb52652501d4d051dff7006ef268c0a5bd1a1346674cfcdaecbe21f1ad010fb` |

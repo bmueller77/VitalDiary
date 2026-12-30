@@ -1,11 +1,28 @@
 {
-  "version": "1.181.401.179",
-  "build": 347,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.181.401.179.apk",
-  "sha256": "51907a4bffcb8361e699b4931416a604f6a170904ffe17513f9c6a4f59162f06",
-  "date": "2026-12-29",
-  "commit": "dd221e0c28d24377db6666fbc000d35847f86128",
+  "version": "1.185.406.183",
+  "build": 348,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.185.406.183.apk",
+  "sha256": "7c3c994367e0fc575f8eb1ef19bbc44cdc2b2d63b99b4e6be3b4e9f424b434df",
+  "date": "2026-12-30",
+  "commit": "2b869358818ccc8d1c771f97e6299e7bf848f5be",
   "history": [
+    {
+      "build": 348,
+      "version": "1.185.406.183",
+      "neu": [
+        "OneTouch: Koppeln einmal von selbst wiederholen, klarere Anleitung zu Bluetooth (1.181.402.179, Issue #442)",
+        "Cosori: Tara und Einheit an der Waage umstellen, Antworten prüfen (1.182.403.180, #444)",
+        "Küchenwaage Etekcity Nutrition Scale eingebaut (1.183.403.180, #508)",
+        "Hinweis vor der Online-Suche: je Suche ein Schalter (1.183.403.181, #509)",
+        "Online-Suche nach Namen findet auch Marken (1.183.403.182, #510)",
+        "Markenprodukte ohne HTML-Kürzel im Namen (1.183.403.183, #511)",
+        "Eigene Lebensmittel ohne Komma und in anderer Wortfolge finden (1.183.404.183, #512)",
+        "Beurer GL 49: Uhr lesen und auf Wunsch stellen (1.184.404.183, #513)",
+        "„Unterstützen“: freiwilliger Beitrag über Wero, Buy Me a Coffee und PayPal (1.185.404.183, #514)",
+        "„Über VitalDiary“ steht unter Mehr › App (1.185.405.183, #516)",
+        "Kein Versprechen „kostenlos“ oder „ohne Werbung“ (1.185.406.183, #517)"
+      ]
+    },
     {
       "build": 347,
       "version": "1.181.401.179",
@@ -433,15 +450,6 @@
         "Warnung beim Ändern der eigenen Ernährungspyramide (1.129.282.94, Issue #308)",
         "Karte Ernährungspyramide im Tagebuch anfangs zugeklappt (1.129.283.94, Issue #309)",
         "Verdauung und Ins Bett: Zahl und Einheit zusammen (1.129.283.95, Issue #313)"
-      ]
-    },
-    {
-      "build": 317,
-      "version": "1.128.277.94",
-      "neu": [
-        "Kopfband und untere Leiste flacher (1.128.275.94, Issue #300)",
-        "Untere Leiste: Rahmen der Ziele etwa 30 % breit (1.128.276.94, Issue #302)",
-        "Kopfband klappt beim Scrollen weg (1.128.277.94, Issue #301)"
       ]
     }
   ]
