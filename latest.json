@@ -1,11 +1,42 @@
 {
-  "version": "1.185.406.183",
-  "build": 348,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.185.406.183.apk",
-  "sha256": "7c3c994367e0fc575f8eb1ef19bbc44cdc2b2d63b99b4e6be3b4e9f424b434df",
-  "date": "2026-12-30",
-  "commit": "2b869358818ccc8d1c771f97e6299e7bf848f5be",
+  "version": "1.190.422.186",
+  "build": 349,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.190.422.186.apk",
+  "sha256": "bd0540e7552e18c38cacf0257ebf6fa56e1558154d25746775e41c679062aa38",
+  "size": 27719313,
+  "date": "2026-12-31",
+  "commit": "5a7c21034314588e974f1a40e2b71a3b777f1907",
   "history": [
+    {
+      "build": 349,
+      "version": "1.190.422.186",
+      "neu": [
+        "Verlauf der Trinkmenge: Grenzen ohne hellen Streifen, hinter den Balken (1.185.407.183, Issue #518)",
+        "Wiegen-Dialog: alle Nährwerte zum Auf- und Zuklappen (1.185.408.183, #515)",
+        "Wiegen-Dialog: Gewicht und Buttons stehen fest, Meldungen verschieben nichts (1.185.409.183, #519)",
+        "Messfenster: Buttons stehen fest, Wirkung ohne Scrollen sichtbar (1.185.410.183, #520)",
+        "Fenster für Blutdruck, Körperwaagen und Gerätesuche: Buttons stehen fest (1.185.411.183, #521)",
+        "Medikamente: Button zeigt die geplante Menge statt „Menge eintragen“ (1.185.412.183, Verbesserung, #522)",
+        "Medikamentenplan: Bereiche wie 5–8 als Orientierung (1.186.412.183, neue Funktion, #523)",
+        "Tagebuch, PIN, Funktionen und Feedback: Buttons bleiben stehen (1.186.413.183, Verbesserung, #524)",
+        "Stuhlgang und Urinfarbe: fünf Stufen mit eigenem Schieberegler (1.187.413.183, neue Funktion, #525)",
+        "Durchsichtigkeit und Zoom im Scanner mit dem Schieberegler der App (1.187.414.183, Verbesserung, #525)",
+        "Rückfragen vor dem Verwerfen und Löschen überall gleich (1.187.415.183, Verbesserung, #526)",
+        "Testkanal: Testversionen vor der Freigabe anbieten (1.188.415.183, neue Funktion, #529)",
+        "Einheitlich 2 von 3: Speichern, Listen, Mengen, Datum und Stufen überall gleich (1.188.416.183, #527)",
+        "Demodaten über ein Jahr mit Essensfotos (1.188.417.183, Verbesserung, #530)",
+        "Foto ohne Text macht den Tag unvollständig (1.188.417.184, Bugfix, #532)",
+        "Vorschau der Tagebuchansichten: Zeilen überlappen bei großer Schrift nicht (1.188.417.185, Bugfix, #533)",
+        "Portionen fertiger Gerichte berichtigt, Lasagne 250 g statt 75 g (1.188.417.186, Bugfix, #531)",
+        "Updates in der App laden, prüfen und installieren (1.189.417.186, #535)",
+        "Dasselbe „+“-Menü im Tagebuch und unter Gesundheit, mit Gewicht, Umfängen und Blutwerten (1.190.417.186, Funktion, #537, #534)",
+        "Einheitlich 3 von 3: Schriftgrößen, Formatierung, Abstände und gemeinsame Kante in Karten (1.188.418.186, #528)",
+        "Buttons bleiben beim Eintragen, bei Diagnosen und unter Mehr stehen (1.190.418.186, #536)",
+        "Zweite Ebene unter „Messwert“ im „+“-Menü, jede Messung direkt wählbar (1.190.420.186, Verbesserung, #537)",
+        "Beim Eintragen rutscht nichts mehr unter dem Finger weg (1.190.421.186, #538)",
+        "Nach dem Speichern ist der Eintrag zu sehen, weitere Buttons stehen fest (1.190.422.186, #539)"
+      ]
+    },
     {
       "build": 348,
       "version": "1.185.406.183",
@@ -436,20 +467,6 @@
       "neu": [
         "Details zu Trainings aus Health Connect (1.130.283.95, Issue #312)",
         "Mehr: Reiter zum Wischen (1.130.284.95, Issue #311)"
-      ]
-    },
-    {
-      "build": 318,
-      "version": "1.129.283.95",
-      "neu": [
-        "Grundumsatz aus eigenen Daten: Schalter, Frage im Tagebuch, Antwort je Tag (1.129.277.94, Issue #303)",
-        "Gesundheit: Reiter per Wischen wechseln (1.129.278.94, Issue #304)",
-        "Tagebuch: Symbole je Art und auf den Buttons (1.129.279.94, Issue #305)",
-        "„Ernährungspyramide“ statt „Lebensmittelgruppen“ (1.129.280.94, Issue #306)",
-        "Karte Ernährungspyramide: Stift statt „Korrigieren“ (1.129.281.94, Issue #307)",
-        "Warnung beim Ändern der eigenen Ernährungspyramide (1.129.282.94, Issue #308)",
-        "Karte Ernährungspyramide im Tagebuch anfangs zugeklappt (1.129.283.94, Issue #309)",
-        "Verdauung und Ins Bett: Zahl und Einheit zusammen (1.129.283.95, Issue #313)"
       ]
     }
   ]

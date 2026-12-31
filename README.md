@@ -15,9 +15,9 @@ Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundh
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.185.406.183 | 348 | [VitalDiary-1.185.406.183.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.185.406.183.apk) | `7c3c994367e0fc575f8eb1ef19bbc44cdc2b2d63b99b4e6be3b4e9f424b434df` |
+| 1.190.422.186 | 349 | [VitalDiary-1.190.422.186.apk](https://github.com/bmueller77/VitalDiary/raw/main/apk/VitalDiary-1.190.422.186.apk) | `bd0540e7552e18c38cacf0257ebf6fa56e1558154d25746775e41c679062aa38` |
 
-Stand: 30.12.2026
+Stand: 31.12.2026
 
 **Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
 Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
@@ -25,17 +25,30 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- OneTouch: Koppeln einmal von selbst wiederholen, klarere Anleitung zu Bluetooth (1.181.402.179, Issue #442)
-- Cosori: Tara und Einheit an der Waage umstellen, Antworten prüfen (1.182.403.180, #444)
-- Küchenwaage Etekcity Nutrition Scale eingebaut (1.183.403.180, #508)
-- Hinweis vor der Online-Suche: je Suche ein Schalter (1.183.403.181, #509)
-- Online-Suche nach Namen findet auch Marken (1.183.403.182, #510)
-- Markenprodukte ohne HTML-Kürzel im Namen (1.183.403.183, #511)
-- Eigene Lebensmittel ohne Komma und in anderer Wortfolge finden (1.183.404.183, #512)
-- Beurer GL 49: Uhr lesen und auf Wunsch stellen (1.184.404.183, #513)
-- „Unterstützen“: freiwilliger Beitrag über Wero, Buy Me a Coffee und PayPal (1.185.404.183, #514)
-- „Über VitalDiary“ steht unter Mehr › App (1.185.405.183, #516)
-- Kein Versprechen „kostenlos“ oder „ohne Werbung“ (1.185.406.183, #517)
+- Verlauf der Trinkmenge: Grenzen ohne hellen Streifen, hinter den Balken (1.185.407.183, Issue #518)
+- Wiegen-Dialog: alle Nährwerte zum Auf- und Zuklappen (1.185.408.183, #515)
+- Wiegen-Dialog: Gewicht und Buttons stehen fest, Meldungen verschieben nichts (1.185.409.183, #519)
+- Messfenster: Buttons stehen fest, Wirkung ohne Scrollen sichtbar (1.185.410.183, #520)
+- Fenster für Blutdruck, Körperwaagen und Gerätesuche: Buttons stehen fest (1.185.411.183, #521)
+- Medikamente: Button zeigt die geplante Menge statt „Menge eintragen“ (1.185.412.183, Verbesserung, #522)
+- Medikamentenplan: Bereiche wie 5–8 als Orientierung (1.186.412.183, neue Funktion, #523)
+- Tagebuch, PIN, Funktionen und Feedback: Buttons bleiben stehen (1.186.413.183, Verbesserung, #524)
+- Stuhlgang und Urinfarbe: fünf Stufen mit eigenem Schieberegler (1.187.413.183, neue Funktion, #525)
+- Durchsichtigkeit und Zoom im Scanner mit dem Schieberegler der App (1.187.414.183, Verbesserung, #525)
+- Rückfragen vor dem Verwerfen und Löschen überall gleich (1.187.415.183, Verbesserung, #526)
+- Testkanal: Testversionen vor der Freigabe anbieten (1.188.415.183, neue Funktion, #529)
+- Einheitlich 2 von 3: Speichern, Listen, Mengen, Datum und Stufen überall gleich (1.188.416.183, #527)
+- Demodaten über ein Jahr mit Essensfotos (1.188.417.183, Verbesserung, #530)
+- Foto ohne Text macht den Tag unvollständig (1.188.417.184, Bugfix, #532)
+- Vorschau der Tagebuchansichten: Zeilen überlappen bei großer Schrift nicht (1.188.417.185, Bugfix, #533)
+- Portionen fertiger Gerichte berichtigt, Lasagne 250 g statt 75 g (1.188.417.186, Bugfix, #531)
+- Updates in der App laden, prüfen und installieren (1.189.417.186, #535)
+- Dasselbe „+“-Menü im Tagebuch und unter Gesundheit, mit Gewicht, Umfängen und Blutwerten (1.190.417.186, Funktion, #537, #534)
+- Einheitlich 3 von 3: Schriftgrößen, Formatierung, Abstände und gemeinsame Kante in Karten (1.188.418.186, #528)
+- Buttons bleiben beim Eintragen, bei Diagnosen und unter Mehr stehen (1.190.418.186, #536)
+- Zweite Ebene unter „Messwert“ im „+“-Menü, jede Messung direkt wählbar (1.190.420.186, Verbesserung, #537)
+- Beim Eintragen rutscht nichts mehr unter dem Finger weg (1.190.421.186, #538)
+- Nach dem Speichern ist der Eintrag zu sehen, weitere Buttons stehen fest (1.190.422.186, #539)
 
 ## Installieren
 
@@ -48,8 +61,8 @@ Alle Versionen sind mit demselben Schlüssel signiert. SHA-256 des Zertifikats:
 `e66aa839343780b27a6a3efc3e55ad083948ff8b23b15eeb99ae9c6730b33b94`
 
 Alle Daten bleiben verschlüsselt auf dem Gerät. Internet nutzt die App nur, wenn unter Mehr › Updates die
-Update-Prüfung eingeschaltet ist: Dann lädt sie einmal am Tag die Datei `latest.json` aus diesem Repository und
-sendet keine Tagebuchdaten.
+Update-Prüfung eingeschaltet ist: Dann lädt sie einmal am Tag die Datei `latest.json` aus diesem Repository, mit
+„Testversionen anbieten“ auch `latest-test.json`, und sendet keine Tagebuchdaten.
 
 ## Lebensmitteltabelle
 
@@ -76,6 +89,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.185.406.183 | 348 | `7c3c994367e0fc575f8eb1ef19bbc44cdc2b2d63b99b4e6be3b4e9f424b434df` |
 | 1.181.401.179 | 347 | `51907a4bffcb8361e699b4931416a604f6a170904ffe17513f9c6a4f59162f06` |
 | 1.172.394.178 | 346 | `820d94b327e9e1e83c8eebdc23f1b99b19c2d60eb8ac4f542aff8faf8b597357` |
 | 1.171.394.178 | 345 | `642e57693e34569afa0799c1f438255c8a2594595d278f3d4da931b8a06a643b` |
