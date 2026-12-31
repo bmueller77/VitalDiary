@@ -1,12 +1,23 @@
 {
-  "version": "1.190.422.203",
-  "build": 350,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/test/VitalDiary-1.190.422.203.apk",
-  "sha256": "ac892b8d84670d59d5fc6c5d9bd1b9af0cd67e546d0b113cb76c37f9da3e6af9",
-  "size": 27718437,
+  "version": "1.191.422.210",
+  "build": 351,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/test/VitalDiary-1.191.422.210.apk",
+  "sha256": "4f86a4690be67cdf4ee98cb789d38be4e5fd9aa42d42bf61a77a70b127e81cdf",
+  "size": 28002417,
   "date": "2026-12-31",
-  "commit": "f0b70087de563ea8c184126567ea2b1294ed7f7c",
+  "commit": "5e8bd3bc8edd6269a566079dcad996337793977c",
   "history": [
+    {
+      "build": 351,
+      "version": "1.191.422.210",
+      "neu": [
+        "Meldungen: Erfolg geht von selbst, richtiger Text nach abgebrochener Installation (1.190.422.205, #546)",
+        "Wochentage, Stand der Sicherung, Passwort beim Teilen: nichts verschiebt sich (1.190.422.208, #547)",
+        "Bericht teilen: gewähltes Datum in größter Schrift im Bild (1.190.422.209, #548)",
+        "Meldung nach „Jetzt sichern“ liegt unter den Reitern (1.190.422.210, #549)",
+        "Glückwunsch mit Animation bei einem erreichten Ziel (1.191.422.210, #545)"
+      ]
+    },
     {
       "build": 350,
       "version": "1.190.422.203",
@@ -459,16 +470,6 @@
       "version": "1.130.286.98",
       "neu": [
         "Ernährungspyramide: Fleisch, Fisch, Ei mit Stückgewicht nach Menge (1.130.286.98, Issue #318)"
-      ]
-    },
-    {
-      "build": 320,
-      "version": "1.130.286.97",
-      "neu": [
-        "Zeitleiste stürzt mit Befinden am Tag nicht mehr ab (1.130.284.96, Issue #316)",
-        "Befinden: ein Symbol überall (1.130.285.96, Issue #314)",
-        "Karte Ernährungspyramide: Wert in eigener Zeile (1.130.286.96, Issue #315)",
-        "Ernährungspyramide: Titel trennt bei größter Schrift mit Bindestrich (1.130.286.97, Issue #317)"
       ]
     }
   ]
