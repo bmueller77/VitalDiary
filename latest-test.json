@@ -1,12 +1,39 @@
 {
-  "version": "1.193.427.215",
-  "build": 352,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/test/VitalDiary-1.193.427.215.apk",
-  "sha256": "6ba7fc307d443fe72d78173d8a7989ee3945c43429cfb3fddeae60601f1fed4a",
-  "size": 28019205,
+  "version": "1.196.436.225",
+  "build": 353,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/test/VitalDiary-1.196.436.225.apk",
+  "sha256": "3deee1da772f6bb7e2e7731428d6143acbf59c7fdacb3af67debe45a4556d180",
+  "size": 28107565,
   "date": "2027-01-01",
-  "commit": "b250516e5bfafc0363da55b540cd8f489c0bd980",
+  "commit": "5268ee3752d47c352b213217dd595250c1a1afe4",
   "history": [
+    {
+      "build": 353,
+      "version": "1.196.436.225",
+      "neu": [
+        "Menge: „Reste abziehen“ bleibt beim Wechsel der Einheit stehen (1.193.427.216, #562)",
+        "Erklärungen nennen Mehr › Listen › Geschirr (1.193.427.217, #563)",
+        "Lebensmittel: „davon“-Werte nicht größer als das Ganze (1.193.427.218, #564)",
+        "Tagesziele: keine stillschweigend geänderten Zahlen (1.193.427.219, #565)",
+        "Texte: Wege unter „Mehr“ nennen den Reiter (1.193.427.220, #566)",
+        "Vitamin B6, B12 und D (1.194.427.220, #567)",
+        "Gewicht: Hinweis zum Viszeralfett-Index (1.194.428.220, #568)",
+        "Datenschutzerklärung: Wege unter „Mehr“ nennen den Reiter (1.194.428.221, #569)",
+        "Folat, Biotin, Pantothensäure und Vitamin K (1.195.428.221, #570)",
+        "Küchenwaage Izeyu LF001 eingebaut (1.196.428.221, #445)",
+        "Ratgeber „Nach der Reha“: Kachel „Beginn spätestens 3 Monate nach der Reha“ (1.196.429.221, #571)",
+        "Ratgeber: unklare Stellen verständlicher, Pflegereform ist verkündet (1.196.430.221, #572)",
+        "Hilfe: unklare Stellen verständlicher (1.196.431.221, #572)",
+        "App-Texte: unklare Stellen verständlicher (1.196.432.221, #572)",
+        "Ratgeber: langes Wort vor dem ⓘ wird nach Silben getrennt (1.196.432.222, #573)",
+        "Texte: Zeitfenster und Tagebuch statt „Bogen“ (1.196.433.222, #574)",
+        "Cosori: nach dem Übernehmen auf der Waage speichern, sortieren, ✓ übernimmt (1.196.434.223, #575)",
+        "Küchenwaagen: Getränke von selbst in ml, Milch in ml Milch (1.196.435.223, #576)",
+        "Zeitfenster der Mahlzeiten: Seite scrollt, Text liegt nicht mehr übereinander (1.196.435.224, #577)",
+        "Lebensmittel und Aktivitäten: Liste rutscht beim Ausschalten nicht mehr (1.196.435.225, #578)",
+        "MediClin-Kantine nur noch als Quelle nennen (1.196.436.225, #579)"
+      ]
+    },
     {
       "build": 352,
       "version": "1.193.427.215",
@@ -474,13 +501,6 @@
         "Wortliste: Stichwörter in fremden Wörtern berichtigt (1.130.286.101, Issue #321)",
         "Suppen als Teller mit 250 ml statt im Saftglas (1.130.286.102, Issue #322)",
         "Wortliste: keine Stichwörter in fremden Wörtern (1.130.286.103, Issue #323)"
-      ]
-    },
-    {
-      "build": 322,
-      "version": "1.130.286.99",
-      "neu": [
-        "Mengentabelle: Stückgewicht nicht von Beilagen (1.130.286.99, Issue #319)"
       ]
     }
   ]
