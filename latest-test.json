@@ -1,12 +1,30 @@
 {
-  "version": "1.191.422.210",
-  "build": 351,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/test/VitalDiary-1.191.422.210.apk",
-  "sha256": "4f86a4690be67cdf4ee98cb789d38be4e5fd9aa42d42bf61a77a70b127e81cdf",
-  "size": 28002417,
-  "date": "2026-12-31",
-  "commit": "5e8bd3bc8edd6269a566079dcad996337793977c",
+  "version": "1.193.427.215",
+  "build": 352,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/test/VitalDiary-1.193.427.215.apk",
+  "sha256": "6ba7fc307d443fe72d78173d8a7989ee3945c43429cfb3fddeae60601f1fed4a",
+  "size": 28019205,
+  "date": "2027-01-01",
+  "commit": "b250516e5bfafc0363da55b540cd8f489c0bd980",
   "history": [
+    {
+      "build": 352,
+      "version": "1.193.427.215",
+      "neu": [
+        "Glückwunsch: Inhalt des Fensters steht in der Mitte (1.191.422.211, #552)",
+        "Glückwunsch: Sprachausgabe ohne „Weiter so!“ (1.191.423.211, #552)",
+        "Eigenes Fenster je Messung, keine Umfänge mehr beim Gewicht (1.191.424.211, #553)",
+        "Fehler der Sicherung steht in der Karte statt über der Seite (1.191.424.212, #554)",
+        "Glückwunsch: Tagesziel-Meldung verdeckt keine Buttons mehr (1.191.424.213, #555)",
+        "Kopfband springt beim Scrollen nicht mehr zurück (1.191.424.214, #556)",
+        "Sehr lange Wertetabellen stürzen nicht mehr ab (1.191.424.215, #557)",
+        "Lebensmittel: alle üblichen Nährwerte der Verpackung eintragen (1.191.425.215, #558)",
+        "Menge: ? mit Erläuterung für „Reste abziehen“ und „Geschirr abziehen“ (1.191.426.215, #559)",
+        "Trinken: nach erreichtem Tagesziel keine Erinnerung mehr (1.191.427.215, #561)",
+        "Küchenwaage WARMKEY K1 eingebaut (1.192.427.215, #560)",
+        "Kalorienziel und Balken der WARMKEY K1 (1.193.427.215, #560)"
+      ]
+    },
     {
       "build": 351,
       "version": "1.191.422.210",
@@ -463,13 +481,6 @@
       "version": "1.130.286.99",
       "neu": [
         "Mengentabelle: Stückgewicht nicht von Beilagen (1.130.286.99, Issue #319)"
-      ]
-    },
-    {
-      "build": 321,
-      "version": "1.130.286.98",
-      "neu": [
-        "Ernährungspyramide: Fleisch, Fisch, Ei mit Stückgewicht nach Menge (1.130.286.98, Issue #318)"
       ]
     }
   ]
