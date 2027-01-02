@@ -1,12 +1,28 @@
 {
-  "version": "1.196.436.225",
-  "build": 353,
-  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/test/VitalDiary-1.196.436.225.apk",
-  "sha256": "3deee1da772f6bb7e2e7731428d6143acbf59c7fdacb3af67debe45a4556d180",
-  "size": 28107565,
-  "date": "2027-01-01",
-  "commit": "5268ee3752d47c352b213217dd595250c1a1afe4",
+  "version": "1.197.439.231",
+  "build": 354,
+  "apk": "https://github.com/bmueller77/VitalDiary/raw/main/test/VitalDiary-1.197.439.231.apk",
+  "sha256": "33e1698b90410067d30857da210727bf807c45be81d4c36f97e06160b5dae602",
+  "size": 28140649,
+  "date": "2027-01-02",
+  "commit": "4094dcf2b9dc0a280c5147cfe029a7574aabd74a",
   "history": [
+    {
+      "build": 354,
+      "version": "1.197.439.231",
+      "neu": [
+        "Ernährungspyramide: Buttons bleiben beim Ändern stehen (1.196.436.226, #580)",
+        "Fenster scrollen von selbst, in größter Schrift fehlt kein Button mehr (1.196.436.227, #581)",
+        "Angefangener Eintrag und angefangenes Gericht überstehen die App-Sperre (1.196.436.228, #584)",
+        "Cosori: Hinweis „noch nicht erprobt“ gestrichen (1.196.437.228, #587)",
+        "Nach dem Strichcode fragen: essen oder trinken (1.197.437.228, #586)",
+        "Schlaf aus zwei Quellen: Jede Nacht zählt nur einmal (1.197.438.228, #588)",
+        "Schlaf: Phasen mehrerer Apps für dieselbe Nacht nicht mehr addiert (1.197.438.229, #590)",
+        "Gerichte mit mehreren Gruppen zählen nach Portionsgewicht (#582)",
+        "Neues Foto im angefangenen Eintrag fehlt nach dem Entsperren nicht mehr (1.197.438.231, #589)",
+        "Alle Formulare überstehen die App-Sperre (1.197.439.231, #585)"
+      ]
+    },
     {
       "build": 353,
       "version": "1.196.436.225",
@@ -491,16 +507,6 @@
         "Tagebuch bei größter Schrift: Tagauswahl bei Platzmangel in der Liste (1.130.289.109, Issue #310)",
         "Versionsnummer bricht nur nach einem Punkt um (1.130.289.110, Issue #333)",
         "Gerechnet wird nach Gramm: Obst, Gemüse und Getreide nach Gewicht (1.130.290.110, Issue #332)"
-      ]
-    },
-    {
-      "build": 323,
-      "version": "1.130.286.103",
-      "neu": [
-        "Portion je Art nach dem Lebensmittel selbst (1.130.286.100, Issue #320)",
-        "Wortliste: Stichwörter in fremden Wörtern berichtigt (1.130.286.101, Issue #321)",
-        "Suppen als Teller mit 250 ml statt im Saftglas (1.130.286.102, Issue #322)",
-        "Wortliste: keine Stichwörter in fremden Wörtern (1.130.286.103, Issue #323)"
       ]
     }
   ]
